@@ -3,14 +3,15 @@ import { GAME_LABELS } from '@shared/api'
 import { Feed } from './Feed'
 import { FilterTab } from './FilterTab'
 import { formatDuration } from './format'
-import { useFilter, useNow, usePlan, usePoe2Plan, useSanctum, useSession, useUpdate } from './hooks'
+import { useFilter, useNow, usePlan, usePoe2Plan, useSanctum, useSession, useTrials, useUpdate } from './hooks'
 import { PlanTab } from './PlanTab'
 import { Poe2PlanTab } from './Poe2PlanTab'
 import { SanctumTab } from './SanctumTab'
 import { Settings } from './Settings'
+import { TrialsTab } from './TrialsTab'
 import { UpdateBanner } from './UpdateBanner'
 
-type Tab = 'plan' | 'filter' | 'sanctum' | 'feed' | 'unknown' | 'settings'
+type Tab = 'plan' | 'filter' | 'sanctum' | 'trials' | 'feed' | 'unknown' | 'settings'
 
 export function Dashboard() {
   const session = useSession()
@@ -20,18 +21,19 @@ export function Dashboard() {
   const sanctum = useSanctum()
   const update = useUpdate()
   const filter = useFilter()
+  const trials = useTrials()
   const [picked, setTab] = useState<Tab>('plan')
-  if (!session || !plan || !poe2Plan || !sanctum || !update || !filter) return null
+  if (!session || !plan || !poe2Plan || !sanctum || !update || !filter || !trials) return null
 
   const { area, character, log } = session
   const poe2 = session.game === 'poe2'
-  // The Sanctum tab goes away with the game it belongs to.
-  const tab: Tab = poe2 && picked === 'sanctum' ? 'plan' : picked
+  // The Sanctum tab goes away with the game it belongs to, and so does the trials tab.
+  const tab: Tab = (poe2 && picked === 'sanctum') || (!poe2 && picked === 'trials') ? 'plan' : picked
   const tabs: { id: Tab; label: string }[] = [
     { id: 'plan', label: 'План' },
     { id: 'filter', label: 'Фильтр' },
-    // The Sanctum is a Path of Exile league: the other game has no such thing to track.
-    ...(poe2 ? [] : [{ id: 'sanctum' as const, label: 'Sanctum' }]),
+    // Each game has its own runs to track: the Sanctum in one, the trials in the other.
+    poe2 ? { id: 'trials', label: `Испытания${trials.active ? ' ●' : ''}` } : { id: 'sanctum', label: 'Sanctum' },
     { id: 'feed', label: 'Лента' },
     { id: 'unknown', label: `Нераспознанное${session.unknown.length ? ` · ${session.unknown.length}` : ''}` },
     { id: 'settings', label: 'Настройки' }
@@ -53,7 +55,7 @@ export function Dashboard() {
         </button>
       </header>
 
-      <UpdateBanner update={update} inRun={sanctum.active !== null} />
+      <UpdateBanner update={update} inRun={poe2 ? trials.active !== null : sanctum.active !== null} />
 
       <section className="cards">
         <article className="card">
@@ -114,6 +116,7 @@ export function Dashboard() {
         {tab === 'plan' && (poe2 ? <Poe2PlanTab plan={poe2Plan} /> : <PlanTab plan={plan} />)}
         {tab === 'filter' && <FilterTab view={filter} />}
         {tab === 'sanctum' && !poe2 && <SanctumTab view={sanctum} session={session} />}
+        {tab === 'trials' && poe2 && <TrialsTab view={trials} />}
         {tab === 'feed' && (
           <Feed entries={session.feed} empty="Событий пока нет. Зайди в игру и перейди в любую зону." />
         )}

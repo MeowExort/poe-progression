@@ -5,10 +5,11 @@ import type { Poe2PlanView } from '@shared/poe2'
 import { Feed } from './Feed'
 import { GemLine } from './GemCheck'
 import { formatDuration } from './format'
-import { useNow, usePlan, usePoe2Plan, useSanctum, useSession } from './hooks'
+import { useNow, usePlan, usePoe2Plan, useSanctum, useSession, useTrials } from './hooks'
 import { OverlayEdit } from './OverlayEdit'
 import { SanctumBar } from './SanctumBar'
 import { StepLine } from './StepLine'
+import { TrialBar } from './TrialBar'
 import { TreeLine, VendorSearches } from './TreeAdvice'
 
 function PlanSteps({ plan, session }: { plan: PlanView; session: SessionState }) {
@@ -89,17 +90,18 @@ export function Overlay() {
   const plan = usePlan()
   const poe2Plan = usePoe2Plan()
   const sanctum = useSanctum()
+  const trials = useTrials()
   const now = useNow()
-  if (!session || !plan || !poe2Plan || !sanctum) return null
+  if (!session || !plan || !poe2Plan || !sanctum || !trials) return null
 
   const { area, character, log } = session
   const { layout, editing, bounds } = session.overlay
 
-  // During a Sanctum run the horizontal bar takes the side panel's place.
+  // During a Sanctum or trial run the horizontal bar takes the side panel's place.
   if (layout === 'bar') {
     return (
       <div className="overlay-root">
-        <SanctumBar view={sanctum} now={now} demo={editing} />
+        {session.game === 'poe2' ? <TrialBar view={trials} now={now} demo={editing} /> : <SanctumBar view={sanctum} now={now} demo={editing} />}
         {editing && <OverlayEdit layout="bar" bounds={bounds} />}
       </div>
     )

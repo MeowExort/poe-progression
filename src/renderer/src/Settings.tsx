@@ -121,7 +121,7 @@ export function Settings({ session, update }: { session: SessionState; update: U
             checked={saved.overlayPanelEnabled}
             onChange={(e) => void window.poe.setConfig({ overlayPanelEnabled: e.target.checked }).then(setSaved)}
           />
-          <span>Показывать боковую панель (план актов, события). Полоска Sanctum работает и без неё.</span>
+          <span>Показывать боковую панель (план актов, события). Полоска Sanctum и испытаний работает и без неё.</span>
         </label>
         <div className="actions">
           {session.overlay.editing ? (
@@ -134,7 +134,7 @@ export function Settings({ session, update }: { session: SessionState; update: U
                 Подвинуть боковую панель
               </button>
               <button type="button" onClick={() => void window.poe.editOverlay('bar')}>
-                Подвинуть полоску Sanctum
+                {session.game === 'poe2' ? 'Подвинуть полоску испытаний' : 'Подвинуть полоску Sanctum'}
               </button>
             </>
           )}

@@ -6,6 +6,7 @@ import { IPC, type AppConfig, type Bounds, type OverlayLayout, type SessionState
 import { FILTER_IPC, type FilterOptionsPatch } from '@shared/filter'
 import { PLAN_IPC, type Answers, type PlanView, type RouteOptions } from '@shared/plan'
 import { POE2_IPC, type Poe2RouteOptions } from '@shared/poe2'
+import { TRIALS_IPC } from '@shared/trials'
 import type { LogEvent } from '@shared/events'
 import { SANCTUM_IPC, type SanctumAccess } from '@shared/sanctum'
 import { UPDATE_IPC } from '@shared/update'
@@ -25,7 +26,8 @@ import { PriceBook } from './prices'
 import { RelicPricer } from './relic-pricer'
 import { SanctumService } from './sanctum'
 import { SecretStore } from './secrets'
-import { Session } from './session'
+import { isOwnDeath, Session } from './session'
+import { TrialsService } from './trials'
 import { SiteWatch } from './site-watch'
 import { TradeClient } from './trade'
 import { Updater } from './updater'
@@ -44,6 +46,9 @@ let overlay: Overlay | null = null
 let tailer: LogTailer | null = null
 let plan: PlanStore | null = null
 let poe2Plan: Poe2PlanStore | null = null
+let trials: TrialsService | null = null
+/** A run left in a trial's lobby is looked at this often, to close it once it has waited long enough. */
+const TRIAL_TICK_MS = 5000
 let sanctum: SanctumService | null = null
 let boundsSaveTimer: NodeJS.Timeout | null = null
 let updater: Updater | null = null
@@ -84,10 +89,17 @@ function followsPoe1(): boolean {
   return config.game === 'poe1'
 }
 
+/** Whether a run of the game being followed is on: the overlay shows its bar instead of the panel. */
+function runOnScreen(): boolean {
+  if (!followsPoe1()) return trials?.inRun ?? false
+  const view = sanctum?.view()
+  return !!view && (view.active !== null || view.finished !== null)
+}
+
 /** Tells the windows which game is followed and takes down what belongs to the other one. */
 function applyGame(): void {
   session.patch({ game: config.game })
-  if (!followsPoe1()) overlay?.setInRun(false)
+  overlay?.setInRun(runOnScreen())
   // The windows show the filter of the game being followed.
   activeFilter()?.refresh()
 }
@@ -239,9 +251,16 @@ function followLog(path: string): void {
 
 /** Hands a log event to the Path of Exile 2 route; true when it was one the route goes by. */
 function trackPoe2(event: LogEvent): boolean {
-  if (event.type === 'area_generated') poe2Plan?.enterArea(event.areaId)
-  else if (event.type === 'area_entered') poe2Plan?.enterNamed(event.name)
-  else return false
+  if (event.type === 'area_generated') {
+    poe2Plan?.enterArea(event.areaId)
+    trials?.onArea(event.ts, event.areaId, event.seed, event.level)
+  } else if (event.type === 'area_entered') {
+    poe2Plan?.enterNamed(event.name)
+  } else if (event.type === 'death') {
+    if (isOwnDeath(session.getState().character?.name ?? null, event.character)) trials?.onDeath(event.ts)
+  } else {
+    return false
+  }
   return true
 }
 
@@ -388,6 +407,18 @@ function registerIpc(): void {
   )
   ipcMain.handle(POE2_IPC.clearPob, () => poe2Plan?.clearPob())
 
+  ipcMain.handle(TRIALS_IPC.get, () => trials?.view())
+  ipcMain.handle(TRIALS_IPC.endActive, (_event, outcome: 'completed' | 'failed') => {
+    if (outcome === 'completed' || outcome === 'failed') trials?.endActive(outcome)
+  })
+  ipcMain.handle(TRIALS_IPC.setOutcome, (_event, runId: number, outcome: 'completed' | 'failed') => {
+    if (typeof runId === 'number' && (outcome === 'completed' || outcome === 'failed')) trials?.setOutcome(runId, outcome)
+  })
+  ipcMain.handle(TRIALS_IPC.deleteRun, (_event, runId: number) => {
+    if (typeof runId === 'number') trials?.deleteRun(runId)
+  })
+  ipcMain.handle(TRIALS_IPC.newSession, () => trials?.newSession())
+
   ipcMain.handle(FILTER_IPC.get, () => activeFilter()?.view())
   ipcMain.handle(FILTER_IPC.setOptions, (_event, patch: FilterOptionsPatch) => activeFilter()?.setOptions(patch ?? {}))
   ipcMain.handle(FILTER_IPC.openFolder, () => {
@@ -483,9 +514,19 @@ if (!app.requestSingleInstanceLock()) {
       onChange: (view) => {
         send(SANCTUM_IPC.state, view)
         // The bar replaces the side panel for as long as a run is on screen.
-        overlay?.setInRun(followsPoe1() && (view.active !== null || view.finished !== null))
+        if (followsPoe1()) overlay?.setInRun(view.active !== null || view.finished !== null)
       }
     })
+
+    trials = new TrialsService({
+      runsFile: join(userData, 'trial-runs.json'),
+      stateFile: join(userData, 'trial-state.json'),
+      onChange: (view) => {
+        send(TRIALS_IPC.state, view)
+        if (!followsPoe1()) overlay?.setInRun(view.active !== null)
+      }
+    })
+    setInterval(() => trials?.tick(), TRIAL_TICK_MS)
 
     filter = new FilterWriter({
       file: join(userData, 'filter.json'),

@@ -4,6 +4,7 @@ import type { PlanView } from '@shared/plan'
 import type { FilterView } from '@shared/filter'
 import type { Poe2PlanView } from '@shared/poe2'
 import type { SanctumView } from '@shared/sanctum'
+import type { TrialsView } from '@shared/trials'
 import type { UpdateState } from '@shared/update'
 
 /** The live session state pushed from the main process; null until the first snapshot arrives. */
@@ -116,4 +117,21 @@ export function usePoe2Plan(): Poe2PlanView | null {
     }
   }, [])
   return plan
+}
+
+/** Runs of the Path of Exile 2 trials pushed from the main process; null until the first snapshot arrives. */
+export function useTrials(): TrialsView | null {
+  const [view, setView] = useState<TrialsView | null>(null)
+  useEffect(() => {
+    let active = true
+    void window.poe.trials.get().then((initial) => {
+      if (active) setView((current) => current ?? initial)
+    })
+    const unsubscribe = window.poe.trials.onChange(setView)
+    return () => {
+      active = false
+      unsubscribe()
+    }
+  }, [])
+  return view
 }

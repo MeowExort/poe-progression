@@ -3,6 +3,7 @@ import type { FilterApi } from './filter'
 import type { PlanApi } from './plan'
 import type { Poe2Api } from './poe2'
 import type { SanctumApi } from './sanctum'
+import type { TrialsApi } from './trials'
 import type { UpdateApi } from './update'
 
 /** Which of the two games the app is following. */
@@ -119,6 +120,8 @@ export interface PoeApi {
   /** The Path of Exile 2 campaign route and build. */
   poe2: Poe2Api
   sanctum: SanctumApi
+  /** Runs of the Path of Exile 2 trials. */
+  trials: TrialsApi
   filter: FilterApi
   update: UpdateApi
 }

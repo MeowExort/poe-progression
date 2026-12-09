@@ -111,7 +111,8 @@ export class Session {
           break
 
         case 'death':
-          if (live) {
+          // Path of Exile 2 writes the same line for a slain boss; a party member's death is not ours either.
+          if (live && isOwnDeath(s.character?.name ?? null, e.character)) {
             s.deaths++
             this.record(s, e)
           }
@@ -146,4 +147,13 @@ export class Session {
     if (list.length > limit) list.splice(0, list.length - limit)
     return entry
   }
+}
+
+/**
+ * Whether a "has been slain" line is about the player's character. Until a level-up has told
+ * its name, a name of one word is taken for it: characters cannot have spaces in theirs, and
+ * most bosses do.
+ */
+export function isOwnDeath(character: string | null, slain: string): boolean {
+  return character ? character === slain : !slain.includes(' ')
 }

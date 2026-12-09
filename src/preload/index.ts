@@ -4,6 +4,7 @@ import { FILTER_IPC, type FilterView } from '@shared/filter'
 import { PLAN_IPC, type PlanView } from '@shared/plan'
 import { POE2_IPC, type Poe2PlanView } from '@shared/poe2'
 import { SANCTUM_IPC, type SanctumView } from '@shared/sanctum'
+import { TRIALS_IPC, type TrialsView } from '@shared/trials'
 import { UPDATE_IPC, type UpdateState } from '@shared/update'
 
 const api: PoeApi = {
@@ -79,6 +80,20 @@ const api: PoeApi = {
     dumpSiteAnswer: () => ipcRenderer.invoke(SANCTUM_IPC.dumpSiteAnswer),
     setOutcome: (runId, outcome) => ipcRenderer.invoke(SANCTUM_IPC.setOutcome, runId, outcome),
     deleteRun: (runId) => ipcRenderer.invoke(SANCTUM_IPC.deleteRun, runId)
+  },
+  trials: {
+    get: () => ipcRenderer.invoke(TRIALS_IPC.get),
+    onChange: (listener) => {
+      const handler = (_event: IpcRendererEvent, view: TrialsView): void => listener(view)
+      ipcRenderer.on(TRIALS_IPC.state, handler)
+      return () => {
+        ipcRenderer.removeListener(TRIALS_IPC.state, handler)
+      }
+    },
+    endActive: (outcome) => ipcRenderer.invoke(TRIALS_IPC.endActive, outcome),
+    setOutcome: (runId, outcome) => ipcRenderer.invoke(TRIALS_IPC.setOutcome, runId, outcome),
+    deleteRun: (runId) => ipcRenderer.invoke(TRIALS_IPC.deleteRun, runId),
+    newSession: () => ipcRenderer.invoke(TRIALS_IPC.newSession)
   },
   filter: {
     get: () => ipcRenderer.invoke(FILTER_IPC.get),
