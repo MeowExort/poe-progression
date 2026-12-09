@@ -101,11 +101,15 @@ export function Overlay() {
 
         {!log.found && <p className="warning">Client.txt не найден — укажи путь в настройках.</p>}
 
-        {plan.steps.length > 0 ? (
+        {session.game === 'poe1' && plan.steps.length > 0 ? (
           <PlanSteps plan={plan} session={session} />
         ) : (
           <>
-            <p className="off-route">Плана пока нет: пройди опросник и выбери билд в главном окне.</p>
+            <p className="off-route">
+              {session.game === 'poe2'
+                ? 'Маршрут для Path of Exile 2 появится в одной из следующих версий.'
+                : 'Плана пока нет: пройди опросник и выбери билд в главном окне.'}
+            </p>
             <Feed
               entries={session.feed.filter((entry) => entry.type !== 'dialogue')}
               limit={5}

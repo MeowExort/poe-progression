@@ -60,6 +60,15 @@ describe('parseLine', () => {
     expect(eventOf(info(': 3 Items identified'))).toMatchObject({ type: 'system', text: '3 Items identified' })
   })
 
+  it('reads a class of several words, as Path of Exile 2 has them', () => {
+    expect(eventOf(info(': Exile (Acolyte of Chayula) is now level 31'))).toMatchObject({
+      type: 'level_up',
+      character: 'Exile',
+      class: 'Acolyte of Chayula',
+      level: 31
+    })
+  })
+
   it('parses NPC and boss lines, including speakers with commas', () => {
     expect(eventOf(info('Sirus, Awakener of Worlds: Die.'))).toMatchObject({
       type: 'dialogue',

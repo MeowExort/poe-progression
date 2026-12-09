@@ -12,7 +12,7 @@ import { autoUpdater } from 'electron-updater'
 import { readCharacterGear } from '@core/gear/check'
 import { readCharacterGems } from '@core/gems/check'
 import { AREAS } from '@core/route/data'
-import { detectLogPath, loadConfig, readBounds, saveConfig } from './config'
+import { detectLogPath, gameOfLogPath, isGame, loadConfig, readBounds, saveConfig } from './config'
 import { FilterWriter } from './filter'
 import { parseLine } from './log/parser'
 import { LogTailer } from './log/tailer'
@@ -73,13 +73,29 @@ function broadcastPlan(view: PlanView): void {
   scheduleFilterRefresh()
 }
 
+/**
+ * The plan, the loot filter, the Sanctum tracker and the reading of the character from the
+ * site are all made for Path of Exile: while the other game is played they are left alone.
+ */
+function followsPoe1(): boolean {
+  return config.game === 'poe1'
+}
+
+/** Tells the windows which game is followed and takes down what belongs to the other one. */
+function applyGame(): void {
+  session.patch({ game: config.game })
+  if (!followsPoe1()) overlay?.setInRun(false)
+}
+
 let filter: FilterWriter | null = null
 let filterTimer: NodeJS.Timeout | null = null
 
 /** The plan reports every step taken; the filter only depends on the build, so it can wait a moment. */
 function scheduleFilterRefresh(): void {
   if (filterTimer) clearTimeout(filterTimer)
-  filterTimer = setTimeout(() => filter?.refresh(), 1500)
+  filterTimer = setTimeout(() => {
+    if (followsPoe1()) filter?.refresh()
+  }, 1500)
 }
 
 /** Loads the renderer in the given view: the dev server while developing, the built files otherwise. */
@@ -167,6 +183,10 @@ function followLog(path: string): void {
     // What the game wrote while the app was closed: the plan and an interrupted Sanctum run
     // catch up on it, so a restart mid-run loses nothing.
     const events = lines ? parseLines(lines) : null
+    if (!followsPoe1()) {
+      saveLogPosition()
+      return
+    }
     for (const event of events ?? []) {
       if (event.type === 'area_generated') plan?.enterArea(event.areaId)
     }
@@ -179,7 +199,7 @@ function followLog(path: string): void {
     const events = parseLines(lines)
     session.apply(events, true)
     let tracked = false
-    for (const event of events) {
+    for (const event of followsPoe1() ? events : []) {
       if (event.type === 'area_generated') {
         plan?.enterArea(event.areaId)
         sanctum?.onArea(event.ts, event.areaId, event.seed)
@@ -212,7 +232,7 @@ let treeReadTimer: NodeJS.Timeout | null = null
 
 /** Reads the character from the site — its passive tree and its gems — and hands both to the plan. */
 async function readTree(): Promise<void> {
-  if (!plan || !sanctum || !(plan.followsTree || plan.followsGems)) return
+  if (!plan || !sanctum || !followsPoe1() || !(plan.followsTree || plan.followsGems)) return
   siteWatch.read(Date.now())
   const character = session.getState().character?.name ?? null
   plan.setTreeReading({ busy: true, error: null })
@@ -258,8 +278,12 @@ function registerIpc(): void {
   ipcMain.handle(IPC.setConfig, (_event, patch: Partial<AppConfig>) => {
     const logPath = typeof patch.logPath === 'string' ? patch.logPath.trim() : config.logPath
     const logChanged = logPath !== config.logPath
+    // Picking a game holds it; "by the log" goes back to reading it off the path.
+    const gameAuto = typeof patch.gameAuto === 'boolean' ? patch.gameAuto : isGame(patch.game) ? false : config.gameAuto
     const next: AppConfig = {
       ...config,
+      game: gameAuto ? gameOfLogPath(logPath) : isGame(patch.game) ? patch.game : config.game,
+      gameAuto,
       logPath,
       // A path the user typed or picked stays put; only "detect" switches back to automatic.
       logPathAuto: logChanged ? false : config.logPathAuto,
@@ -268,9 +292,12 @@ function registerIpc(): void {
         typeof patch.overlayPanelEnabled === 'boolean' ? patch.overlayPanelEnabled : config.overlayPanelEnabled
     }
     const hotkeyChanged = next.overlayHotkey !== config.overlayHotkey
+    const gameChanged = next.game !== config.game
     config = next
     saveConfig(configFile, config)
+    if (gameChanged) applyGame()
     if (logChanged) followLog(config.logPath)
+    if (gameChanged && followsPoe1()) filter?.refresh()
     if (hotkeyChanged) applyHotkey()
     overlay?.refresh()
     return config
@@ -279,9 +306,13 @@ function registerIpc(): void {
     const detected = detectLogPath()
     const logPath = detected ?? config.logPath
     const logChanged = logPath !== config.logPath
-    config = { ...config, logPath, logPathAuto: true }
+    const game = config.gameAuto ? gameOfLogPath(logPath) : config.game
+    const gameChanged = game !== config.game
+    config = { ...config, logPath, logPathAuto: true, game }
     saveConfig(configFile, config)
+    if (gameChanged) applyGame()
     if (logChanged) followLog(config.logPath)
+    if (gameChanged && followsPoe1()) filter?.refresh()
     return config
   })
   ipcMain.handle(IPC.pickLogFile, async () => {
@@ -384,7 +415,7 @@ if (!app.requestSingleInstanceLock()) {
     if (config.logPathAuto) {
       const detected = detectLogPath()
       if (detected && detected !== config.logPath) {
-        config = { ...config, logPath: detected }
+        config = { ...config, logPath: detected, game: config.gameAuto ? gameOfLogPath(detected) : config.game }
         saveConfig(configFile, config)
       }
     }
@@ -420,7 +451,7 @@ if (!app.requestSingleInstanceLock()) {
       onChange: (view) => {
         send(SANCTUM_IPC.state, view)
         // The bar replaces the side panel for as long as a run is on screen.
-        overlay?.setInRun(view.active !== null || view.finished !== null)
+        overlay?.setInRun(followsPoe1() && (view.active !== null || view.finished !== null))
       }
     })
 
@@ -437,10 +468,10 @@ if (!app.requestSingleInstanceLock()) {
       },
       onChange: (view) => send(FILTER_IPC.state, view)
     })
-    filter.refresh()
+    if (followsPoe1()) filter.refresh()
     // Prices older than the cache allows are fetched again; the filter follows once they arrive.
     const league = sanctum.currentLeague
-    if (league) void prices.get(league).then(() => filter?.refresh(), () => {})
+    if (league) void prices.get(league).then(() => (followsPoe1() ? filter?.refresh() : undefined), () => {})
 
     // Only an installed copy can update itself; running from source has nothing to replace.
     updater = new Updater({
@@ -470,6 +501,7 @@ if (!app.requestSingleInstanceLock()) {
     })
     overlay.create()
     applyHotkey()
+    applyGame()
     followLog(config.logPath)
     // Once the end of the log is read the character is known: look at its tree.
     setTimeout(() => {

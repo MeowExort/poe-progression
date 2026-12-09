@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { GAME_LABELS } from '@shared/api'
 import { Feed } from './Feed'
 import { FilterTab } from './FilterTab'
 import { formatDuration } from './format'
@@ -10,6 +11,16 @@ import { UpdateBanner } from './UpdateBanner'
 
 type Tab = 'plan' | 'filter' | 'sanctum' | 'feed' | 'unknown' | 'settings'
 
+/** Stands in for a tab whose Path of Exile 2 version is not written yet. */
+function Poe2Soon({ what }: { what: string }) {
+  return (
+    <p className="hint">
+      {what} для Path of Exile 2 появится в одной из следующих версий. Персонаж, зона, лента событий и оверлей
+      уже работают. План и фильтр Path of Exile сохранены и вернутся, когда приложение снова увидит её лог.
+    </p>
+  )
+}
+
 export function Dashboard() {
   const session = useSession()
   const now = useNow()
@@ -17,14 +28,18 @@ export function Dashboard() {
   const sanctum = useSanctum()
   const update = useUpdate()
   const filter = useFilter()
-  const [tab, setTab] = useState<Tab>('plan')
+  const [picked, setTab] = useState<Tab>('plan')
   if (!session || !plan || !sanctum || !update || !filter) return null
 
   const { area, character, log } = session
+  const poe2 = session.game === 'poe2'
+  // The Sanctum tab goes away with the game it belongs to.
+  const tab: Tab = poe2 && picked === 'sanctum' ? 'plan' : picked
   const tabs: { id: Tab; label: string }[] = [
     { id: 'plan', label: 'План' },
     { id: 'filter', label: 'Фильтр' },
-    { id: 'sanctum', label: 'Sanctum' },
+    // The Sanctum is a Path of Exile league: the other game has no such thing to track.
+    ...(poe2 ? [] : [{ id: 'sanctum' as const, label: 'Sanctum' }]),
     { id: 'feed', label: 'Лента' },
     { id: 'unknown', label: `Нераспознанное${session.unknown.length ? ` · ${session.unknown.length}` : ''}` },
     { id: 'settings', label: 'Настройки' }
@@ -34,6 +49,9 @@ export function Dashboard() {
     <div className="app">
       <header className="topbar">
         <h1>PoE Progression</h1>
+        <span className="pill" title="Игра определяется по пути к Client.txt; выбрать вручную можно в настройках.">
+          {GAME_LABELS[session.game]}
+        </span>
         <span className={`pill ${log.found ? 'ok' : 'bad'}`}>
           {log.found ? 'Лог подключён' : log.path ? 'Client.txt не найден' : 'Путь к логу не задан'}
         </span>
@@ -101,9 +119,9 @@ export function Dashboard() {
       </nav>
 
       <main className="panel">
-        {tab === 'plan' && <PlanTab plan={plan} />}
-        {tab === 'filter' && <FilterTab view={filter} />}
-        {tab === 'sanctum' && <SanctumTab view={sanctum} session={session} />}
+        {tab === 'plan' && (poe2 ? <Poe2Soon what="Маршрут по актам" /> : <PlanTab plan={plan} />)}
+        {tab === 'filter' && (poe2 ? <Poe2Soon what="Лут-фильтр" /> : <FilterTab view={filter} />)}
+        {tab === 'sanctum' && !poe2 && <SanctumTab view={sanctum} session={session} />}
         {tab === 'feed' && (
           <Feed entries={session.feed} empty="Событий пока нет. Зайди в игру и перейди в любую зону." />
         )}

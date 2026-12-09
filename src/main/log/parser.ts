@@ -9,7 +9,8 @@ const LINE = /^(\d{4})\/(\d{2})\/(\d{2}) (\d{2}):(\d{2}):(\d{2}) \d+ [0-9a-f]+ \
 
 const AREA_GENERATED = /^Generating level (\d+) area "([^"]+)" with seed (\d+)/
 const AREA_ENTERED = /^: You have entered (.+)\.$/
-const LEVEL_UP = /^: (.+?) \(([A-Za-z]+)\) is now level (\d+)$/
+/** The class may be two words or more in Path of Exile 2: "Blood Mage", "Acolyte of Chayula". */
+const LEVEL_UP = /^: (.+?) \(([A-Za-z][A-Za-z ]*)\) is now level (\d+)$/
 const DEATH = /^: (.+?) has been slain\.$/
 const AFK = /^: AFK mode is now (ON|OFF)/
 /** "#" global, "$" trade, "%" party, "&" guild, "@From"/"@To" whispers. Never kept. */

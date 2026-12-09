@@ -25,6 +25,7 @@ export class Session {
     this.onChange = options.onChange
     this.onRecord = options.onRecord
     this.state = {
+      game: 'poe1',
       log: { path: '', found: false, size: null, modifiedAt: null, liveLines: 0, lastLineAt: null },
       hotkey: { accelerator: '', registered: false },
       overlay: { layout: 'panel', visible: false, editing: false, bounds: { x: 0, y: 0, width: 0, height: 0 } },
@@ -43,8 +44,8 @@ export class Session {
     return this.state
   }
 
-  /** Merges app-level status (log file, hotkey, overlay) into the state. */
-  patch(patch: Partial<Pick<SessionState, 'log' | 'hotkey' | 'overlay'>>): void {
+  /** Merges app-level status (game, log file, hotkey, overlay) into the state. */
+  patch(patch: Partial<Pick<SessionState, 'game' | 'log' | 'hotkey' | 'overlay'>>): void {
     this.state = { ...this.state, ...patch }
     this.onChange?.(this.state)
   }

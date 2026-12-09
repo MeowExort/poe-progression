@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import type { AppConfig, SessionState } from '@shared/api'
+import { GAME_LABELS, GAMES, type AppConfig, type Game, type SessionState } from '@shared/api'
 import type { UpdateState } from '@shared/update'
 import { LogStatus } from './LogStatus'
 import { UpdateStatus } from './UpdateBanner'
@@ -48,6 +48,29 @@ export function Settings({ session, update }: { session: SessionState; update: U
       }}
     >
       <label className="field">
+        <span>Игра</span>
+        <div className="field-row">
+          <select
+            value={saved.gameAuto ? 'auto' : saved.game}
+            onChange={(e) =>
+              void save(e.target.value === 'auto' ? { gameAuto: true } : { game: e.target.value as Game, gameAuto: false })
+            }
+          >
+            <option value="auto">Определять по пути к Client.txt</option>
+            {GAMES.map((game) => (
+              <option key={game} value={game}>
+                {GAME_LABELS[game]}
+              </option>
+            ))}
+          </select>
+        </div>
+        <small>
+          Сейчас: {GAME_LABELS[saved.game]}. Игра узнаётся по папке, в которой лежит лог (<code>Path of Exile 2</code>{' '}
+          — вторая часть); если папка названа иначе, выбери игру сам.
+        </small>
+      </label>
+
+      <label className="field">
         <span>Путь к Client.txt</span>
         <div className="field-row">
           <input
@@ -69,7 +92,7 @@ export function Settings({ session, update }: { session: SessionState; update: U
         <LogStatus log={session.log} />
         <small>
           {saved.logPathAuto
-            ? 'Путь выбирается автоматически: берётся Client.txt, в который игра писала последней.'
+            ? 'Путь выбирается автоматически: из логов обеих игр берётся Client.txt, в который писали последним.'
             : 'Путь задан вручную.'}
         </small>
       </label>

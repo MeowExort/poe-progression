@@ -4,7 +4,17 @@ import type { PlanApi } from './plan'
 import type { SanctumApi } from './sanctum'
 import type { UpdateApi } from './update'
 
+/** Which of the two games the app is following. */
+export const GAMES = ['poe1', 'poe2'] as const
+export type Game = (typeof GAMES)[number]
+
+export const GAME_LABELS: Record<Game, string> = { poe1: 'Path of Exile', poe2: 'Path of Exile 2' }
+
 export interface AppConfig {
+  /** The game being followed: read off the path to Client.txt while `gameAuto` is on. */
+  game: Game
+  /** True while the game is told from the log's path; false once the player picked one. */
+  gameAuto: boolean
   /** Absolute path to Client.txt. Empty until detected or chosen. */
   logPath: string
   /** True while the path is picked automatically (the most recently written Client.txt found). */
@@ -52,6 +62,7 @@ export interface AreaState {
 }
 
 export interface SessionState {
+  game: Game
   log: {
     path: string
     found: boolean
