@@ -1,6 +1,7 @@
 import type { FeedEntry } from './events'
 import type { FilterApi } from './filter'
 import type { PlanApi } from './plan'
+import type { Poe2Api } from './poe2'
 import type { SanctumApi } from './sanctum'
 import type { UpdateApi } from './update'
 
@@ -115,6 +116,8 @@ export interface PoeApi {
   /** Puts text on the clipboard: the overlay never has the focus the browser way needs. */
   copyText(text: string): Promise<void>
   plan: PlanApi
+  /** The Path of Exile 2 campaign route and build. */
+  poe2: Poe2Api
   sanctum: SanctumApi
   filter: FilterApi
   update: UpdateApi

@@ -1,10 +1,11 @@
 import { currentGroup } from '@core/route/groups'
 import type { SessionState } from '@shared/api'
 import type { PlanView } from '@shared/plan'
+import type { Poe2PlanView } from '@shared/poe2'
 import { Feed } from './Feed'
 import { GemLine } from './GemCheck'
 import { formatDuration } from './format'
-import { useNow, usePlan, useSanctum, useSession } from './hooks'
+import { useNow, usePlan, usePoe2Plan, useSanctum, useSession } from './hooks'
 import { OverlayEdit } from './OverlayEdit'
 import { SanctumBar } from './SanctumBar'
 import { StepLine } from './StepLine'
@@ -53,12 +54,43 @@ function PlanSteps({ plan, session }: { plan: PlanView; session: SessionState })
   )
 }
 
+function Poe2Steps({ plan }: { plan: Poe2PlanView }) {
+  const { steps, position } = plan
+  const group = currentGroup(steps, position)
+  const expected = steps[position]
+  const label = expected ? (plan.acts.find((act) => act.act === expected.act)?.label ?? `Акт ${expected.act}`) : ''
+
+  return (
+    <section className="overlay-plan">
+      <div className="overlay-nav">
+        <button onClick={() => void window.poe.poe2.moveGroup(-1)} title="Назад">
+          ‹
+        </button>
+        <span>{expected ? `${label} · шаг ${position + 1} из ${steps.length}` : 'Кампания пройдена'}</span>
+        <button onClick={() => void window.poe.poe2.moveGroup(1)} title="Вперёд">
+          ›
+        </button>
+      </div>
+      {plan.awaitedIn && <p className="off-route">План ждёт тебя в {plan.awaitedIn}. Стрелками ‹ › можно подвинуть шаг.</p>}
+      {expected && <h4 className="step-area">{expected.areaName}</h4>}
+      <ol className="steps">
+        {group.map((step) => (
+          <li key={step.index} className="step">
+            <StepLine step={step} />
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}
+
 export function Overlay() {
   const session = useSession()
   const plan = usePlan()
+  const poe2Plan = usePoe2Plan()
   const sanctum = useSanctum()
   const now = useNow()
-  if (!session || !plan || !sanctum) return null
+  if (!session || !plan || !poe2Plan || !sanctum) return null
 
   const { area, character, log } = session
   const { layout, editing, bounds } = session.overlay
@@ -101,15 +133,13 @@ export function Overlay() {
 
         {!log.found && <p className="warning">Client.txt не найден — укажи путь в настройках.</p>}
 
-        {session.game === 'poe1' && plan.steps.length > 0 ? (
+        {session.game === 'poe2' ? (
+          <Poe2Steps plan={poe2Plan} />
+        ) : plan.steps.length > 0 ? (
           <PlanSteps plan={plan} session={session} />
         ) : (
           <>
-            <p className="off-route">
-              {session.game === 'poe2'
-                ? 'Маршрут для Path of Exile 2 появится в одной из следующих версий.'
-                : 'Плана пока нет: пройди опросник и выбери билд в главном окне.'}
-            </p>
+            <p className="off-route">Плана пока нет: пройди опросник и выбери билд в главном окне.</p>
             <Feed
               entries={session.feed.filter((entry) => entry.type !== 'dialogue')}
               limit={5}

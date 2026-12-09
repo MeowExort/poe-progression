@@ -1,6 +1,9 @@
+import type { Game } from './api'
+
 /** One stage of the loot filter: a range of area levels with its own strictness. */
 export interface FilterStage {
-  id: 'acts-early' | 'acts-late' | 'maps-white' | 'maps-yellow' | 'maps-red' | 'endgame'
+  /** "acts-early", "maps-red"…; the stages of the Path of Exile 2 filter start with "poe2-". */
+  id: string
   title: string
   /** Area levels the stage covers, both inclusive; `to` is null for "and above". */
   from: number
@@ -26,7 +29,27 @@ export interface FilterSummary {
   priced: number
 }
 
+/** One line of "what the filter was built from", ready to show. */
+export interface FilterFact {
+  label: string
+  value: string
+}
+
+/** What the Path of Exile 2 filter lets the player pick by hand, in place of what a build would say. */
+export interface FilterChoice {
+  /** Item classes of weapons and off-hands the player picked; empty leaves it to the build. */
+  weapons: string[]
+  defences: string[]
+  weaponOptions: string[]
+  defenceOptions: string[]
+}
+
 export interface FilterView {
+  /** The game the filter is for: each game has its own file, folder and options. */
+  game: Game
+  /** Set for Path of Exile 2, in place of `summary`. */
+  facts: FilterFact[] | null
+  choice: FilterChoice | null
   /** True once the player asked for the file to be written and kept up to date. */
   enabled: boolean
   /** Highlight currency and cards by their poe.ninja price. */
@@ -42,14 +65,24 @@ export interface FilterView {
   error: string | null
   stages: FilterStage[]
   summary: FilterSummary
-  /** The chat command that makes the game load the filter. */
+  /** The chat command that makes the game load the filter; empty when the game has none. */
   command: string
+}
+
+export interface FilterOptionsPatch {
+  enabled?: boolean
+  usePrices?: boolean
+  useBuildNames?: boolean
+  dir?: string | null
+  /** Path of Exile 2 only: the weapon classes and defence types to build the gear rules for. */
+  weapons?: string[]
+  defences?: string[]
 }
 
 export interface FilterApi {
   get(): Promise<FilterView>
   onChange(listener: (view: FilterView) => void): () => void
-  setOptions(patch: { enabled?: boolean; usePrices?: boolean; useBuildNames?: boolean; dir?: string | null }): Promise<void>
+  setOptions(patch: FilterOptionsPatch): Promise<void>
   /** Opens the folder with the filter in the file manager. */
   openFolder(): Promise<void>
 }

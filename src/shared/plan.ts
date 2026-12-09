@@ -22,6 +22,13 @@ export type Fragment =
   | { type: 'quest'; questId: string; name: string }
   | { type: 'quest_text'; text: string }
   | { type: 'generic'; text: string }
+  /** Someone to talk to. */
+  | { type: 'npc'; name: string }
+  /**
+   * What a step gives. "perm" is a permanent bonus to the character, "gem" an uncut gem,
+   * "craft" currency or a crafting unlock, "choice" one of several to pick from.
+   */
+  | { type: 'reward'; text: string; kind: 'perm' | 'gem' | 'craft' | 'choice' | 'other' }
   | { type: 'trial' }
   | { type: 'ascend'; lab: string }
   | { type: 'crafting'; recipes: string[] }
@@ -52,6 +59,8 @@ export interface RouteStep {
   subSteps: Fragment[][]
   /** Set when completing the step moves the player to another area. */
   arrivesAt: string | null
+  /** True for a step the campaign can be finished without. */
+  optional?: boolean
 }
 
 export interface RouteOptions {

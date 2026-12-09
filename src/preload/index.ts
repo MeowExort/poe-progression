@@ -2,6 +2,7 @@ import { contextBridge, ipcRenderer, type IpcRendererEvent } from 'electron'
 import { IPC, type PoeApi, type SessionState } from '@shared/api'
 import { FILTER_IPC, type FilterView } from '@shared/filter'
 import { PLAN_IPC, type PlanView } from '@shared/plan'
+import { POE2_IPC, type Poe2PlanView } from '@shared/poe2'
 import { SANCTUM_IPC, type SanctumView } from '@shared/sanctum'
 import { UPDATE_IPC, type UpdateState } from '@shared/update'
 
@@ -43,6 +44,21 @@ const api: PoeApi = {
     setOptions: (patch) => ipcRenderer.invoke(PLAN_IPC.setOptions, patch),
     setPosition: (position) => ipcRenderer.invoke(PLAN_IPC.setPosition, position),
     moveGroup: (delta) => ipcRenderer.invoke(PLAN_IPC.moveGroup, delta)
+  },
+  poe2: {
+    get: () => ipcRenderer.invoke(POE2_IPC.get),
+    onChange: (listener) => {
+      const handler = (_event: IpcRendererEvent, view: Poe2PlanView): void => listener(view)
+      ipcRenderer.on(POE2_IPC.state, handler)
+      return () => {
+        ipcRenderer.removeListener(POE2_IPC.state, handler)
+      }
+    },
+    setOptions: (patch) => ipcRenderer.invoke(POE2_IPC.setOptions, patch),
+    setPosition: (position) => ipcRenderer.invoke(POE2_IPC.setPosition, position),
+    moveGroup: (delta) => ipcRenderer.invoke(POE2_IPC.moveGroup, delta),
+    importPob: (code) => ipcRenderer.invoke(POE2_IPC.importPob, code),
+    clearPob: () => ipcRenderer.invoke(POE2_IPC.clearPob)
   },
   sanctum: {
     get: () => ipcRenderer.invoke(SANCTUM_IPC.get),

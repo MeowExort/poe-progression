@@ -2147,3 +2147,44 @@ p.bad {
   font-size: 12px;
   color: var(--muted);
 }
+
+/* Path of Exile 2 route: what a step gives, and steps that can be left out. */
+.f-reward {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  border: 1px solid #4a4032;
+  border-radius: 9px;
+  font-size: 0.85em;
+  color: #c9bda6;
+  white-space: nowrap;
+}
+
+.f-reward.r-perm {
+  border-color: #5f9e6a;
+  color: #8fd49b;
+}
+
+.f-reward.r-gem {
+  border-color: #4f7fa8;
+  color: #8fc1ea;
+}
+
+.f-reward.r-craft {
+  border-color: #a08a4a;
+  color: #e0c878;
+}
+
+.f-optional {
+  margin-right: 6px;
+  font-size: 0.8em;
+  color: #8a8172;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.choice-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+}

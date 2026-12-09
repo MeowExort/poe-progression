@@ -1,0 +1,8396 @@
+{
+ "Crimson Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Azure Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Amber Amulet": {
+  "type": "Amulet",
+  "level": 8
+ },
+ "Jade Amulet": {
+  "type": "Amulet",
+  "level": 8
+ },
+ "Lapis Amulet": {
+  "type": "Amulet",
+  "level": 8
+ },
+ "Lunar Amulet": {
+  "type": "Amulet",
+  "level": 14
+ },
+ "Bloodstone Amulet": {
+  "type": "Amulet",
+  "level": 18
+ },
+ "Stellar Amulet": {
+  "type": "Amulet",
+  "level": 24
+ },
+ "Solar Amulet": {
+  "type": "Amulet",
+  "level": 30
+ },
+ "Gold Amulet": {
+  "type": "Amulet",
+  "level": 35
+ },
+ "Pearlescent Amulet": {
+  "type": "Amulet",
+  "level": 30
+ },
+ "Veridical Chain": {
+  "type": "Amulet",
+  "level": 18
+ },
+ "Runemastered Veridical Chain": {
+  "type": "Amulet",
+  "level": 18
+ },
+ "Lament Amulet": {
+  "type": "Amulet",
+  "level": 42
+ },
+ "Portent Amulet": {
+  "type": "Amulet",
+  "level": 42
+ },
+ "Absent Amulet": {
+  "type": "Amulet",
+  "level": 50
+ },
+ "Corona Amulet": {
+  "type": "Amulet",
+  "level": 40
+ },
+ "Dusk Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Gloam Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Penumbra Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Tenebrous Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Twisted Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Distorted Amulet": {
+  "type": "Amulet",
+  "level": 1
+ },
+ "Dull Hatchet": {
+  "type": "One Hand Axe",
+  "level": 1
+ },
+ "Hook Axe": {
+  "type": "One Hand Axe",
+  "level": 1
+ },
+ "Bearded Axe": {
+  "type": "One Hand Axe",
+  "level": 10
+ },
+ "Extended Cleaver": {
+  "type": "One Hand Axe",
+  "level": 16
+ },
+ "Bandit Hatchet": {
+  "type": "One Hand Axe",
+  "level": 20
+ },
+ "Crescent Axe": {
+  "type": "One Hand Axe",
+  "level": 26
+ },
+ "Carving Hatchet": {
+  "type": "One Hand Axe",
+  "level": 33
+ },
+ "Sacrificial Axe": {
+  "type": "One Hand Axe",
+  "level": 37
+ },
+ "Boarding Hatchet": {
+  "type": "One Hand Axe",
+  "level": 45
+ },
+ "Fury Cleaver": {
+  "type": "One Hand Axe",
+  "level": 48
+ },
+ "Battle Axe": {
+  "type": "One Hand Axe",
+  "level": 52
+ },
+ "Profane Cleaver": {
+  "type": "One Hand Axe",
+  "level": 54
+ },
+ "Dread Hatchet": {
+  "type": "One Hand Axe",
+  "level": 65
+ },
+ "Splitting Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 1
+ },
+ "Light Halberd": {
+  "type": "Two Hand Axe",
+  "level": 1
+ },
+ "Executioner Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 10
+ },
+ "Arched Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 16
+ },
+ "Elegant Glaive": {
+  "type": "Two Hand Axe",
+  "level": 20
+ },
+ "Savage Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 27
+ },
+ "Rending Halberd": {
+  "type": "Two Hand Axe",
+  "level": 33
+ },
+ "Jagged Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 40
+ },
+ "Reaver Glaive": {
+  "type": "Two Hand Axe",
+  "level": 45
+ },
+ "Ember Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 50
+ },
+ "Ceremonial Halberd": {
+  "type": "Two Hand Axe",
+  "level": 52
+ },
+ "Monument Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 57
+ },
+ "Vile Greataxe": {
+  "type": "Two Hand Axe",
+  "level": 65
+ },
+ "Golden Obi": {
+  "type": "Belt",
+  "level": 1
+ },
+ "Rawhide Belt": {
+  "type": "Belt",
+  "level": 1
+ },
+ "Linen Belt": {
+  "type": "Belt",
+  "level": 1
+ },
+ "Wide Belt": {
+  "type": "Belt",
+  "level": 14
+ },
+ "Long Belt": {
+  "type": "Belt",
+  "level": 20
+ },
+ "Plate Belt": {
+  "type": "Belt",
+  "level": 24
+ },
+ "Ornate Belt": {
+  "type": "Belt",
+  "level": 31
+ },
+ "Mail Belt": {
+  "type": "Belt",
+  "level": 40
+ },
+ "Double Belt": {
+  "type": "Belt",
+  "level": 44
+ },
+ "Heavy Belt": {
+  "type": "Belt",
+  "level": 50
+ },
+ "Runemastered Heavy Belt": {
+  "type": "Belt",
+  "level": 50
+ },
+ "Utility Belt": {
+  "type": "Belt",
+  "level": 55
+ },
+ "Fine Belt": {
+  "type": "Belt",
+  "level": 62
+ },
+ "Stalking Belt": {
+  "type": "Belt",
+  "level": 40
+ },
+ "Invoking Belt": {
+  "type": "Belt",
+  "level": 32
+ },
+ "Sinew Belt": {
+  "type": "Belt",
+  "level": 32
+ },
+ "Forking Belt": {
+  "type": "Belt",
+  "level": 32
+ },
+ "Rusted Cuirass": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Fur Plate": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Iron Cuirass": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Raider Plate": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Maraketh Cuirass": {
+  "type": "Body Armour",
+  "level": 20,
+  "sub": "Armour"
+ },
+ "Steel Plate": {
+  "type": "Body Armour",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Full Plate": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Vaal Cuirass": {
+  "type": "Body Armour",
+  "level": 37,
+  "sub": "Armour"
+ },
+ "Juggernaut Plate": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Chieftain Cuirass": {
+  "type": "Body Armour",
+  "level": 50,
+  "sub": "Armour"
+ },
+ "Colosseum Plate": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Champion Cuirass": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Armour"
+ },
+ "Glorious Plate": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Conqueror Plate": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour"
+ },
+ "Abyssal Cuirass": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour"
+ },
+ "Barbarian Plate": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Rugged Cuirass": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Armour"
+ },
+ "Sandsworn Cuirass": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Elegant Plate": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Heavy Plate": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Stone Cuirass": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour"
+ },
+ "Soldier Cuirass": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Ornate Plate": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Utzaal Cuirass": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Warlord Cuirass": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runeforged Rusted Cuirass": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Fur Plate": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Iron Cuirass": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Runeforged Raider Plate": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Runeforged Maraketh Cuirass": {
+  "type": "Body Armour",
+  "level": 20,
+  "sub": "Armour"
+ },
+ "Runeforged Steel Plate": {
+  "type": "Body Armour",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Runeforged Full Plate": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Runeforged Vaal Cuirass": {
+  "type": "Body Armour",
+  "level": 37,
+  "sub": "Armour"
+ },
+ "Runeforged Juggernaut Plate": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runeforged Chieftain Cuirass": {
+  "type": "Body Armour",
+  "level": 50,
+  "sub": "Armour"
+ },
+ "Runeforged Colosseum Plate": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Runeforged Champion Cuirass": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Armour"
+ },
+ "Runeforged Glorious Plate": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Conqueror Plate": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour"
+ },
+ "Runeforged Abyssal Cuirass": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour"
+ },
+ "Runeforged Elegant Plate": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Runeforged Heavy Plate": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Runeforged Stone Cuirass": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour"
+ },
+ "Runeforged Soldier Cuirass": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Ornate Plate": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runeforged Utzaal Cuirass": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Runeforged Warlord Cuirass": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runemastered Rusted Cuirass": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Iron Cuirass": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Raider Plate": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Maraketh Cuirass": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Steel Plate": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Armour"
+ },
+ "Runemastered Full Plate": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runemastered Vaal Cuirass": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Leather Vest": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Quilted Vest": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Pathfinder Coat": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Shrouded Vest": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Rhoahide Coat": {
+  "type": "Body Armour",
+  "level": 22,
+  "sub": "Evasion"
+ },
+ "Studded Vest": {
+  "type": "Body Armour",
+  "level": 26,
+  "sub": "Evasion"
+ },
+ "Scout's Vest": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Serpentscale Coat": {
+  "type": "Body Armour",
+  "level": 36,
+  "sub": "Evasion"
+ },
+ "Corsair Vest": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Smuggler Coat": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Strider Vest": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Hardleather Coat": {
+  "type": "Body Armour",
+  "level": 56,
+  "sub": "Evasion"
+ },
+ "Exquisite Vest": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Mail Coat": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Evasion"
+ },
+ "Armoured Vest": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Evasion"
+ },
+ "Patchwork Vest": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Hunting Coat": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Evasion"
+ },
+ "Riding Coat": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Layered Vest": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Runner Vest": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Lizardscale Coat": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Evasion"
+ },
+ "Swiftstalker Coat": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Slipstrike Vest": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Wyrmscale Coat": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Corsair Coat": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runeforged Leather Vest": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Runeforged Quilted Vest": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Runeforged Pathfinder Coat": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Runeforged Shrouded Vest": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Runeforged Rhoahide Coat": {
+  "type": "Body Armour",
+  "level": 22,
+  "sub": "Evasion"
+ },
+ "Runeforged Studded Vest": {
+  "type": "Body Armour",
+  "level": 26,
+  "sub": "Evasion"
+ },
+ "Runeforged Scout's Vest": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Runeforged Serpentscale Coat": {
+  "type": "Body Armour",
+  "level": 36,
+  "sub": "Evasion"
+ },
+ "Runeforged Corsair Vest": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Runeforged Smuggler Coat": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Runeforged Strider Vest": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Runeforged Hardleather Coat": {
+  "type": "Body Armour",
+  "level": 56,
+  "sub": "Evasion"
+ },
+ "Runeforged Exquisite Vest": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Mail Coat": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Evasion"
+ },
+ "Runeforged Armoured Vest": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Evasion"
+ },
+ "Runeforged Layered Vest": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Runeforged Runner Vest": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Runeforged Lizardscale Coat": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Evasion"
+ },
+ "Runeforged Swiftstalker Coat": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Slipstrike Vest": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runeforged Wyrmscale Coat": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Runeforged Corsair Coat": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runemastered Leather Vest": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Quilted Vest": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Pathfinder Coat": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Shrouded Vest": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Rhoahide Coat": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Studded Vest": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Evasion"
+ },
+ "Runemastered Scout's Vest": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Evasion"
+ },
+ "Runemastered Serpentscale Coat": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Evasion"
+ },
+ "Runemastered Smuggler Coat": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runemastered Strider Vest": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runemastered Exquisite Vest": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runemastered Armoured Vest": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Tattered Robe": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Feathered Robe": {
+  "type": "Body Armour",
+  "level": 5,
+  "sub": "Energy Shield"
+ },
+ "Hexer's Robe": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Energy Shield"
+ },
+ "Bone Raiment": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Silk Robe": {
+  "type": "Body Armour",
+  "level": 22,
+  "sub": "Energy Shield"
+ },
+ "Keth Raiment": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Energy Shield"
+ },
+ "Votive Raiment": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Altar Robe": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Elementalist Robe": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Mystic Raiment": {
+  "type": "Body Armour",
+  "level": 49,
+  "sub": "Energy Shield"
+ },
+ "Imperial Robe": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Plated Raiment": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Energy Shield"
+ },
+ "Havoc Raiment": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Enlightened Robe": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Energy Shield"
+ },
+ "Arcane Raiment": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Energy Shield"
+ },
+ "Avian Robe": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Cursespeaker's Robe": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Energy Shield"
+ },
+ "Luxurious Robe": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Energy Shield"
+ },
+ "River Raiment": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Adherent's Raiment": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Ceremonial Robe": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Energy Shield"
+ },
+ "Vile Robe": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Flowing Raiment": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Sacramental Robe": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Feathered Raiment": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Tattered Robe": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Feathered Robe": {
+  "type": "Body Armour",
+  "level": 5,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Hexer's Robe": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Bone Raiment": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Silk Robe": {
+  "type": "Body Armour",
+  "level": 22,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Keth Raiment": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Votive Raiment": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Altar Robe": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Elementalist Robe": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Mystic Raiment": {
+  "type": "Body Armour",
+  "level": 49,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Imperial Robe": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Plated Raiment": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Havoc Raiment": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Enlightened Robe": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Arcane Raiment": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Energy Shield"
+ },
+ "Runeforged River Raiment": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Adherent's Raiment": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Ceremonial Robe": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Vile Robe": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Flowing Raiment": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sacramental Robe": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Feathered Raiment": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Tattered Robe": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Feathered Robe": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Hexer's Robe": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Bone Raiment": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Silk Robe": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Keth Raiment": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Votive Raiment": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Altar Robe": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Elementalist Robe": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Plated Raiment": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Havoc Raiment": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Enlightened Robe": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Chain Mail": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Evasion"
+ },
+ "Rogue Armour": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Armour/Evasion"
+ },
+ "Vagabond Armour": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Cloaked Mail": {
+  "type": "Body Armour",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Explorer Armour": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Scale Mail": {
+  "type": "Body Armour",
+  "level": 37,
+  "sub": "Armour/Evasion"
+ },
+ "Knight Armour": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Ancestral Mail": {
+  "type": "Body Armour",
+  "level": 50,
+  "sub": "Armour/Evasion"
+ },
+ "Lamellar Mail": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Gladiator Armour": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Armour/Evasion"
+ },
+ "Heroic Armour": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Tournament Mail": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour/Evasion"
+ },
+ "Slayer Armour": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour/Evasion"
+ },
+ "Ring Mail": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Scoundrel Armour": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Armour/Evasion"
+ },
+ "Wanderer Armour": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Mantled Mail": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Trailblazer Armour": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Golden Mail": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour/Evasion"
+ },
+ "Dastard Armour": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Shrouded Mail": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Death Mail": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Thane Mail": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Chain Mail": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Rogue Armour": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Vagabond Armour": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Cloaked Mail": {
+  "type": "Body Armour",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Explorer Armour": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Scale Mail": {
+  "type": "Body Armour",
+  "level": 37,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Knight Armour": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Ancestral Mail": {
+  "type": "Body Armour",
+  "level": 50,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Lamellar Mail": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Gladiator Armour": {
+  "type": "Body Armour",
+  "level": 58,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Heroic Armour": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Tournament Mail": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Slayer Armour": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Mantled Mail": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Trailblazer Armour": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Golden Mail": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Dastard Armour": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Shrouded Mail": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Death Mail": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Thane Mail": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Chain Mail": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Rogue Armour": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Vagabond Armour": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Cloaked Mail": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Explorer Armour": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Scale Mail": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Knight Armour": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Ancestral Mail": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Heroic Armour": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Pilgrim Vestments": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Energy Shield"
+ },
+ "Pelt Mantle": {
+  "type": "Body Armour",
+  "level": 10,
+  "sub": "Armour/Energy Shield"
+ },
+ "Mail Vestments": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Shaman Mantle": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ironclad Vestments": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Sacrificial Mantle": {
+  "type": "Body Armour",
+  "level": 36,
+  "sub": "Armour/Energy Shield"
+ },
+ "Cleric Vestments": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Tideseer Mantle": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Gilded Vestments": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Venerated Mantle": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Revered Vestments": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Corvus Mantle": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour/Energy Shield"
+ },
+ "Zenith Vestments": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour/Energy Shield"
+ },
+ "Templar Vestments": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Bearskin Mantle": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Armour/Energy Shield"
+ },
+ "Chain Vestments": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Occultist Mantle": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Plated Vestments": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Heartcarver Mantle": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour/Energy Shield"
+ },
+ "Wolfskin Mantle": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Conjurer Mantle": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Death Mantle": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Seastorm Mantle": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Pilgrim Vestments": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Pelt Mantle": {
+  "type": "Body Armour",
+  "level": 10,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Mail Vestments": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Shaman Mantle": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Ironclad Vestments": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Sacrificial Mantle": {
+  "type": "Body Armour",
+  "level": 36,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Cleric Vestments": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Tideseer Mantle": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Gilded Vestments": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Venerated Mantle": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Revered Vestments": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Corvus Mantle": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Zenith Vestments": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Occultist Mantle": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Plated Vestments": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Heartcarver Mantle": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Wolfskin Mantle": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Conjurer Mantle": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Death Mantle": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Seastorm Mantle": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Pilgrim Vestments": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Mail Vestments": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Shaman Mantle": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Ironclad Vestments": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Sacrificial Mantle": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Cleric Vestments": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Tideseer Mantle": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Gilded Vestments": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Revered Vestments": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Corvus Mantle": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ornate Ringmail": {
+  "type": "Body Armour",
+  "level": 43,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ancient Mail": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Ornate Ringmail": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Ancient Mail": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Hermit Garb": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Waxed Jacket": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Marabout Garb": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Wayfarer Jacket": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Anchorite Garb": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Scalper's Jacket": {
+  "type": "Body Armour",
+  "level": 39,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Scoundrel Jacket": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Ascetic Garb": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Clandestine Jacket": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Monastic Garb": {
+  "type": "Body Armour",
+  "level": 56,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Torment Jacket": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Devout Garb": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Assassin Garb": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Oiled Jacket": {
+  "type": "Body Armour",
+  "level": 48,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Evangelist Garb": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Itinerant Jacket": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Hatungo Garb": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Hawker's Jacket": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Sleek Jacket": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Rambler Jacket": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Falconer's Jacket": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Austere Garb": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hermit Garb": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Waxed Jacket": {
+  "type": "Body Armour",
+  "level": 11,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Marabout Garb": {
+  "type": "Body Armour",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Wayfarer Jacket": {
+  "type": "Body Armour",
+  "level": 28,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Anchorite Garb": {
+  "type": "Body Armour",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Scalper's Jacket": {
+  "type": "Body Armour",
+  "level": 39,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Scoundrel Jacket": {
+  "type": "Body Armour",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Ascetic Garb": {
+  "type": "Body Armour",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Clandestine Jacket": {
+  "type": "Body Armour",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Monastic Garb": {
+  "type": "Body Armour",
+  "level": 56,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Torment Jacket": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Devout Garb": {
+  "type": "Body Armour",
+  "level": 68,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Assassin Garb": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Itinerant Jacket": {
+  "type": "Body Armour",
+  "level": 54,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hatungo Garb": {
+  "type": "Body Armour",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hawker's Jacket": {
+  "type": "Body Armour",
+  "level": 62,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Sleek Jacket": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Rambler Jacket": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Falconer's Jacket": {
+  "type": "Body Armour",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Austere Garb": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Hermit Garb": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Waxed Jacket": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Marabout Garb": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Wayfarer Jacket": {
+  "type": "Body Armour",
+  "level": 40,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Anchorite Garb": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Scalper's Jacket": {
+  "type": "Body Armour",
+  "level": 55,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Assassin Garb": {
+  "type": "Body Armour",
+  "level": 73,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Primal Markings": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Primal Markings": {
+  "type": "Body Armour",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Primal Markings": {
+  "type": "Body Armour",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Grand Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Sacrificial Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Grasping Mail": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Grasping Mail": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Grasping Mail": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runefather's Grasping Mail": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Grand Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Sacrificial Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Grand Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Sacrificial Regalia": {
+  "type": "Body Armour",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Garment": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Garment": {
+  "type": "Body Armour",
+  "level": 1,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Garment": {
+  "type": "Body Armour",
+  "level": 38,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Golden Mantle": {
+  "type": "Body Armour",
+  "level": 20
+ },
+ "Rough Greaves": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Iron Greaves": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Bronze Greaves": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Trimmed Greaves": {
+  "type": "Boots",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Stone Greaves": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Reefsteel Greaves": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Monument Greaves": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Totemic Greaves": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Plated Greaves": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Lionheart Greaves": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Elegant Greaves": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Carved Greaves": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Bulwark Greaves": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Ornate Greaves": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Vaal Greaves": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Tasalian Greaves": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runeforged Rough Greaves": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Iron Greaves": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Runeforged Bronze Greaves": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Runeforged Trimmed Greaves": {
+  "type": "Boots",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Runeforged Stone Greaves": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Runeforged Reefsteel Greaves": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runeforged Monument Greaves": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Runeforged Totemic Greaves": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Elegant Greaves": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Runeforged Carved Greaves": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Runeforged Bulwark Greaves": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Ornate Greaves": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runeforged Vaal Greaves": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Runeforged Tasalian Greaves": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runemastered Rough Greaves": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Iron Greaves": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Bronze Greaves": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Trimmed Greaves": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Armour"
+ },
+ "Runemastered Stone Greaves": {
+  "type": "Boots",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Rawhide Boots": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Laced Boots": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Embossed Boots": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Steeltoe Boots": {
+  "type": "Boots",
+  "level": 28,
+  "sub": "Evasion"
+ },
+ "Lizardscale Boots": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Flared Boots": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Leatherplate Boots": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Embroidered Boots": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Bound Boots": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Sleek Boots": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Studded Boots": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Serpentscale Boots": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Cinched Boots": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Cavalry Boots": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Dragonscale Boots": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Drakeskin Boots": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runeforged Rawhide Boots": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Runeforged Laced Boots": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Runeforged Embossed Boots": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Runeforged Steeltoe Boots": {
+  "type": "Boots",
+  "level": 28,
+  "sub": "Evasion"
+ },
+ "Runeforged Lizardscale Boots": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Runeforged Flared Boots": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Runeforged Leatherplate Boots": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Runeforged Embroidered Boots": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Studded Boots": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Runeforged Serpentscale Boots": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Runeforged Cinched Boots": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Cavalry Boots": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runeforged Dragonscale Boots": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Runeforged Drakeskin Boots": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runemastered Laced Boots": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Embossed Boots": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Steeltoe Boots": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Evasion"
+ },
+ "Runemastered Lizardscale Boots": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Evasion"
+ },
+ "Runemastered Cinched Boots": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Straw Sandals": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Wrapped Sandals": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Energy Shield"
+ },
+ "Lattice Sandals": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Silk Slippers": {
+  "type": "Boots",
+  "level": 27,
+  "sub": "Energy Shield"
+ },
+ "Feathered Sandals": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Flax Sandals": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Studded Sandals": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Elaborate Sandals": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Laced Sandals": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Bangled Sandals": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Energy Shield"
+ },
+ "Elegant Slippers": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Dunerunner Sandals": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Bound Sandals": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Luxurious Slippers": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Sandsworn Sandals": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Sekhema Sandals": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Straw Sandals": {
+  "type": "Boots",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Wrapped Sandals": {
+  "type": "Boots",
+  "level": 11,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Lattice Sandals": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Silk Slippers": {
+  "type": "Boots",
+  "level": 27,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Feathered Sandals": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Flax Sandals": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Studded Sandals": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Elaborate Sandals": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Elegant Slippers": {
+  "type": "Boots",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Dunerunner Sandals": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Bound Sandals": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Luxurious Slippers": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sandsworn Sandals": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sekhema Sandals": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Straw Sandals": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Wrapped Sandals": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Lattice Sandals": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Silk Slippers": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Feathered Sandals": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Mail Sabatons": {
+  "type": "Boots",
+  "level": 6,
+  "sub": "Armour/Evasion"
+ },
+ "Braced Sabatons": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Stacked Sabatons": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Covered Sabatons": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Flexile Sabatons": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Bold Sabatons": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Soldiering Sabatons": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Goldwork Sabatons": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Bastion Sabatons": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Veteran Sabatons": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Noble Sabatons": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Fortress Sabatons": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Blacksteel Sabatons": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Mail Sabatons": {
+  "type": "Boots",
+  "level": 6,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Braced Sabatons": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Stacked Sabatons": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Covered Sabatons": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Flexile Sabatons": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Bold Sabatons": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Bastion Sabatons": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Veteran Sabatons": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Noble Sabatons": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Fortress Sabatons": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Blacksteel Sabatons": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Mail Sabatons": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Braced Sabatons": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Stacked Sabatons": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Covered Sabatons": {
+  "type": "Boots",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Padded Leggings": {
+  "type": "Boots",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Secured Leggings": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Pelt Leggings": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Weaver Leggings": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Gilt Leggings": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Pious Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Adherent Leggings": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Bound Leggings": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Shamanistic Leggings": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Faithful Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Apostle Leggings": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Warlock Leggings": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Cryptic Leggings": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Padded Leggings": {
+  "type": "Boots",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Secured Leggings": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Pelt Leggings": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Weaver Leggings": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Gilt Leggings": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Pious Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Shamanistic Leggings": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Faithful Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Apostle Leggings": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Warlock Leggings": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Cryptic Leggings": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Secured Leggings": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ancient Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Ancient Leggings": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Frayed Shoes": {
+  "type": "Boots",
+  "level": 5,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Threaded Shoes": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Hunting Shoes": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Steelpoint Shoes": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Velour Shoes": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Bladed Shoes": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Wayfarer Shoes": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Silverbuckled Shoes": {
+  "type": "Boots",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Treerunner Shoes": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Wanderer Shoes": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Charmed Shoes": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Quickslip Shoes": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Daggerfoot Shoes": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Frayed Shoes": {
+  "type": "Boots",
+  "level": 5,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Threaded Shoes": {
+  "type": "Boots",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hunting Shoes": {
+  "type": "Boots",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Steelpoint Shoes": {
+  "type": "Boots",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Velour Shoes": {
+  "type": "Boots",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Bladed Shoes": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Treerunner Shoes": {
+  "type": "Boots",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Wanderer Shoes": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Charmed Shoes": {
+  "type": "Boots",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Quickslip Shoes": {
+  "type": "Boots",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Daggerfoot Shoes": {
+  "type": "Boots",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Threaded Shoes": {
+  "type": "Boots",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Hunting Shoes": {
+  "type": "Boots",
+  "level": 40,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Velour Shoes": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Grand Cuisses": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Grand Cuisses": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Grand Cuisses": {
+  "type": "Boots",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Golden Caligae": {
+  "type": "Boots",
+  "level": 12
+ },
+ "Crude Bow": {
+  "type": "Bow",
+  "level": 1
+ },
+ "Shortbow": {
+  "type": "Bow",
+  "level": 5
+ },
+ "Warden Bow": {
+  "type": "Bow",
+  "level": 11
+ },
+ "Recurve Bow": {
+  "type": "Bow",
+  "level": 16
+ },
+ "Composite Bow": {
+  "type": "Bow",
+  "level": 22
+ },
+ "Dualstring Bow": {
+  "type": "Bow",
+  "level": 28
+ },
+ "Cultist Bow": {
+  "type": "Bow",
+  "level": 33
+ },
+ "Zealot Bow": {
+  "type": "Bow",
+  "level": 39
+ },
+ "Artillery Bow": {
+  "type": "Bow",
+  "level": 45
+ },
+ "Tribal Bow": {
+  "type": "Bow",
+  "level": 50
+ },
+ "Greatbow": {
+  "type": "Bow",
+  "level": 52
+ },
+ "Double Limb Bow": {
+  "type": "Bow",
+  "level": 56
+ },
+ "Heavy Bow": {
+  "type": "Bow",
+  "level": 65
+ },
+ "Snakewood Shortbow": {
+  "type": "Bow",
+  "level": 45
+ },
+ "Protector Bow": {
+  "type": "Bow",
+  "level": 48
+ },
+ "Rider Bow": {
+  "type": "Bow",
+  "level": 51
+ },
+ "Twin Bow": {
+  "type": "Bow",
+  "level": 54
+ },
+ "Adherent Bow": {
+  "type": "Bow",
+  "level": 59
+ },
+ "Militant Bow": {
+  "type": "Bow",
+  "level": 62
+ },
+ "Runeforged Crude Bow": {
+  "type": "Bow",
+  "level": 55
+ },
+ "Runeforged Shortbow": {
+  "type": "Bow",
+  "level": 38
+ },
+ "Runeforged Warden Bow": {
+  "type": "Bow",
+  "level": 40
+ },
+ "Runeforged Recurve Bow": {
+  "type": "Bow",
+  "level": 40
+ },
+ "Runeforged Composite Bow": {
+  "type": "Bow",
+  "level": 55
+ },
+ "Runeforged Dualstring Bow": {
+  "type": "Bow",
+  "level": 55
+ },
+ "Runeforged Zealot Bow": {
+  "type": "Bow",
+  "level": 55
+ },
+ "Ironwood Shortbow": {
+  "type": "Bow",
+  "level": 67
+ },
+ "Cavalry Bow": {
+  "type": "Bow",
+  "level": 72
+ },
+ "Guardian Bow": {
+  "type": "Bow",
+  "level": 77
+ },
+ "Gemini Bow": {
+  "type": "Bow",
+  "level": 78
+ },
+ "Fanatic Bow": {
+  "type": "Bow",
+  "level": 79
+ },
+ "Warmonger Bow": {
+  "type": "Bow",
+  "level": 77
+ },
+ "Obliterator Bow": {
+  "type": "Bow",
+  "level": 78
+ },
+ "Heartwood Shortbow": {
+  "type": "Bow",
+  "level": 67
+ },
+ "Crude Claw": {
+  "type": "Claw",
+  "level": 1
+ },
+ "Pict Claw": {
+  "type": "Claw",
+  "level": 6
+ },
+ "Wolfbone Claw": {
+  "type": "Claw",
+  "level": 12
+ },
+ "Forked Claw": {
+  "type": "Claw",
+  "level": 16
+ },
+ "Plated Claw": {
+  "type": "Claw",
+  "level": 22
+ },
+ "Edged Claw": {
+  "type": "Claw",
+  "level": 28
+ },
+ "Arced Claw": {
+  "type": "Claw",
+  "level": 33
+ },
+ "Hooked Claw": {
+  "type": "Claw",
+  "level": 36
+ },
+ "Razorglass Claw": {
+  "type": "Claw",
+  "level": 45
+ },
+ "Sharktooth Claw": {
+  "type": "Claw",
+  "level": 49
+ },
+ "Armoured Claw": {
+  "type": "Claw",
+  "level": 52
+ },
+ "Piercing Claw": {
+  "type": "Claw",
+  "level": 55
+ },
+ "Talon Claw": {
+  "type": "Claw",
+  "level": 65
+ },
+ "Makeshift Crossbow": {
+  "type": "Crossbow",
+  "level": 1
+ },
+ "Tense Crossbow": {
+  "type": "Crossbow",
+  "level": 1
+ },
+ "Sturdy Crossbow": {
+  "type": "Crossbow",
+  "level": 10
+ },
+ "Varnished Crossbow": {
+  "type": "Crossbow",
+  "level": 16
+ },
+ "Dyad Crossbow": {
+  "type": "Crossbow",
+  "level": 20
+ },
+ "Alloy Crossbow": {
+  "type": "Crossbow",
+  "level": 26
+ },
+ "Bombard Crossbow": {
+  "type": "Crossbow",
+  "level": 33
+ },
+ "Construct Crossbow": {
+  "type": "Crossbow",
+  "level": 38
+ },
+ "Blackfire Crossbow": {
+  "type": "Crossbow",
+  "level": 45
+ },
+ "Piercing Crossbow": {
+  "type": "Crossbow",
+  "level": 50
+ },
+ "Cumbrous Crossbow": {
+  "type": "Crossbow",
+  "level": 52
+ },
+ "Dedalian Crossbow": {
+  "type": "Crossbow",
+  "level": 56
+ },
+ "Esoteric Crossbow": {
+  "type": "Crossbow",
+  "level": 65
+ },
+ "Taut Crossbow": {
+  "type": "Crossbow",
+  "level": 45
+ },
+ "Robust Crossbow": {
+  "type": "Crossbow",
+  "level": 48
+ },
+ "Painted Crossbow": {
+  "type": "Crossbow",
+  "level": 51
+ },
+ "Twin Crossbow": {
+  "type": "Crossbow",
+  "level": 54
+ },
+ "Cannonade Crossbow": {
+  "type": "Crossbow",
+  "level": 59
+ },
+ "Bleak Crossbow": {
+  "type": "Crossbow",
+  "level": 62
+ },
+ "Runeforged Makeshift Crossbow": {
+  "type": "Crossbow",
+  "level": 38
+ },
+ "Runeforged Tense Crossbow": {
+  "type": "Crossbow",
+  "level": 38
+ },
+ "Runemastered Tense Crossbow": {
+  "type": "Crossbow",
+  "level": 55
+ },
+ "Runeforged Sturdy Crossbow": {
+  "type": "Crossbow",
+  "level": 38
+ },
+ "Runeforged Dyad Crossbow": {
+  "type": "Crossbow",
+  "level": 40
+ },
+ "Runemastered Dyad Crossbow": {
+  "type": "Crossbow",
+  "level": 65
+ },
+ "Runeforged Bombard Crossbow": {
+  "type": "Crossbow",
+  "level": 55
+ },
+ "Stout Crossbow": {
+  "type": "Crossbow",
+  "level": 67
+ },
+ "Engraved Crossbow": {
+  "type": "Crossbow",
+  "level": 72
+ },
+ "Flexed Crossbow": {
+  "type": "Crossbow",
+  "level": 77
+ },
+ "Gemini Crossbow": {
+  "type": "Crossbow",
+  "level": 78
+ },
+ "Siege Crossbow": {
+  "type": "Crossbow",
+  "level": 79
+ },
+ "Desolate Crossbow": {
+  "type": "Crossbow",
+  "level": 77
+ },
+ "Elegant Crossbow": {
+  "type": "Crossbow",
+  "level": 78
+ },
+ "Trarthan Cannon": {
+  "type": "Crossbow",
+  "level": 65
+ },
+ "Ethereal Blade": {
+  "type": "Dagger",
+  "level": 1
+ },
+ "Glass Shank": {
+  "type": "Dagger",
+  "level": 1
+ },
+ "Crone Knife": {
+  "type": "Dagger",
+  "level": 6
+ },
+ "Simple Dagger": {
+  "type": "Dagger",
+  "level": 12
+ },
+ "Skinning Knife": {
+  "type": "Dagger",
+  "level": 16
+ },
+ "Moon Dagger": {
+  "type": "Dagger",
+  "level": 20
+ },
+ "Engraved Knife": {
+  "type": "Dagger",
+  "level": 27
+ },
+ "Obsidian Dagger": {
+  "type": "Dagger",
+  "level": 33
+ },
+ "Bloodletting Dagger": {
+  "type": "Dagger",
+  "level": 39
+ },
+ "Mail Breaker": {
+  "type": "Dagger",
+  "level": 45
+ },
+ "Kris Knife": {
+  "type": "Dagger",
+  "level": 49
+ },
+ "Parrying Dagger": {
+  "type": "Dagger",
+  "level": 52
+ },
+ "Arcane Dirk": {
+  "type": "Dagger",
+  "level": 56
+ },
+ "Cinquedea": {
+  "type": "Dagger",
+  "level": 65
+ },
+ "Fishing Rod": {
+  "type": "Fishing Rod",
+  "level": 1
+ },
+ "Splintered Flail": {
+  "type": "Flail",
+  "level": 1
+ },
+ "Chain Flail": {
+  "type": "Flail",
+  "level": 6
+ },
+ "Holy Flail": {
+  "type": "Flail",
+  "level": 11
+ },
+ "Iron Flail": {
+  "type": "Flail",
+  "level": 16
+ },
+ "Twin Flail": {
+  "type": "Flail",
+  "level": 20
+ },
+ "Slender Flail": {
+  "type": "Flail",
+  "level": 26
+ },
+ "Stone Flail": {
+  "type": "Flail",
+  "level": 33
+ },
+ "Ring Flail": {
+  "type": "Flail",
+  "level": 38
+ },
+ "Guarded Flail": {
+  "type": "Flail",
+  "level": 45
+ },
+ "Icicle Flail": {
+  "type": "Flail",
+  "level": 47
+ },
+ "Tearing Flail": {
+  "type": "Flail",
+  "level": 52
+ },
+ "Great Flail": {
+  "type": "Flail",
+  "level": 58
+ },
+ "Abyssal Flail": {
+  "type": "Flail",
+  "level": 65
+ },
+ "Thawing Charm": {
+  "type": "Charm",
+  "level": 12
+ },
+ "Staunching Charm": {
+  "type": "Charm",
+  "level": 18
+ },
+ "Antidote Charm": {
+  "type": "Charm",
+  "level": 24
+ },
+ "Dousing Charm": {
+  "type": "Charm",
+  "level": 32
+ },
+ "Grounding Charm": {
+  "type": "Charm",
+  "level": 32
+ },
+ "Stone Charm": {
+  "type": "Charm",
+  "level": 8
+ },
+ "Silver Charm": {
+  "type": "Charm",
+  "level": 10
+ },
+ "Ruby Charm": {
+  "type": "Charm",
+  "level": 5
+ },
+ "Sapphire Charm": {
+  "type": "Charm",
+  "level": 5
+ },
+ "Topaz Charm": {
+  "type": "Charm",
+  "level": 5
+ },
+ "Amethyst Charm": {
+  "type": "Charm",
+  "level": 40
+ },
+ "Golden Charm": {
+  "type": "Charm",
+  "level": 50
+ },
+ "Cleansing Charm": {
+  "type": "Charm",
+  "level": 40
+ },
+ "Lesser Life Flask": {
+  "type": "Flask",
+  "level": 1,
+  "sub": "Life"
+ },
+ "Medium Life Flask": {
+  "type": "Flask",
+  "level": 4,
+  "sub": "Life"
+ },
+ "Greater Life Flask": {
+  "type": "Flask",
+  "level": 10,
+  "sub": "Life"
+ },
+ "Grand Life Flask": {
+  "type": "Flask",
+  "level": 16,
+  "sub": "Life"
+ },
+ "Giant Life Flask": {
+  "type": "Flask",
+  "level": 23,
+  "sub": "Life"
+ },
+ "Colossal Life Flask": {
+  "type": "Flask",
+  "level": 30,
+  "sub": "Life"
+ },
+ "Gargantuan Life Flask": {
+  "type": "Flask",
+  "level": 40,
+  "sub": "Life"
+ },
+ "Transcendent Life Flask": {
+  "type": "Flask",
+  "level": 50,
+  "sub": "Life"
+ },
+ "Ultimate Life Flask": {
+  "type": "Flask",
+  "level": 60,
+  "sub": "Life"
+ },
+ "Lesser Mana Flask": {
+  "type": "Flask",
+  "level": 1,
+  "sub": "Mana"
+ },
+ "Medium Mana Flask": {
+  "type": "Flask",
+  "level": 4,
+  "sub": "Mana"
+ },
+ "Greater Mana Flask": {
+  "type": "Flask",
+  "level": 10,
+  "sub": "Mana"
+ },
+ "Grand Mana Flask": {
+  "type": "Flask",
+  "level": 16,
+  "sub": "Mana"
+ },
+ "Giant Mana Flask": {
+  "type": "Flask",
+  "level": 23,
+  "sub": "Mana"
+ },
+ "Colossal Mana Flask": {
+  "type": "Flask",
+  "level": 30,
+  "sub": "Mana"
+ },
+ "Gargantuan Mana Flask": {
+  "type": "Flask",
+  "level": 40,
+  "sub": "Mana"
+ },
+ "Transcendent Mana Flask": {
+  "type": "Flask",
+  "level": 50,
+  "sub": "Mana"
+ },
+ "Ultimate Mana Flask": {
+  "type": "Flask",
+  "level": 60,
+  "sub": "Mana"
+ },
+ "Twig Focus": {
+  "type": "Focus",
+  "level": 1
+ },
+ "Woven Focus": {
+  "type": "Focus",
+  "level": 6
+ },
+ "Antler Focus": {
+  "type": "Focus",
+  "level": 10
+ },
+ "Engraved Focus": {
+  "type": "Focus",
+  "level": 16
+ },
+ "Tonal Focus": {
+  "type": "Focus",
+  "level": 22
+ },
+ "Crystal Focus": {
+  "type": "Focus",
+  "level": 26
+ },
+ "Voodoo Focus": {
+  "type": "Focus",
+  "level": 33
+ },
+ "Plumed Focus": {
+  "type": "Focus",
+  "level": 36
+ },
+ "Runed Focus": {
+  "type": "Focus",
+  "level": 45
+ },
+ "Whorl Focus": {
+  "type": "Focus",
+  "level": 51
+ },
+ "Elegant Focus": {
+  "type": "Focus",
+  "level": 52
+ },
+ "Attuned Focus": {
+  "type": "Focus",
+  "level": 57
+ },
+ "Magus Focus": {
+  "type": "Focus",
+  "level": 65
+ },
+ "Wreath Focus": {
+  "type": "Focus",
+  "level": 45
+ },
+ "Staghorn Focus": {
+  "type": "Focus",
+  "level": 48
+ },
+ "Jingling Focus": {
+  "type": "Focus",
+  "level": 51
+ },
+ "Arrayed Focus": {
+  "type": "Focus",
+  "level": 54
+ },
+ "Cultist Focus": {
+  "type": "Focus",
+  "level": 59
+ },
+ "Hallowed Focus": {
+  "type": "Focus",
+  "level": 61
+ },
+ "Druidic Focus": {
+  "type": "Focus",
+  "level": 65
+ },
+ "Leyline Focus": {
+  "type": "Focus",
+  "level": 70
+ },
+ "Sacred Focus": {
+  "type": "Focus",
+  "level": 75
+ },
+ "Tasalian Focus": {
+  "type": "Focus",
+  "level": 80
+ },
+ "Runeforged Twig Focus": {
+  "type": "Focus",
+  "level": 1
+ },
+ "Runeforged Woven Focus": {
+  "type": "Focus",
+  "level": 6
+ },
+ "Runeforged Antler Focus": {
+  "type": "Focus",
+  "level": 10
+ },
+ "Runeforged Engraved Focus": {
+  "type": "Focus",
+  "level": 16
+ },
+ "Runeforged Tonal Focus": {
+  "type": "Focus",
+  "level": 22
+ },
+ "Runeforged Crystal Focus": {
+  "type": "Focus",
+  "level": 26
+ },
+ "Runeforged Voodoo Focus": {
+  "type": "Focus",
+  "level": 33
+ },
+ "Runeforged Plumed Focus": {
+  "type": "Focus",
+  "level": 36
+ },
+ "Runeforged Runed Focus": {
+  "type": "Focus",
+  "level": 45
+ },
+ "Runeforged Whorl Focus": {
+  "type": "Focus",
+  "level": 51
+ },
+ "Runeforged Elegant Focus": {
+  "type": "Focus",
+  "level": 52
+ },
+ "Runeforged Attuned Focus": {
+  "type": "Focus",
+  "level": 57
+ },
+ "Runeforged Magus Focus": {
+  "type": "Focus",
+  "level": 65
+ },
+ "Runeforged Arrayed Focus": {
+  "type": "Focus",
+  "level": 54
+ },
+ "Runeforged Cultist Focus": {
+  "type": "Focus",
+  "level": 59
+ },
+ "Runeforged Hallowed Focus": {
+  "type": "Focus",
+  "level": 61
+ },
+ "Runeforged Druidic Focus": {
+  "type": "Focus",
+  "level": 65
+ },
+ "Runeforged Leyline Focus": {
+  "type": "Focus",
+  "level": 70
+ },
+ "Runeforged Sacred Focus": {
+  "type": "Focus",
+  "level": 75
+ },
+ "Runeforged Tasalian Focus": {
+  "type": "Focus",
+  "level": 80
+ },
+ "Runemastered Twig Focus": {
+  "type": "Focus",
+  "level": 38
+ },
+ "Runemastered Woven Focus": {
+  "type": "Focus",
+  "level": 38
+ },
+ "Runemastered Antler Focus": {
+  "type": "Focus",
+  "level": 38
+ },
+ "Runemastered Engraved Focus": {
+  "type": "Focus",
+  "level": 38
+ },
+ "Runemastered Tonal Focus": {
+  "type": "Focus",
+  "level": 38
+ },
+ "Runemastered Crystal Focus": {
+  "type": "Focus",
+  "level": 40
+ },
+ "Runemastered Voodoo Focus": {
+  "type": "Focus",
+  "level": 55
+ },
+ "Runemastered Plumed Focus": {
+  "type": "Focus",
+  "level": 75
+ },
+ "Stocky Mitts": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Riveted Mitts": {
+  "type": "Gloves",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Tempered Mitts": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Bolstered Mitts": {
+  "type": "Gloves",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Moulded Mitts": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Detailed Mitts": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Titan Mitts": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Grand Mitts": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Plated Mitts": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Elegant Mitts": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Ancient Mitts": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Feathered Mitts": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Knightly Mitts": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Ornate Mitts": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Vaal Mitts": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Massive Mitts": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runeforged Stocky Mitts": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Riveted Mitts": {
+  "type": "Gloves",
+  "level": 11,
+  "sub": "Armour"
+ },
+ "Runeforged Tempered Mitts": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Runeforged Bolstered Mitts": {
+  "type": "Gloves",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Runeforged Moulded Mitts": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Runeforged Detailed Mitts": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runeforged Titan Mitts": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Runeforged Grand Mitts": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Ancient Mitts": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Runeforged Feathered Mitts": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Runeforged Knightly Mitts": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Ornate Mitts": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runeforged Vaal Mitts": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Runeforged Massive Mitts": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runemastered Stocky Mitts": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Riveted Mitts": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Tempered Mitts": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Bolstered Mitts": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Moulded Mitts": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Runemastered Titan Mitts": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Suede Bracers": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Firm Bracers": {
+  "type": "Gloves",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Bound Bracers": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Sectioned Bracers": {
+  "type": "Gloves",
+  "level": 28,
+  "sub": "Evasion"
+ },
+ "Spined Bracers": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Fine Bracers": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Hardened Bracers": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Engraved Bracers": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Hunting Bracers": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Swift Bracers": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Refined Bracers": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Spiked Bracers": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Stalking Bracers": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Grand Bracers": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Barbed Bracers": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Polished Bracers": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runeforged Suede Bracers": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Runeforged Firm Bracers": {
+  "type": "Gloves",
+  "level": 11,
+  "sub": "Evasion"
+ },
+ "Runeforged Bound Bracers": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Runeforged Sectioned Bracers": {
+  "type": "Gloves",
+  "level": 28,
+  "sub": "Evasion"
+ },
+ "Runeforged Spined Bracers": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Runeforged Fine Bracers": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Runeforged Hardened Bracers": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Runeforged Engraved Bracers": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Refined Bracers": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Runeforged Spiked Bracers": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Runeforged Stalking Bracers": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Grand Bracers": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runeforged Barbed Bracers": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Runeforged Polished Bracers": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runemastered Suede Bracers": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Firm Bracers": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Sectioned Bracers": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Spined Bracers": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Fine Bracers": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Torn Gloves": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Sombre Gloves": {
+  "type": "Gloves",
+  "level": 12,
+  "sub": "Energy Shield"
+ },
+ "Stitched Gloves": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Jewelled Gloves": {
+  "type": "Gloves",
+  "level": 26,
+  "sub": "Energy Shield"
+ },
+ "Intricate Gloves": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Pauascale Gloves": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Embroidered Gloves": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Adorned Gloves": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Ominous Gloves": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Embellished Gloves": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Energy Shield"
+ },
+ "Baroque Gloves": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Gold Gloves": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Grim Gloves": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Opulent Gloves": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Vaal Gloves": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Sirenscale Gloves": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Torn Gloves": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sombre Gloves": {
+  "type": "Gloves",
+  "level": 12,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Stitched Gloves": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Jewelled Gloves": {
+  "type": "Gloves",
+  "level": 26,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Intricate Gloves": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Pauascale Gloves": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Embroidered Gloves": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Adorned Gloves": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Baroque Gloves": {
+  "type": "Gloves",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Gold Gloves": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Grim Gloves": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Opulent Gloves": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Vaal Gloves": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sirenscale Gloves": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Torn Gloves": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Sombre Gloves": {
+  "type": "Gloves",
+  "level": 39,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Stitched Gloves": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Jewelled Gloves": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Intricate Gloves": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Pauascale Gloves": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Embroidered Gloves": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Ringmail Gauntlets": {
+  "type": "Gloves",
+  "level": 6,
+  "sub": "Armour/Evasion"
+ },
+ "Layered Gauntlets": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Doubled Gauntlets": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Plate Gauntlets": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Burnished Gauntlets": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Ornate Gauntlets": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Ironmail Gauntlets": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Captain Gauntlets": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Zealot Gauntlets": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Steelmail Gauntlets": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Commander Gauntlets": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Cultist Gauntlets": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Blacksteel Gauntlets": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Ringmail Gauntlets": {
+  "type": "Gloves",
+  "level": 6,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Layered Gauntlets": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Doubled Gauntlets": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Plate Gauntlets": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Burnished Gauntlets": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Ornate Gauntlets": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Zealot Gauntlets": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Steelmail Gauntlets": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Commander Gauntlets": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Cultist Gauntlets": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Blacksteel Gauntlets": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Ringmail Gauntlets": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Layered Gauntlets": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Doubled Gauntlets": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Plate Gauntlets": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Burnished Gauntlets": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Ancient Gauntlets": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Rope Cuffs": {
+  "type": "Gloves",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Aged Cuffs": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Goldcast Cuffs": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Kalguuran Cuffs": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Righteous Cuffs": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Signet Cuffs": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Braided Cuffs": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Heirloom Cuffs": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ornate Cuffs": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Bound Cuffs": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Ancient Cuffs": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Gleaming Cuffs": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Adherent Cuffs": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Rope Cuffs": {
+  "type": "Gloves",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Aged Cuffs": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Goldcast Cuffs": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Kalguuran Cuffs": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Righteous Cuffs": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Signet Cuffs": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Ornate Cuffs": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Bound Cuffs": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Ancient Cuffs": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Gleaming Cuffs": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Adherent Cuffs": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Rope Cuffs": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Aged Cuffs": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Goldcast Cuffs": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Verisium Cuffs": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Tethering Bands": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Gauze Wraps": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Linen Wraps": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Spiral Wraps": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Buckled Wraps": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Furtive Wraps": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Utility Wraps": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Bandage Wraps": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Cambric Wraps": {
+  "type": "Gloves",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Adorned Wraps": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "War Wraps": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Elegant Wraps": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Vaal Wraps": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Secured Wraps": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Gauze Wraps": {
+  "type": "Gloves",
+  "level": 1,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Linen Wraps": {
+  "type": "Gloves",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Spiral Wraps": {
+  "type": "Gloves",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Buckled Wraps": {
+  "type": "Gloves",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Furtive Wraps": {
+  "type": "Gloves",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Utility Wraps": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Adorned Wraps": {
+  "type": "Gloves",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged War Wraps": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Elegant Wraps": {
+  "type": "Gloves",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Vaal Wraps": {
+  "type": "Gloves",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Secured Wraps": {
+  "type": "Gloves",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Gauze Wraps": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Linen Wraps": {
+  "type": "Gloves",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Spiral Wraps": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Furtive Wraps": {
+  "type": "Gloves",
+  "level": 55,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Utility Wraps": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Grand Manchettes": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Grand Manchettes": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Grand Manchettes": {
+  "type": "Gloves",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Fists of Stone": {
+  "type": "Gloves",
+  "level": 1
+ },
+ "Runeforged Fists of Stone": {
+  "type": "Gloves",
+  "level": 1
+ },
+ "Rusted Greathelm": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Soldier Greathelm": {
+  "type": "Helmet",
+  "level": 12,
+  "sub": "Armour"
+ },
+ "Wrapped Greathelm": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Spired Greathelm": {
+  "type": "Helmet",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Elite Greathelm": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Warrior Greathelm": {
+  "type": "Helmet",
+  "level": 36,
+  "sub": "Armour"
+ },
+ "Commander Greathelm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Fierce Greathelm": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Sentinel Greathelm": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Goliath Greathelm": {
+  "type": "Helmet",
+  "level": 57,
+  "sub": "Armour"
+ },
+ "Guardian Greathelm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Corroded Greathelm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Mercenary Greathelm": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Armour"
+ },
+ "Homeguard Greathelm": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Elegant Greathelm": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Noble Greathelm": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Warmonger Greathelm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Masked Greathelm": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Paragon Greathelm": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Imperial Greathelm": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runeforged Rusted Greathelm": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Soldier Greathelm": {
+  "type": "Helmet",
+  "level": 12,
+  "sub": "Armour"
+ },
+ "Runeforged Wrapped Greathelm": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Runeforged Spired Greathelm": {
+  "type": "Helmet",
+  "level": 27,
+  "sub": "Armour"
+ },
+ "Runeforged Elite Greathelm": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Runeforged Warrior Greathelm": {
+  "type": "Helmet",
+  "level": 36,
+  "sub": "Armour"
+ },
+ "Runeforged Commander Greathelm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runeforged Fierce Greathelm": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Runeforged Sentinel Greathelm": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Runeforged Goliath Greathelm": {
+  "type": "Helmet",
+  "level": 57,
+  "sub": "Armour"
+ },
+ "Runeforged Guardian Greathelm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Elegant Greathelm": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Runeforged Noble Greathelm": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Runeforged Warmonger Greathelm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Masked Greathelm": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runeforged Paragon Greathelm": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Runeforged Imperial Greathelm": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runemastered Rusted Greathelm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Soldier Greathelm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Wrapped Greathelm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Spired Greathelm": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Armour"
+ },
+ "Runemastered Elite Greathelm": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Runemastered Warrior Greathelm": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Runemastered Fierce Greathelm": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Armour"
+ },
+ "Shabby Hood": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Felt Cap": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Evasion"
+ },
+ "Lace Hood": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Swathed Cap": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Evasion"
+ },
+ "Hunter Hood": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Viper Cap": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Corsair Cap": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Leatherbound Hood": {
+  "type": "Helmet",
+  "level": 50,
+  "sub": "Evasion"
+ },
+ "Velvet Cap": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Covert Hood": {
+  "type": "Helmet",
+  "level": 56,
+  "sub": "Evasion"
+ },
+ "Armoured Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Rotted Hood": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Wool Cap": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Evasion"
+ },
+ "Narrow Hood": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Evasion"
+ },
+ "Wrapped Cap": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Deerstalker Hood": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Woven Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Desert Cap": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Trapper Hood": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Freebooter Cap": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runeforged Shabby Hood": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Evasion"
+ },
+ "Runeforged Felt Cap": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Evasion"
+ },
+ "Runeforged Lace Hood": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Evasion"
+ },
+ "Runeforged Swathed Cap": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Evasion"
+ },
+ "Runeforged Hunter Hood": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Evasion"
+ },
+ "Runeforged Viper Cap": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runeforged Corsair Cap": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion"
+ },
+ "Runeforged Leatherbound Hood": {
+  "type": "Helmet",
+  "level": 50,
+  "sub": "Evasion"
+ },
+ "Runeforged Velvet Cap": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Evasion"
+ },
+ "Runeforged Covert Hood": {
+  "type": "Helmet",
+  "level": 56,
+  "sub": "Evasion"
+ },
+ "Runeforged Armoured Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Wrapped Cap": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Evasion"
+ },
+ "Runeforged Deerstalker Hood": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Evasion"
+ },
+ "Runeforged Woven Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runeforged Desert Cap": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Evasion"
+ },
+ "Runeforged Trapper Hood": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Evasion"
+ },
+ "Runeforged Freebooter Cap": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Evasion"
+ },
+ "Runemastered Shabby Hood": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Felt Cap": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion"
+ },
+ "Runemastered Hunter Hood": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Evasion"
+ },
+ "Runemastered Viper Cap": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Evasion"
+ },
+ "Runemastered Corsair Cap": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Evasion"
+ },
+ "Runemastered Leatherbound Hood": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runemastered Velvet Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Runemastered Covert Hood": {
+  "type": "Helmet",
+  "level": 56,
+  "sub": "Evasion"
+ },
+ "Runemastered Armoured Cap": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion"
+ },
+ "Twig Circlet": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Wicker Tiara": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Energy Shield"
+ },
+ "Beaded Circlet": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Chain Tiara": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Energy Shield"
+ },
+ "Feathered Tiara": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Gold Circlet": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Vermeil Circlet": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Jade Tiara": {
+  "type": "Helmet",
+  "level": 50,
+  "sub": "Energy Shield"
+ },
+ "Noble Circlet": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Twilight Tiara": {
+  "type": "Helmet",
+  "level": 58,
+  "sub": "Energy Shield"
+ },
+ "Magus Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Druidic Circlet": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Avian Tiara": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Energy Shield"
+ },
+ "Desert Circlet": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Energy Shield"
+ },
+ "Sandsworn Tiara": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Jungle Tiara": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Skycrown Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Sorcerous Tiara": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Kamasan Tiara": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Ancestral Tiara": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Twig Circlet": {
+  "type": "Helmet",
+  "level": 1,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Wicker Tiara": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Beaded Circlet": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Chain Tiara": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Feathered Tiara": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Gold Circlet": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Vermeil Circlet": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Jade Tiara": {
+  "type": "Helmet",
+  "level": 50,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Noble Circlet": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Twilight Tiara": {
+  "type": "Helmet",
+  "level": 58,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Magus Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sandsworn Tiara": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Jungle Tiara": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Skycrown Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Sorcerous Tiara": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Kamasan Tiara": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Energy Shield"
+ },
+ "Runeforged Ancestral Tiara": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Twig Circlet": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Wicker Tiara": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Beaded Circlet": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Chain Tiara": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Feathered Tiara": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Gold Circlet": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Vermeil Circlet": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Jade Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Twilight Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Runemastered Magus Tiara": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Energy Shield"
+ },
+ "Brimmed Helm": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Armour/Evasion"
+ },
+ "Guarded Helm": {
+  "type": "Helmet",
+  "level": 11,
+  "sub": "Armour/Evasion"
+ },
+ "Visored Helm": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Cowled Helm": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Shielded Helm": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Closed Helm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Decorated Helm": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Gallant Helm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Domed Helm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Engraved Helm": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Armour/Evasion"
+ },
+ "Soldier Helm": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Cabalist Helm": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Cassis Helm": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Warded Helm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Cryptic Helm": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Champion Helm": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Gladiatorial Helm": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Brimmed Helm": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Guarded Helm": {
+  "type": "Helmet",
+  "level": 11,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Visored Helm": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Cowled Helm": {
+  "type": "Helmet",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Shielded Helm": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Closed Helm": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Decorated Helm": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Gallant Helm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Cabalist Helm": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Gladiatorial Helm": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Warded Helm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Cryptic Helm": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Champion Helm": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Brimmed Helm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Guarded Helm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Visored Helm": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Cowled Helm": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Shielded Helm": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Decorated Helm": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Ancient Visor": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Ancient Visor": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Iron Crown": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Horned Crown": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Armour/Energy Shield"
+ },
+ "Cultist Crown": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Martyr Crown": {
+  "type": "Helmet",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Heavy Crown": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Spiritbone Crown": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Lavish Crown": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Archon Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Mailed Crown": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Forest Crown": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Armour/Energy Shield"
+ },
+ "Zealot Crown": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Hallowed Crown": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Inquisitor Crown": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Druidic Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Saintly Crown": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Divine Crown": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Cryptic Crown": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Iron Crown": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Horned Crown": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Cultist Crown": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Martyr Crown": {
+  "type": "Helmet",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Heavy Crown": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Spiritbone Crown": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Lavish Crown": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Archon Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Hallowed Crown": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Inquisitor Crown": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Druidic Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Saintly Crown": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Divine Crown": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Cryptic Crown": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Iron Crown": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Horned Crown": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Cultist Crown": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Martyr Crown": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Heavy Crown": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Spiritbone Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Tenebrous Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Tenebrous Crown": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Hewn Mask": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Face Mask": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Hooded Mask": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Veiled Mask": {
+  "type": "Helmet",
+  "level": 28,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Tribal Mask": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Solid Mask": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Shaded Mask": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Death Mask": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Oak Mask": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Bandit Mask": {
+  "type": "Helmet",
+  "level": 48,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Skulking Mask": {
+  "type": "Helmet",
+  "level": 51,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Pariah Mask": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Avian Mask": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Brigand Mask": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Faridun Mask": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Soaring Mask": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Grinning Mask": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hewn Mask": {
+  "type": "Helmet",
+  "level": 5,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Face Mask": {
+  "type": "Helmet",
+  "level": 10,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Hooded Mask": {
+  "type": "Helmet",
+  "level": 16,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Veiled Mask": {
+  "type": "Helmet",
+  "level": 28,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Tribal Mask": {
+  "type": "Helmet",
+  "level": 33,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Solid Mask": {
+  "type": "Helmet",
+  "level": 45,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Shaded Mask": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Death Mask": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Pariah Mask": {
+  "type": "Helmet",
+  "level": 54,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Avian Mask": {
+  "type": "Helmet",
+  "level": 59,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Brigand Mask": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Faridun Mask": {
+  "type": "Helmet",
+  "level": 70,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Soaring Mask": {
+  "type": "Helmet",
+  "level": 75,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runeforged Grinning Mask": {
+  "type": "Helmet",
+  "level": 80,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Hewn Mask": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Face Mask": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Hooded Mask": {
+  "type": "Helmet",
+  "level": 38,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Veiled Mask": {
+  "type": "Helmet",
+  "level": 40,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Tribal Mask": {
+  "type": "Helmet",
+  "level": 52,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Solid Mask": {
+  "type": "Helmet",
+  "level": 55,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Runemastered Death Mask": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Evasion/Energy Shield"
+ },
+ "Grand Visage": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runeforged Grand Visage": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Runemastered Grand Visage": {
+  "type": "Helmet",
+  "level": 65,
+  "sub": "Armour/Evasion/Energy Shield"
+ },
+ "Golden Wreath": {
+  "type": "Helmet",
+  "level": 12
+ },
+ "Golden Visage": {
+  "type": "Helmet",
+  "level": 12
+ },
+ "Guarding Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Combat Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Caster Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Decrepifying Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Deflective Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Commanding Arm": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Arm"
+ },
+ "Evasive Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Sprinters Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Sturdy Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Surefooted Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Calm Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Restorative Leg": {
+  "type": "Transcendent Limb",
+  "level": 1,
+  "sub": "Transcendent Leg"
+ },
+ "Ruby": {
+  "type": "Jewel",
+  "level": 1
+ },
+ "Emerald": {
+  "type": "Jewel",
+  "level": 1
+ },
+ "Sapphire": {
+  "type": "Jewel",
+  "level": 1
+ },
+ "Diamond": {
+  "type": "Jewel",
+  "level": 1
+ },
+ "Time-Lost Ruby": {
+  "type": "Jewel",
+  "level": 1,
+  "sub": "Radius"
+ },
+ "Time-Lost Emerald": {
+  "type": "Jewel",
+  "level": 1,
+  "sub": "Radius"
+ },
+ "Time-Lost Sapphire": {
+  "type": "Jewel",
+  "level": 1,
+  "sub": "Radius"
+ },
+ "Time-Lost Diamond": {
+  "type": "Jewel",
+  "level": 1,
+  "sub": "Radius"
+ },
+ "Timeless Jewel": {
+  "type": "Jewel",
+  "level": 1,
+  "sub": "Timeless"
+ },
+ "Wooden Club": {
+  "type": "One Hand Mace",
+  "level": 1
+ },
+ "Smithing Hammer": {
+  "type": "One Hand Mace",
+  "level": 1
+ },
+ "Slim Mace": {
+  "type": "One Hand Mace",
+  "level": 10
+ },
+ "Spiked Club": {
+  "type": "One Hand Mace",
+  "level": 16
+ },
+ "Warpick": {
+  "type": "One Hand Mace",
+  "level": 22
+ },
+ "Plated Mace": {
+  "type": "One Hand Mace",
+  "level": 26
+ },
+ "Brigand Mace": {
+  "type": "One Hand Mace",
+  "level": 33
+ },
+ "Construct Hammer": {
+  "type": "One Hand Mace",
+  "level": 36
+ },
+ "Morning Star": {
+  "type": "One Hand Mace",
+  "level": 45
+ },
+ "Jade Club": {
+  "type": "One Hand Mace",
+  "level": 49
+ },
+ "Lumen Mace": {
+  "type": "One Hand Mace",
+  "level": 52
+ },
+ "Execratus Hammer": {
+  "type": "One Hand Mace",
+  "level": 55
+ },
+ "Torment Club": {
+  "type": "One Hand Mace",
+  "level": 65
+ },
+ "Runemastered Torment Club": {
+  "type": "One Hand Mace",
+  "level": 65
+ },
+ "Kalguuran Forgehammer": {
+  "type": "One Hand Mace",
+  "level": 47
+ },
+ "Calescent Hammer": {
+  "type": "One Hand Mace",
+  "level": 45
+ },
+ "Flared Mace": {
+  "type": "One Hand Mace",
+  "level": 48
+ },
+ "Battle Pick": {
+  "type": "One Hand Mace",
+  "level": 51
+ },
+ "Marching Mace": {
+  "type": "One Hand Mace",
+  "level": 54
+ },
+ "Runeforged Marching Mace": {
+  "type": "One Hand Mace",
+  "level": 65
+ },
+ "Bandit Mace": {
+  "type": "One Hand Mace",
+  "level": 59
+ },
+ "Structured Hammer": {
+  "type": "One Hand Mace",
+  "level": 62
+ },
+ "Runeforged Wooden Club": {
+  "type": "One Hand Mace",
+  "level": 38
+ },
+ "Runemastered Wooden Club": {
+  "type": "One Hand Mace",
+  "level": 55
+ },
+ "Runeforged Slim Mace": {
+  "type": "One Hand Mace",
+  "level": 38
+ },
+ "Runeforged Spiked Club": {
+  "type": "One Hand Mace",
+  "level": 40
+ },
+ "Runeforged Warpick": {
+  "type": "One Hand Mace",
+  "level": 38
+ },
+ "Runeforged Kalguuran Forgehammer": {
+  "type": "One Hand Mace",
+  "level": 65
+ },
+ "Runeforged Morning Star": {
+  "type": "One Hand Mace",
+  "level": 65
+ },
+ "Flanged Mace": {
+  "type": "One Hand Mace",
+  "level": 67
+ },
+ "Crown Mace": {
+  "type": "One Hand Mace",
+  "level": 72
+ },
+ "Molten Hammer": {
+  "type": "One Hand Mace",
+  "level": 77
+ },
+ "Strife Pick": {
+  "type": "One Hand Mace",
+  "level": 78
+ },
+ "Fortified Hammer": {
+  "type": "One Hand Mace",
+  "level": 79
+ },
+ "Marauding Mace": {
+  "type": "One Hand Mace",
+  "level": 77
+ },
+ "Akoyan Club": {
+  "type": "One Hand Mace",
+  "level": 78
+ },
+ "Felled Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 1
+ },
+ "Oak Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 1
+ },
+ "Forge Maul": {
+  "type": "Two Hand Mace",
+  "level": 11
+ },
+ "Studded Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 16
+ },
+ "Cultist Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 22
+ },
+ "Temple Maul": {
+  "type": "Two Hand Mace",
+  "level": 28
+ },
+ "Leaden Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 33
+ },
+ "Crumbling Maul": {
+  "type": "Two Hand Mace",
+  "level": 38
+ },
+ "Pointed Maul": {
+  "type": "Two Hand Mace",
+  "level": 45
+ },
+ "Totemic Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 50
+ },
+ "Greatmace": {
+  "type": "Two Hand Mace",
+  "level": 52
+ },
+ "Precise Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 54
+ },
+ "Giant Maul": {
+  "type": "Two Hand Mace",
+  "level": 65
+ },
+ "Snakewood Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 45
+ },
+ "Blacksmith Maul": {
+  "type": "Two Hand Mace",
+  "level": 48
+ },
+ "Zealot Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 51
+ },
+ "Solemn Maul": {
+  "type": "Two Hand Mace",
+  "level": 54
+ },
+ "Heavy Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 59
+ },
+ "Disintegrating Maul": {
+  "type": "Two Hand Mace",
+  "level": 62
+ },
+ "Runeforged Felled Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 38
+ },
+ "Runemastered Felled Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Oak Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 38
+ },
+ "Runemastered Oak Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Forge Maul": {
+  "type": "Two Hand Mace",
+  "level": 40
+ },
+ "Runeforged Studded Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 38
+ },
+ "Runemastered Studded Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Cultist Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 40
+ },
+ "Runeforged Temple Maul": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Leaden Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Crumbling Maul": {
+  "type": "Two Hand Mace",
+  "level": 55
+ },
+ "Runeforged Pointed Maul": {
+  "type": "Two Hand Mace",
+  "level": 65
+ },
+ "Anvil Maul": {
+  "type": "Two Hand Mace",
+  "level": 67
+ },
+ "Sacred Maul": {
+  "type": "Two Hand Mace",
+  "level": 72
+ },
+ "Ironwood Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 77
+ },
+ "Fanatic Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 78
+ },
+ "Ruination Maul": {
+  "type": "Two Hand Mace",
+  "level": 79
+ },
+ "Massive Greathammer": {
+  "type": "Two Hand Mace",
+  "level": 77
+ },
+ "Tawhoan Greatclub": {
+  "type": "Two Hand Mace",
+  "level": 78
+ },
+ "Aberrant Sledge": {
+  "type": "Two Hand Mace",
+  "level": 70
+ },
+ "Runemastered Aberrant Sledge": {
+  "type": "Two Hand Mace",
+  "level": 70
+ },
+ "Broadhead Quiver": {
+  "type": "Quiver",
+  "level": 1
+ },
+ "Fire Quiver": {
+  "type": "Quiver",
+  "level": 8
+ },
+ "Sacral Quiver": {
+  "type": "Quiver",
+  "level": 16
+ },
+ "Two-Point Quiver": {
+  "type": "Quiver",
+  "level": 24
+ },
+ "Blunt Quiver": {
+  "type": "Quiver",
+  "level": 32
+ },
+ "Toxic Quiver": {
+  "type": "Quiver",
+  "level": 39
+ },
+ "Serrated Quiver": {
+  "type": "Quiver",
+  "level": 44
+ },
+ "Primed Quiver": {
+  "type": "Quiver",
+  "level": 51
+ },
+ "Penetrating Quiver": {
+  "type": "Quiver",
+  "level": 55
+ },
+ "Volant Quiver": {
+  "type": "Quiver",
+  "level": 60
+ },
+ "Visceral Quiver": {
+  "type": "Quiver",
+  "level": 64
+ },
+ "Golden Hoop": {
+  "type": "Ring",
+  "level": 12
+ },
+ "Iron Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Lazuli Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Ruby Ring": {
+  "type": "Ring",
+  "level": 8
+ },
+ "Sapphire Ring": {
+  "type": "Ring",
+  "level": 12
+ },
+ "Topaz Ring": {
+  "type": "Ring",
+  "level": 16
+ },
+ "Amethyst Ring": {
+  "type": "Ring",
+  "level": 20
+ },
+ "Emerald Ring": {
+  "type": "Ring",
+  "level": 26
+ },
+ "Pearl Ring": {
+  "type": "Ring",
+  "level": 32
+ },
+ "Prismatic Ring": {
+  "type": "Ring",
+  "level": 35
+ },
+ "Gold Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Unset Ring": {
+  "type": "Ring",
+  "level": 44
+ },
+ "Abyssal Signet": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Two-Stone Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Biostatic Ring": {
+  "type": "Ring",
+  "level": 52
+ },
+ "Vitalic Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Mnemonic Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Kinetic Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Oneiric Ring": {
+  "type": "Ring",
+  "level": 47
+ },
+ "Grasping Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Dusk Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Gloam Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Penumbra Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Tenebrous Ring": {
+  "type": "Ring",
+  "level": 1
+ },
+ "Breach Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Refined Breach Ring": {
+  "type": "Ring",
+  "level": 40
+ },
+ "Rattling Sceptre": {
+  "type": "Sceptre",
+  "level": 1
+ },
+ "Stoic Sceptre": {
+  "type": "Sceptre",
+  "level": 6
+ },
+ "Lupine Sceptre": {
+  "type": "Sceptre",
+  "level": 12
+ },
+ "Omen Sceptre": {
+  "type": "Sceptre",
+  "level": 16
+ },
+ "Ochre Sceptre": {
+  "type": "Sceptre",
+  "level": 21
+ },
+ "Shrine Sceptre": {
+  "type": "Sceptre",
+  "level": 26
+ },
+ "Devouring Sceptre": {
+  "type": "Sceptre",
+  "level": 33
+ },
+ "Clasped Sceptre": {
+  "type": "Sceptre",
+  "level": 36
+ },
+ "Devotional Sceptre": {
+  "type": "Sceptre",
+  "level": 45
+ },
+ "Wrath Sceptre": {
+  "type": "Sceptre",
+  "level": 49
+ },
+ "Aromatic Sceptre": {
+  "type": "Sceptre",
+  "level": 52
+ },
+ "Pious Sceptre": {
+  "type": "Sceptre",
+  "level": 58
+ },
+ "Hallowed Sceptre": {
+  "type": "Sceptre",
+  "level": 65
+ },
+ "Splintered Tower Shield": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Painted Tower Shield": {
+  "type": "Shield",
+  "level": 6,
+  "sub": "Armour"
+ },
+ "Braced Tower Shield": {
+  "type": "Shield",
+  "level": 12,
+  "sub": "Armour"
+ },
+ "Barricade Tower Shield": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Effigial Tower Shield": {
+  "type": "Shield",
+  "level": 21,
+  "sub": "Armour"
+ },
+ "Rampart Tower Shield": {
+  "type": "Shield",
+  "level": 28,
+  "sub": "Armour"
+ },
+ "Heraldric Tower Shield": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Stone Tower Shield": {
+  "type": "Shield",
+  "level": 36,
+  "sub": "Armour"
+ },
+ "Crucible Tower Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Ancestor Tower Shield": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Armour"
+ },
+ "Phalanx Tower Shield": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Defiant Tower Shield": {
+  "type": "Shield",
+  "level": 58,
+  "sub": "Armour"
+ },
+ "Blacksteel Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Aged Tower Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Metalworked Tower Shield": {
+  "type": "Shield",
+  "level": 48,
+  "sub": "Armour"
+ },
+ "Cultist Tower Shield": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Armour"
+ },
+ "Bulwark Tower Shield": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Noble Tower Shield": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Goldworked Tower Shield": {
+  "type": "Shield",
+  "level": 61,
+  "sub": "Armour"
+ },
+ "Royal Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Fortress Tower Shield": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Vaal Tower Shield": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Tawhoan Tower Shield": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runeforged Splintered Tower Shield": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour"
+ },
+ "Runeforged Painted Tower Shield": {
+  "type": "Shield",
+  "level": 6,
+  "sub": "Armour"
+ },
+ "Runeforged Braced Tower Shield": {
+  "type": "Shield",
+  "level": 12,
+  "sub": "Armour"
+ },
+ "Runeforged Barricade Tower Shield": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour"
+ },
+ "Runeforged Effigial Tower Shield": {
+  "type": "Shield",
+  "level": 21,
+  "sub": "Armour"
+ },
+ "Runeforged Rampart Tower Shield": {
+  "type": "Shield",
+  "level": 28,
+  "sub": "Armour"
+ },
+ "Runeforged Heraldric Tower Shield": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour"
+ },
+ "Runeforged Stone Tower Shield": {
+  "type": "Shield",
+  "level": 36,
+  "sub": "Armour"
+ },
+ "Runeforged Crucible Tower Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour"
+ },
+ "Runeforged Ancestor Tower Shield": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Armour"
+ },
+ "Runeforged Phalanx Tower Shield": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour"
+ },
+ "Runeforged Defiant Tower Shield": {
+  "type": "Shield",
+  "level": 58,
+  "sub": "Armour"
+ },
+ "Runeforged Blacksteel Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Bulwark Tower Shield": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour"
+ },
+ "Runeforged Noble Tower Shield": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour"
+ },
+ "Runeforged Goldworked Tower Shield": {
+  "type": "Shield",
+  "level": 61,
+  "sub": "Armour"
+ },
+ "Runeforged Royal Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runeforged Fortress Tower Shield": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runeforged Vaal Tower Shield": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Runeforged Tawhoan Tower Shield": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour"
+ },
+ "Runemastered Splintered Tower Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Painted Tower Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Braced Tower Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Barricade Tower Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Effigial Tower Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour"
+ },
+ "Runemastered Rampart Tower Shield": {
+  "type": "Shield",
+  "level": 40,
+  "sub": "Armour"
+ },
+ "Runemastered Heraldric Tower Shield": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Armour"
+ },
+ "Runemastered Crucible Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runemastered Blacksteel Tower Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour"
+ },
+ "Runemastered Vaal Tower Shield": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour"
+ },
+ "Glacial Fortress": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Runemastered Glacial Fortress": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour"
+ },
+ "Leather Buckler": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Wooden Buckler": {
+  "type": "Shield",
+  "level": 5,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Plated Buckler": {
+  "type": "Shield",
+  "level": 11,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Iron Buckler": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Ridged Buckler": {
+  "type": "Shield",
+  "level": 22,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Spiked Buckler": {
+  "type": "Shield",
+  "level": 26,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Ringed Buckler": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Edged Buckler": {
+  "type": "Shield",
+  "level": 39,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Laminate Buckler": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Pearl Buckler": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Ornate Buckler": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Array Buckler": {
+  "type": "Shield",
+  "level": 55,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Aegis Buckler": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Oak Buckler": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Painted Buckler": {
+  "type": "Shield",
+  "level": 48,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Coiled Buckler": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Spikeward Buckler": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Jingling Buckler": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Bladeguard Buckler": {
+  "type": "Shield",
+  "level": 61,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Gutspike Buckler": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Ancient Buckler": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Desert Buckler": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Leather Buckler": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Wooden Buckler": {
+  "type": "Shield",
+  "level": 5,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Plated Buckler": {
+  "type": "Shield",
+  "level": 11,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Iron Buckler": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Ridged Buckler": {
+  "type": "Shield",
+  "level": 22,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Spiked Buckler": {
+  "type": "Shield",
+  "level": 26,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Ringed Buckler": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Edged Buckler": {
+  "type": "Shield",
+  "level": 39,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Laminate Buckler": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Pearl Buckler": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Ornate Buckler": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Array Buckler": {
+  "type": "Shield",
+  "level": 55,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Aegis Buckler": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Spikeward Buckler": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Jingling Buckler": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Bladeguard Buckler": {
+  "type": "Shield",
+  "level": 61,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Gutspike Buckler": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Ancient Buckler": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runeforged Desert Buckler": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Leather Buckler": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Wooden Buckler": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Plated Buckler": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Iron Buckler": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Ridged Buckler": {
+  "type": "Shield",
+  "level": 40,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Spiked Buckler": {
+  "type": "Shield",
+  "level": 40,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Ornate Buckler": {
+  "type": "Shield",
+  "level": 55,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Runemastered Array Buckler": {
+  "type": "Shield",
+  "level": 60,
+  "sub": "Evasion",
+  "buckler": true
+ },
+ "Hardwood Targe": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour/Evasion"
+ },
+ "Pelage Targe": {
+  "type": "Shield",
+  "level": 8,
+  "sub": "Armour/Evasion"
+ },
+ "Studded Targe": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Crescent Targe": {
+  "type": "Shield",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Chiseled Targe": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Feathered Targe": {
+  "type": "Shield",
+  "level": 37,
+  "sub": "Armour/Evasion"
+ },
+ "Stratified Targe": {
+  "type": "Shield",
+  "level": 46,
+  "sub": "Armour/Evasion"
+ },
+ "Carved Targe": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Mosaic Targe": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Aureate Targe": {
+  "type": "Shield",
+  "level": 57,
+  "sub": "Armour/Evasion"
+ },
+ "Grand Targe": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Ironwood Targe": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour/Evasion"
+ },
+ "Fur-lined Targe": {
+  "type": "Shield",
+  "level": 48,
+  "sub": "Armour/Evasion"
+ },
+ "Mercenary Targe": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Polished Targe": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Stone Targe": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Avian Targe": {
+  "type": "Shield",
+  "level": 62,
+  "sub": "Armour/Evasion"
+ },
+ "Mammoth Targe": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Baroque Targe": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Soaring Targe": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Golden Targe": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Hardwood Targe": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Pelage Targe": {
+  "type": "Shield",
+  "level": 8,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Studded Targe": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Crescent Targe": {
+  "type": "Shield",
+  "level": 26,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Chiseled Targe": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Feathered Targe": {
+  "type": "Shield",
+  "level": 37,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Stratified Targe": {
+  "type": "Shield",
+  "level": 46,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Carved Targe": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Mosaic Targe": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Aureate Targe": {
+  "type": "Shield",
+  "level": 57,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Grand Targe": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Polished Targe": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Stone Targe": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Avian Targe": {
+  "type": "Shield",
+  "level": 62,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Mammoth Targe": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Baroque Targe": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Soaring Targe": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour/Evasion"
+ },
+ "Runeforged Golden Targe": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Hardwood Targe": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Crescent Targe": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour/Evasion"
+ },
+ "Venerable Defender": {
+  "type": "Shield",
+  "level": 62,
+  "sub": "Armour/Evasion"
+ },
+ "Runemastered Venerable Defender": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Evasion"
+ },
+ "Blazon Crest Shield": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour/Energy Shield"
+ },
+ "Sigil Crest Shield": {
+  "type": "Shield",
+  "level": 7,
+  "sub": "Armour/Energy Shield"
+ },
+ "Emblem Crest Shield": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Jingling Crest Shield": {
+  "type": "Shield",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Sectarian Crest Shield": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Omen Crest Shield": {
+  "type": "Shield",
+  "level": 36,
+  "sub": "Armour/Energy Shield"
+ },
+ "Wayward Crest Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Seer Crest Shield": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Armour/Energy Shield"
+ },
+ "Stoic Crest Shield": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Empyreal Crest Shield": {
+  "type": "Shield",
+  "level": 57,
+  "sub": "Armour/Energy Shield"
+ },
+ "Deified Crest Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Painted Crest Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Engraved Crest Shield": {
+  "type": "Shield",
+  "level": 48,
+  "sub": "Armour/Energy Shield"
+ },
+ "Descry Crest Shield": {
+  "type": "Shield",
+  "level": 51,
+  "sub": "Armour/Energy Shield"
+ },
+ "Dekharan Crest Shield": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Quartered Crest Shield": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Glowering Crest Shield": {
+  "type": "Shield",
+  "level": 62,
+  "sub": "Armour/Energy Shield"
+ },
+ "Intricate Crest Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Sekheman Crest Shield": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Vaal Crest Shield": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Blacksteel Crest Shield": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Blazon Crest Shield": {
+  "type": "Shield",
+  "level": 1,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Sigil Crest Shield": {
+  "type": "Shield",
+  "level": 7,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Emblem Crest Shield": {
+  "type": "Shield",
+  "level": 16,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Jingling Crest Shield": {
+  "type": "Shield",
+  "level": 28,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Sectarian Crest Shield": {
+  "type": "Shield",
+  "level": 33,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Omen Crest Shield": {
+  "type": "Shield",
+  "level": 36,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Wayward Crest Shield": {
+  "type": "Shield",
+  "level": 45,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Seer Crest Shield": {
+  "type": "Shield",
+  "level": 50,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Stoic Crest Shield": {
+  "type": "Shield",
+  "level": 52,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Empyreal Crest Shield": {
+  "type": "Shield",
+  "level": 57,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Deified Crest Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Dekharan Crest Shield": {
+  "type": "Shield",
+  "level": 54,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Quartered Crest Shield": {
+  "type": "Shield",
+  "level": 59,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Glowering Crest Shield": {
+  "type": "Shield",
+  "level": 62,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Intricate Crest Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Sekheman Crest Shield": {
+  "type": "Shield",
+  "level": 70,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Vaal Crest Shield": {
+  "type": "Shield",
+  "level": 75,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runeforged Blacksteel Crest Shield": {
+  "type": "Shield",
+  "level": 80,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Blazon Crest Shield": {
+  "type": "Shield",
+  "level": 40,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Sigil Crest Shield": {
+  "type": "Shield",
+  "level": 40,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Emblem Crest Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Jingling Crest Shield": {
+  "type": "Shield",
+  "level": 38,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Omen Crest Shield": {
+  "type": "Shield",
+  "level": 48,
+  "sub": "Armour/Energy Shield"
+ },
+ "Runemastered Intricate Crest Shield": {
+  "type": "Shield",
+  "level": 65,
+  "sub": "Armour/Energy Shield"
+ },
+ "Golden Flame": {
+  "type": "Shield",
+  "level": 15
+ },
+ "Hardwood Spear": {
+  "type": "Spear",
+  "level": 1
+ },
+ "Ironhead Spear": {
+  "type": "Spear",
+  "level": 5
+ },
+ "Hunting Spear": {
+  "type": "Spear",
+  "level": 10
+ },
+ "Winged Spear": {
+  "type": "Spear",
+  "level": 16
+ },
+ "War Spear": {
+  "type": "Spear",
+  "level": 21
+ },
+ "Forked Spear": {
+  "type": "Spear",
+  "level": 26
+ },
+ "Barbed Spear": {
+  "type": "Spear",
+  "level": 33
+ },
+ "Broad Spear": {
+  "type": "Spear",
+  "level": 40
+ },
+ "Crossblade Spear": {
+  "type": "Spear",
+  "level": 45
+ },
+ "Seaglass Spear": {
+  "type": "Spear",
+  "level": 51
+ },
+ "Sword Spear": {
+  "type": "Spear",
+  "level": 52
+ },
+ "Striking Spear": {
+  "type": "Spear",
+  "level": 55
+ },
+ "Helix Spear": {
+  "type": "Spear",
+  "level": 65
+ },
+ "Steelhead Spear": {
+  "type": "Spear",
+  "level": 45
+ },
+ "Coursing Spear": {
+  "type": "Spear",
+  "level": 48
+ },
+ "Swift Spear": {
+  "type": "Spear",
+  "level": 51
+ },
+ "Branched Spear": {
+  "type": "Spear",
+  "level": 54
+ },
+ "Jagged Spear": {
+  "type": "Spear",
+  "level": 59
+ },
+ "Massive Spear": {
+  "type": "Spear",
+  "level": 62
+ },
+ "Runeforged Hardwood Spear": {
+  "type": "Spear",
+  "level": 40
+ },
+ "Runeforged Ironhead Spear": {
+  "type": "Spear",
+  "level": 38
+ },
+ "Runemastered Ironhead Spear": {
+  "type": "Spear",
+  "level": 55
+ },
+ "Runeforged Hunting Spear": {
+  "type": "Spear",
+  "level": 38
+ },
+ "Runeforged Winged Spear": {
+  "type": "Spear",
+  "level": 40
+ },
+ "Runeforged War Spear": {
+  "type": "Spear",
+  "level": 40
+ },
+ "Runeforged Forked Spear": {
+  "type": "Spear",
+  "level": 55
+ },
+ "Runeforged Barbed Spear": {
+  "type": "Spear",
+  "level": 55
+ },
+ "Orichalcum Spear": {
+  "type": "Spear",
+  "level": 67
+ },
+ "Soaring Spear": {
+  "type": "Spear",
+  "level": 70
+ },
+ "Pronged Spear": {
+  "type": "Spear",
+  "level": 72
+ },
+ "Stalking Spear": {
+  "type": "Spear",
+  "level": 77
+ },
+ "Flying Spear": {
+  "type": "Spear",
+  "level": 78
+ },
+ "Grand Spear": {
+  "type": "Spear",
+  "level": 79
+ },
+ "Spiked Spear": {
+  "type": "Spear",
+  "level": 77
+ },
+ "Guardian Spear": {
+  "type": "Spear",
+  "level": 75
+ },
+ "Akoyan Spear": {
+  "type": "Spear",
+  "level": 78
+ },
+ "Ashen Staff": {
+  "type": "Staff",
+  "level": 1
+ },
+ "Gelid Staff": {
+  "type": "Staff",
+  "level": 1
+ },
+ "Voltaic Staff": {
+  "type": "Staff",
+  "level": 1
+ },
+ "Spriggan Staff": {
+  "type": "Staff",
+  "level": 11
+ },
+ "Pyrophyte Staff": {
+  "type": "Staff",
+  "level": 16
+ },
+ "Chiming Staff": {
+  "type": "Staff",
+  "level": 25
+ },
+ "Rending Staff": {
+  "type": "Staff",
+  "level": 33
+ },
+ "Reaping Staff": {
+  "type": "Staff",
+  "level": 38
+ },
+ "Icicle Staff": {
+  "type": "Staff",
+  "level": 45
+ },
+ "Roaring Staff": {
+  "type": "Staff",
+  "level": 49
+ },
+ "Paralysing Staff": {
+  "type": "Staff",
+  "level": 52
+ },
+ "Sanctified Staff": {
+  "type": "Staff",
+  "level": 56
+ },
+ "Dark Staff": {
+  "type": "Staff",
+  "level": 65
+ },
+ "Ravenous Staff": {
+  "type": "Staff",
+  "level": 65
+ },
+ "Permafrost Staff": {
+  "type": "Staff",
+  "level": 75
+ },
+ "Reflecting Staff": {
+  "type": "Staff",
+  "level": 70
+ },
+ "Perching Staff": {
+  "type": "Staff",
+  "level": 65
+ },
+ "Wrapped Quarterstaff": {
+  "type": "Staff",
+  "level": 1,
+  "sub": "Warstaff"
+ },
+ "Long Quarterstaff": {
+  "type": "Staff",
+  "level": 1,
+  "sub": "Warstaff"
+ },
+ "Gothic Quarterstaff": {
+  "type": "Staff",
+  "level": 11,
+  "sub": "Warstaff"
+ },
+ "Crackling Quarterstaff": {
+  "type": "Staff",
+  "level": 16,
+  "sub": "Warstaff"
+ },
+ "Crescent Quarterstaff": {
+  "type": "Staff",
+  "level": 20,
+  "sub": "Warstaff"
+ },
+ "Steelpoint Quarterstaff": {
+  "type": "Staff",
+  "level": 28,
+  "sub": "Warstaff"
+ },
+ "Slicing Quarterstaff": {
+  "type": "Staff",
+  "level": 33,
+  "sub": "Warstaff"
+ },
+ "Barrier Quarterstaff": {
+  "type": "Staff",
+  "level": 37,
+  "sub": "Warstaff"
+ },
+ "Hefty Quarterstaff": {
+  "type": "Staff",
+  "level": 45,
+  "sub": "Warstaff"
+ },
+ "Smooth Quarterstaff": {
+  "type": "Staff",
+  "level": 49,
+  "sub": "Warstaff"
+ },
+ "Anima Quarterstaff": {
+  "type": "Staff",
+  "level": 52,
+  "sub": "Warstaff"
+ },
+ "Graceful Quarterstaff": {
+  "type": "Staff",
+  "level": 56,
+  "sub": "Warstaff"
+ },
+ "Wyrm Quarterstaff": {
+  "type": "Staff",
+  "level": 65,
+  "sub": "Warstaff"
+ },
+ "Reaching Quarterstaff": {
+  "type": "Staff",
+  "level": 45,
+  "sub": "Warstaff"
+ },
+ "Barbarous Quarterstaff": {
+  "type": "Staff",
+  "level": 48,
+  "sub": "Warstaff"
+ },
+ "Arcing Quarterstaff": {
+  "type": "Staff",
+  "level": 51,
+  "sub": "Warstaff"
+ },
+ "Waxing Quarterstaff": {
+  "type": "Staff",
+  "level": 54,
+  "sub": "Warstaff"
+ },
+ "Bladed Quarterstaff": {
+  "type": "Staff",
+  "level": 59,
+  "sub": "Warstaff"
+ },
+ "Guardian Quarterstaff": {
+  "type": "Staff",
+  "level": 62,
+  "sub": "Warstaff"
+ },
+ "Runeforged Wrapped Quarterstaff": {
+  "type": "Staff",
+  "level": 38,
+  "sub": "Warstaff"
+ },
+ "Runeforged Long Quarterstaff": {
+  "type": "Staff",
+  "level": 38,
+  "sub": "Warstaff"
+ },
+ "Runemastered Long Quarterstaff": {
+  "type": "Staff",
+  "level": 55,
+  "sub": "Warstaff"
+ },
+ "Runeforged Gothic Quarterstaff": {
+  "type": "Staff",
+  "level": 38,
+  "sub": "Warstaff"
+ },
+ "Runemastered Gothic Quarterstaff": {
+  "type": "Staff",
+  "level": 55,
+  "sub": "Warstaff"
+ },
+ "Runeforged Crescent Quarterstaff": {
+  "type": "Staff",
+  "level": 40,
+  "sub": "Warstaff"
+ },
+ "Runeforged Steelpoint Quarterstaff": {
+  "type": "Staff",
+  "level": 40,
+  "sub": "Warstaff"
+ },
+ "Sinister Quarterstaff": {
+  "type": "Staff",
+  "level": 67,
+  "sub": "Warstaff"
+ },
+ "Lunar Quarterstaff": {
+  "type": "Staff",
+  "level": 72,
+  "sub": "Warstaff"
+ },
+ "Striking Quarterstaff": {
+  "type": "Staff",
+  "level": 77,
+  "sub": "Warstaff"
+ },
+ "Bolting Quarterstaff": {
+  "type": "Staff",
+  "level": 78,
+  "sub": "Warstaff"
+ },
+ "Aegis Quarterstaff": {
+  "type": "Staff",
+  "level": 79,
+  "sub": "Warstaff"
+ },
+ "Razor Quarterstaff": {
+  "type": "Staff",
+  "level": 77,
+  "sub": "Warstaff"
+ },
+ "Skullcrusher Quarterstaff": {
+  "type": "Staff",
+  "level": 75,
+  "sub": "Warstaff"
+ },
+ "Dreaming Quarterstaff": {
+  "type": "Staff",
+  "level": 78,
+  "sub": "Warstaff"
+ },
+ "Warding Quarterstaff": {
+  "type": "Staff",
+  "level": 65,
+  "sub": "Warstaff"
+ },
+ "Runemastered Warding Quarterstaff": {
+  "type": "Staff",
+  "level": 65,
+  "sub": "Warstaff"
+ },
+ "Golden Blade": {
+  "type": "One Hand Sword",
+  "level": 1
+ },
+ "Shortsword": {
+  "type": "One Hand Sword",
+  "level": 1
+ },
+ "Broadsword": {
+  "type": "One Hand Sword",
+  "level": 6
+ },
+ "Vampiric Blade": {
+  "type": "One Hand Sword",
+  "level": 11
+ },
+ "Scimitar": {
+  "type": "One Hand Sword",
+  "level": 16
+ },
+ "Charred Shortsword": {
+  "type": "One Hand Sword",
+  "level": 21
+ },
+ "Sickle Sword": {
+  "type": "One Hand Sword",
+  "level": 28
+ },
+ "Falchion": {
+  "type": "One Hand Sword",
+  "level": 33
+ },
+ "Treasured Blade": {
+  "type": "One Hand Sword",
+  "level": 40
+ },
+ "Cutlass": {
+  "type": "One Hand Sword",
+  "level": 45
+ },
+ "Runic Shortsword": {
+  "type": "One Hand Sword",
+  "level": 50
+ },
+ "Messer": {
+  "type": "One Hand Sword",
+  "level": 52
+ },
+ "Commander Sword": {
+  "type": "One Hand Sword",
+  "level": 54
+ },
+ "Dark Blade": {
+  "type": "One Hand Sword",
+  "level": 65
+ },
+ "Energy Blade One Handed": {
+  "type": "One Hand Sword",
+  "level": 1
+ },
+ "Corroded Longsword": {
+  "type": "Two Hand Sword",
+  "level": 1
+ },
+ "Iron Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 6
+ },
+ "Blessed Claymore": {
+  "type": "Two Hand Sword",
+  "level": 11
+ },
+ "Broad Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 16
+ },
+ "Rippled Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 22
+ },
+ "Arced Longsword": {
+  "type": "Two Hand Sword",
+  "level": 28
+ },
+ "Stone Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 33
+ },
+ "Obsidian Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 36
+ },
+ "Keen Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 45
+ },
+ "Ancient Greatblade": {
+  "type": "Two Hand Sword",
+  "level": 49
+ },
+ "Flanged Greatblade": {
+  "type": "Two Hand Sword",
+  "level": 52
+ },
+ "Regalia Longsword": {
+  "type": "Two Hand Sword",
+  "level": 54
+ },
+ "Ultra Greatsword": {
+  "type": "Two Hand Sword",
+  "level": 65
+ },
+ "Energy Blade Two Handed": {
+  "type": "Two Hand Sword",
+  "level": 1
+ },
+ "Keyblade": {
+  "type": "Two Hand Sword",
+  "level": 1
+ },
+ "Changeling Talisman": {
+  "type": "Talisman",
+  "level": 1
+ },
+ "Nettle Talisman": {
+  "type": "Talisman",
+  "level": 5
+ },
+ "Cinderbark Talisman": {
+  "type": "Talisman",
+  "level": 10
+ },
+ "Familial Talisman": {
+  "type": "Talisman",
+  "level": 16
+ },
+ "Frenzied Talisman": {
+  "type": "Talisman",
+  "level": 22
+ },
+ "Primal Talisman": {
+  "type": "Talisman",
+  "level": 28
+ },
+ "Rabid Talisman": {
+  "type": "Talisman",
+  "level": 34
+ },
+ "Vicious Talisman": {
+  "type": "Talisman",
+  "level": 40
+ },
+ "Voltfang Talisman": {
+  "type": "Talisman",
+  "level": 46
+ },
+ "Lumbering Talisman": {
+  "type": "Talisman",
+  "level": 52
+ },
+ "Roaring Talisman": {
+  "type": "Talisman",
+  "level": 58
+ },
+ "Wingbeat Talisman": {
+  "type": "Talisman",
+  "level": 65
+ },
+ "Condemned Talisman": {
+  "type": "Talisman",
+  "level": 65
+ },
+ "Howling Talisman": {
+  "type": "Talisman",
+  "level": 55
+ },
+ "Fury Talisman": {
+  "type": "Talisman",
+  "level": 59
+ },
+ "Cruel Talisman": {
+  "type": "Talisman",
+  "level": 63
+ },
+ "Runeforged Changeling Talisman": {
+  "type": "Talisman",
+  "level": 38
+ },
+ "Runeforged Nettle Talisman": {
+  "type": "Talisman",
+  "level": 38
+ },
+ "Runemastered Nettle Talisman": {
+  "type": "Talisman",
+  "level": 55
+ },
+ "Runeforged Familial Talisman": {
+  "type": "Talisman",
+  "level": 38
+ },
+ "Runemastered Familial Talisman": {
+  "type": "Talisman",
+  "level": 55
+ },
+ "Runeforged Vicious Talisman": {
+  "type": "Talisman",
+  "level": 65
+ },
+ "Spiny Talisman": {
+  "type": "Talisman",
+  "level": 67
+ },
+ "Ashbark Talisman": {
+  "type": "Talisman",
+  "level": 72
+ },
+ "Fang Talisman": {
+  "type": "Talisman",
+  "level": 77
+ },
+ "Fungal Talisman": {
+  "type": "Talisman",
+  "level": 78
+ },
+ "Alpha Talisman": {
+  "type": "Talisman",
+  "level": 75
+ },
+ "Maji Talisman": {
+  "type": "Talisman",
+  "level": 79
+ },
+ "Wildwood Talisman": {
+  "type": "Talisman",
+  "level": 70
+ },
+ "Thunder Talisman": {
+  "type": "Talisman",
+  "level": 77
+ },
+ "Jade Talisman": {
+  "type": "Talisman",
+  "level": 78
+ },
+ "Clay Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Clamping Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Shrapnel Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Urn Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Incense Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Bladed Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Dart Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Spike Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Coiled Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Lead Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Medallion Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Intricate Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Refined Trap": {
+  "type": "TrapTool",
+  "level": 1
+ },
+ "Withered Wand": {
+  "type": "Wand",
+  "level": 1
+ },
+ "Bone Wand": {
+  "type": "Wand",
+  "level": 1
+ },
+ "Attuned Wand": {
+  "type": "Wand",
+  "level": 1
+ },
+ "Siphoning Wand": {
+  "type": "Wand",
+  "level": 11
+ },
+ "Volatile Wand": {
+  "type": "Wand",
+  "level": 16
+ },
+ "Galvanic Wand": {
+  "type": "Wand",
+  "level": 25
+ },
+ "Acrid Wand": {
+  "type": "Wand",
+  "level": 33
+ },
+ "Offering Wand": {
+  "type": "Wand",
+  "level": 38
+ },
+ "Frigid Wand": {
+  "type": "Wand",
+  "level": 45
+ },
+ "Torture Wand": {
+  "type": "Wand",
+  "level": 49
+ },
+ "Critical Wand": {
+  "type": "Wand",
+  "level": 52
+ },
+ "Primordial Wand": {
+  "type": "Wand",
+  "level": 56
+ },
+ "Dueling Wand": {
+  "type": "Wand",
+  "level": 65
+ },
+ "Twisted Wand": {
+  "type": "Wand",
+  "level": 65
+ },
+ "Runic Fork": {
+  "type": "Wand",
+  "level": 65
+ },
+ "Runemastered Runic Fork": {
+  "type": "Wand",
+  "level": 65
+ }
+}

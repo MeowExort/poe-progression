@@ -1,14 +1,23 @@
 import { useState } from 'react'
 
 /** A box to paste a Path of Building export code into. */
-export function PobImport({ onImported, onCancel }: { onImported?: () => void; onCancel?: () => void }) {
+export function PobImport({
+  onImported,
+  onCancel,
+  importCode = (code) => window.poe.plan.importPob(code)
+}: {
+  onImported?: () => void
+  onCancel?: () => void
+  /** Hands the code over; resolves to what is wrong with it, or null. */
+  importCode?: (code: string) => Promise<string | null>
+}) {
   const [code, setCode] = useState('')
   const [error, setError] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
 
   async function submit(): Promise<void> {
     setBusy(true)
-    const problem = await window.poe.plan.importPob(code)
+    const problem = await importCode(code)
     setBusy(false)
     setError(problem)
     if (!problem) {

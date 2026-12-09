@@ -1,0 +1,6764 @@
+{
+ "Metadata/Items/Gems/SkillGemIceNova": {
+  "name": "Ice Nova",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemLeapSlam": {
+  "name": "Leap Slam",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemMoltenCrash": {
+  "name": "Molten Crash",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemShieldCharge": {
+  "name": "Shield Charge",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDetonateDead": {
+  "name": "Detonate Dead",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemVolatileDead": {
+  "name": "Volatile Dead",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAddedFireDamageSupport": {
+  "name": "Fire Attunement",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRapidAttacksSupport": {
+  "name": "Rapid Attacks I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo": {
+  "name": "Rapid Attacks II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRapidAttacksSupportThree": {
+  "name": "Rapid Attacks III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMultishotSupport": {
+  "name": "Multishot I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMultishotSupportTwo": {
+  "name": "Multishot II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemNovaProjectilesSupport": {
+  "name": "Nova Projectiles I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemProjectileAccelerationSupport": {
+  "name": "Projectile Acceleration I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProjectileAccelerationSupportTwo": {
+  "name": "Projectile Acceleration II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemProjectileAccelerationSupportThree": {
+  "name": "Projectile Acceleration III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemAddedColdDamageSupport": {
+  "name": "Cold Attunement",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHeightenedAccuracySupport": {
+  "name": "Heightened Accuracy I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHeightenedAccuracySupportTwo": {
+  "name": "Heightened Accuracy II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemMagnifiedAreaSupport": {
+  "name": "Magnified Area I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo": {
+  "name": "Magnified Area II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAddedLightningDamageSupport": {
+  "name": "Lightning Attunement",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRaiseZombie": {
+  "name": "Raise Zombie",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemEfficiencySupport": {
+  "name": "Efficiency I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemEfficiencySupportTwo": {
+  "name": "Efficiency II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemIncreasedCriticalDamageSupport": {
+  "name": "Supercritical",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemKnockbackSupport": {
+  "name": "Knockback",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemLifeLeechSupport": {
+  "name": "Life Leech I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemLifeLeechSupportTwo": {
+  "name": "Life Leech II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemLifeLeechSupportThree": {
+  "name": "Life Leech III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemManaLeechSupport": {
+  "name": "Mana Leech",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemOisinsOathSupport": {
+  "name": "Oisin's Oath",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAddedChaosDamageSupport": {
+  "name": "Chaos Attunement",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFlickerStrike": {
+  "name": "Flicker Strike",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemSpark": {
+  "name": "Spark",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPierceSupport": {
+  "name": "Pierce I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPierceSupportTwo": {
+  "name": "Pierce II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPierceSupportThree": {
+  "name": "Pierce III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSummonSpectre": {
+  "name": "Spectre: {0}",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFrostWall": {
+  "name": "Frost Wall",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemEnervatingNova": {
+  "name": "Enervating Nova",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport": {
+  "name": "Heavy Swing",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRapidCastingSupport": {
+  "name": "Rapid Casting I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRapidCastingSupportTwo": {
+  "name": "Rapid Casting II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRapidCastingSupportThree": {
+  "name": "Rapid Casting III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemTemporalChains": {
+  "name": "Temporal Chains",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemEnfeeble": {
+  "name": "Enfeeble",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSnipersMark": {
+  "name": "Sniper's Mark",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Mark",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemDespair": {
+  "name": "Despair",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemLightningWarp": {
+  "name": "Lightning Warp",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemVileDisruption": {
+  "name": "His Vile Intrusion",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArmourBreaker": {
+  "name": "Armour Breaker",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRainOfArrows": {
+  "name": "Rain of Arrows",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemConcentratedAreaSupport": {
+  "name": "Concentrated Area",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBloodlustSupport": {
+  "name": "Bloodlust",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFirestorm": {
+  "name": "Firestorm",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemFallingThunder": {
+  "name": "Falling Thunder",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPowerSiphon": {
+  "name": "Power Siphon",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLightningArrow": {
+  "name": "Lightning Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemDiscipline": {
+  "name": "Discipline",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemShockwaveTotem": {
+  "name": "Shockwave Totem",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBlindSupport": {
+  "name": "Blind I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBlindSupportTwo": {
+  "name": "Blind II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemValakosCharge": {
+  "name": "Valako's Charge",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArc": {
+  "name": "Arc",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemArcticArmour": {
+  "name": "Arctic Armour",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFirePenetrationSupport": {
+  "name": "Fire Penetration I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFirePenetrationSupportTwo": {
+  "name": "Fire Penetration II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemColdPenetrationSupport": {
+  "name": "Cold Penetration",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemLightningPenetrationSupport": {
+  "name": "Lightning Penetration",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemChainSupport": {
+  "name": "Chain I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemChainSupportTwo": {
+  "name": "Chain II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemChainSupportThree": {
+  "name": "Chain III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemForkSupport": {
+  "name": "Fork",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemElementalWeakness": {
+  "name": "Elemental Weakness",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemIncinerate": {
+  "name": "Incinerate",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemSpellEchoSupport": {
+  "name": "Spell Echo",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemElementalArmySupport": {
+  "name": "Elemental Army",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProjectileDecelerationSupport": {
+  "name": "Projectile Deceleration I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProjectileDecelerationSupportTwo": {
+  "name": "Projectile Deceleration II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemVilentasPropulsionSupport": {
+  "name": "Vilenta's Propulsion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPurityOfFire": {
+  "name": "Purity of Fire",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPurityOfIce": {
+  "name": "Purity of Ice",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPurityOfLightning": {
+  "name": "Purity of Lightning",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemImpurity": {
+  "name": "Impurity",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFlameblast": {
+  "name": "Flameblast",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemBarrage": {
+  "name": "Barrage",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBallLightning": {
+  "name": "Ball Lightning",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemBoneOffering": {
+  "name": "Bone Offering",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemHeraldOfAsh": {
+  "name": "Herald of Ash",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemHeraldOfIce": {
+  "name": "Herald of Ice",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemHeraldOfThunder": {
+  "name": "Herald of Thunder",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemBlasphemy": {
+  "name": "Blasphemy",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemInfernallCry": {
+  "name": "Infernal Cry",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemIceBiteSupport": {
+  "name": "Ice Bite I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemIceBiteSupportTwo": {
+  "name": "Ice Bite II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBhatairsVengeanceSupport": {
+  "name": "Bhatair's Vengeance",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFreezeSupport": {
+  "name": "Freeze",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemShockSupport": {
+  "name": "Shock",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemShatteringSpite": {
+  "name": "Shattering Spite",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRighteousDescent": {
+  "name": "Righteous Descent",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRollingMagma": {
+  "name": "Rolling Magma",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFrostBomb": {
+  "name": "Frost Bomb",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemOrbOfStorms": {
+  "name": "Orb of Storms",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemEarthquake": {
+  "name": "Earthquake",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemContagion": {
+  "name": "Contagion",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemWither": {
+  "name": "Wither",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEssenceDrain": {
+  "name": "Essence Drain",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemControlledDestructionSupport": {
+  "name": "Controlled Destruction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSunder": {
+  "name": "Sunder",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemFrostBolt": {
+  "name": "Frostbolt",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemElementalFocusSupport": {
+  "name": "Elemental Focus",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalSniper": {
+  "name": "Skeletal Sniper",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalReaver": {
+  "name": "Skeletal Reaver",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalBrute": {
+  "name": "Skeletal Brute",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalFrostMage": {
+  "name": "Skeletal Frost Mage",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalStormMage": {
+  "name": "Skeletal Storm Mage",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalArsonist": {
+  "name": "Skeletal Arsonist",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalCleric": {
+  "name": "Skeletal Cleric",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemAzmerianWolf": {
+  "name": "Azmerian Wolf",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMistRaven": {
+  "name": "Mist Raven",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSpiralingConspiracy": {
+  "name": "Spiraling Conspiracy",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWildfireSupport": {
+  "name": "Wildfire",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBleedSupport": {
+  "name": "Bleed I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBleedSupportTwo": {
+  "name": "Bleed II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBleedSupportThree": {
+  "name": "Bleed III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBleedSupportFour": {
+  "name": "Bleed IV",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPoisonSupport": {
+  "name": "Poison I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPoisonSupportTwo": {
+  "name": "Poison II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPoisonSupportThree": {
+  "name": "Poison III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMaimSupport": {
+  "name": "Maim",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemImmolateSupport": {
+  "name": "Immolate",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemLastingShockSupport": {
+  "name": "Lasting Shock",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBrutalitySupport": {
+  "name": "Brutality I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBrutalitySupportTwo": {
+  "name": "Brutality II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBrutalitySupportThree": {
+  "name": "Brutality III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMomentumSupport": {
+  "name": "Momentum",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemArcaneSurgeSupport": {
+  "name": "Arcane Surge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemVulnerability": {
+  "name": "Vulnerability",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemWitheringTouchSupport": {
+  "name": "Withering Touch",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSoulrend": {
+  "name": "Soulrend",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemExpandSupport": {
+  "name": "Expand",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemUnleashSupport": {
+  "name": "Unleash",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemZarokhsRevoltSupport": {
+  "name": "Zarokh's Revolt",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCloseCombatSupport": {
+  "name": "Close Combat I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCloseCombatSupportTwo": {
+  "name": "Close Combat II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemRageSupport": {
+  "name": "Rage I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRageSupportTwo": {
+  "name": "Rage II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRageSupportThree": {
+  "name": "Rage III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPlagueBearer": {
+  "name": "Plague Bearer",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFeedingFrenzySupport": {
+  "name": "Feeding Frenzy I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFeedingFrenzySupportTwo": {
+  "name": "Feeding Frenzy II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemMeatShieldSupport": {
+  "name": "Meat Shield I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMeatShieldSupportTwo": {
+  "name": "Meat Shield II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBrutusBrainSupport": {
+  "name": "Brutus' Brain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemInfernalLegionSupport": {
+  "name": "Infernal Legion I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemInfernalLegionSupportTwo": {
+  "name": "Infernal Legion II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemInfernalLegionSupportThree": {
+  "name": "Infernal Legion III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSiegeBallista": {
+  "name": "Siege Ballista",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemSecondWindSupport": {
+  "name": "Second Wind I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemSecondWindSupportTwo": {
+  "name": "Second Wind II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSecondWindSupportThree": {
+  "name": "Second Wind III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSeismicCry": {
+  "name": "Seismic Cry",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemEarthshatter": {
+  "name": "Earthshatter",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemSigilOfPower": {
+  "name": "Sigil of Power",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSigilOfLife": {
+  "name": "Rite of Restoration",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFlameWall": {
+  "name": "Flame Wall",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemImpendingDoomSupport": {
+  "name": "Impending Doom",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHexblast": {
+  "name": "Hexblast",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemExsanguinate": {
+  "name": "Exsanguinate",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemReap": {
+  "name": "Reap",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBloodMagicSupport": {
+  "name": "Lifetap",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAtaluiBloodlettingSupport": {
+  "name": "Atalui's Bloodletting",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBeheadSupport": {
+  "name": "Behead I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBeheadSupportTwo": {
+  "name": "Behead II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemEinharsBeastriteSupport": {
+  "name": "Einhar's Beastrite",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemExecuteSupport": {
+  "name": "Execute I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemExecuteSupportTwo": {
+  "name": "Execute II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemExecuteSupportThree": {
+  "name": "Execute III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBoneshatter": {
+  "name": "Boneshatter",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemEyeOfWinter": {
+  "name": "Eye of Winter",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemTornado": {
+  "name": "Tornado",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemOverchargeSupport": {
+  "name": "Overcharge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemLightningConduit": {
+  "name": "Lightning Conduit",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemGalvanicField": {
+  "name": "Galvanic Field",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVolcanicFissure": {
+  "name": "Volcanic Fissure",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemRapidAssault": {
+  "name": "Rapid Assault",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemDisengage": {
+  "name": "Disengage",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBloodHunt": {
+  "name": "Blood Hunt",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemWhirlingSlash": {
+  "name": "Whirling Slash",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSpearfield": {
+  "name": "Spearfield",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemLightningSpear": {
+  "name": "Lightning Spear",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemGlacialLance": {
+  "name": "Glacial Lance",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemWhirlingAssault": {
+  "name": "Whirling Assault",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemRollingSlam": {
+  "name": "Rolling Slam",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemEscapeShot": {
+  "name": "Escape Shot",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSuperchargedSlam": {
+  "name": "Supercharged Slam",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemWindBlast": {
+  "name": "Wind Blast",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemWaveOfFrost": {
+  "name": "Wave of Frost",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemIceStrike": {
+  "name": "Ice Strike",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemJaggedGroundSupport": {
+  "name": "Jagged Ground I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo": {
+  "name": "Jagged Ground II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemInevitableCriticalsSupport": {
+  "name": "Inexorable Critical I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo": {
+  "name": "Inexorable Critical II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRuthlessSupport": {
+  "name": "Ruthless",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCompressedDurationSupport": {
+  "name": "Compressed Duration I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCompressedDurationSupportTwo": {
+  "name": "Compressed Duration II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFistOfWarSupport": {
+  "name": "Fist of War I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemFistOfWarSupportTwo": {
+  "name": "Fist of War II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFistOfWarSupportThree": {
+  "name": "Fist of War III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemProlongedDurationSupport": {
+  "name": "Prolonged Duration I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo": {
+  "name": "Prolonged Duration II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemImpactShockwaveSupport": {
+  "name": "Impact Shockwave",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHexBloomSupport": {
+  "name": "Hex Bloom",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemGlacialCascade": {
+  "name": "Glacial Cascade",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemComet": {
+  "name": "Comet",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemStaffConsecrate": {
+  "name": "Consecrate",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArtilleryBallista": {
+  "name": "Artillery Ballista",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemManaTempest": {
+  "name": "Mana Tempest",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemKillingPalm": {
+  "name": "Killing Palm",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCrushingFear": {
+  "name": "Crushing Fear",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemShatteringPalm": {
+  "name": "Shattering Palm",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemVolcano": {
+  "name": "Volcano",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemWolfPack": {
+  "name": "Wolf Pack",
+  "attribute": "strength",
+  "support": false,
+  "type": "Minion",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemHyenaCackle": {
+  "name": "Cackling Companions",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemChillingIceSupport": {
+  "name": "Frost Nexus",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemSpiralVolley": {
+  "name": "Spiral Volley",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemBearMaul": {
+  "name": "Maul",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWyvernRend": {
+  "name": "Rend",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWolfPounce": {
+  "name": "Pounce",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemLightningBolt": {
+  "name": "Lightning Bolt",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBearRampage": {
+  "name": "Rampage",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemEnergyShieldOnShockKillSupport": {
+  "name": "Shock Siphon",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUnleash": {
+  "name": "Unleash",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemShockConductionSupport": {
+  "name": "Shock Conduction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemShockConductionSupportTwo": {
+  "name": "Shock Conduction II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLastingFrostSupport": {
+  "name": "Deep Freeze",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemThunderstorm": {
+  "name": "Thunderstorm",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemIgniteSupport": {
+  "name": "Ignite I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemIgniteSupportTwo": {
+  "name": "Ignite II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemIgniteSupportThree": {
+  "name": "Ignite III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupport": {
+  "name": "Searing Flame I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo": {
+  "name": "Searing Flame II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemIgniteDurationSupport": {
+  "name": "Eternal Flame I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo": {
+  "name": "Eternal Flame II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemIgniteDurationSupportThree": {
+  "name": "Eternal Flame III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemEssenceHarvestSupport": {
+  "name": "Essence Harvest",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFuriousSlam": {
+  "name": "Furious Slam",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemFerociousRoar": {
+  "name": "Ferocious Roar",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemCastOnElementalAilment": {
+  "name": "Cast on Elemental Ailment",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemCastOnMeleeKill": {
+  "name": "Cast on Melee Kill",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCastOnCriticalStrike": {
+  "name": "Cast on Critical",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemExploitWeaknessSupport": {
+  "name": "Exploit Weakness",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBarrierInvocation": {
+  "name": "Barrier Invocation",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemCastOnDodge": {
+  "name": "Cast on Dodge",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemCastOnMeleeStun": {
+  "name": "Cast on Melee Stun",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEnragedWarcrySupport": {
+  "name": "Enraged Warcry I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemEnragedWarcrySupportTwo": {
+  "name": "Enraged Warcry II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemLingeringIllusion": {
+  "name": "Lingering Illusion",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemGhostDance": {
+  "name": "Ghost Dance",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAncestralWarriorTotem": {
+  "name": "Ancestral Warrior Totem",
+  "attribute": "strength",
+  "support": false,
+  "type": "Totem",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemMetaSpellTotem": {
+  "name": "Spell Totem",
+  "attribute": "strength",
+  "support": false,
+  "type": "Totem",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveGrenade": {
+  "name": "Explosive Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemFlashGrenade": {
+  "name": "Flash Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemOilGrenade": {
+  "name": "Oil Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemToxicGrenade": {
+  "name": "Gas Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemShockGrenade": {
+  "name": "Voltaic Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemPainOffering": {
+  "name": "Pain Offering",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemTempestFlurry": {
+  "name": "Tempest Flurry",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemStaggeringPalm": {
+  "name": "Staggering Palm",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemChargedStaff": {
+  "name": "Charged Staff",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemSiphoningStrike": {
+  "name": "Siphoning Strike",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemTempestBell": {
+  "name": "Tempest Bell",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemChaosbolt": {
+  "name": "Chaos Bolt",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCoilingBolts": {
+  "name": "Coiling Bolts",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFrozenLocus": {
+  "name": "Frozen Locus",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBonestorm": {
+  "name": "Bonestorm",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBoneCage": {
+  "name": "Bone Cage",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemNeuralOverload": {
+  "name": "Neural Overload",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPinpointCritical": {
+  "name": "Pinpoint Critical",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemPerpetualCharge": {
+  "name": "Perpetual Charge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCorrosion": {
+  "name": "Corrosion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemUnearth": {
+  "name": "Unearth",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemDetonatingArrow": {
+  "name": "Detonating Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemPoisonBurstArrow": {
+  "name": "Poisonburst Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemFirebolt": {
+  "name": "Firebolt",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemToxicGrowth": {
+  "name": "Toxic Growth",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemStormcallerArrow": {
+  "name": "Stormcaller Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer": {
+  "name": "Phantasmal Arrow",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLightningRod": {
+  "name": "Lightning Rod",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSnipe": {
+  "name": "Snipe",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemGasArrow": {
+  "name": "Gas Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemSolarOrb": {
+  "name": "Solar Orb",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFireball": {
+  "name": "Fireball",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemElectrocutingArrow": {
+  "name": "Electrocuting Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSnap": {
+  "name": "Snap",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPerfectStrike": {
+  "name": "Perfect Strike",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemShieldBlock": {
+  "name": "Raise Shield",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemResonatingShield": {
+  "name": "Resonating Shield",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemManaRemnants": {
+  "name": "Mana Remnants",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSanguineRevelry": {
+  "name": "Sanguine Revelry",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMagmaBarrier": {
+  "name": "Magma Barrier",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFreezingShards": {
+  "name": "Freezing Shards",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVineArrow": {
+  "name": "Vine Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRhoaMount": {
+  "name": "Rhoa Mount",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Minion",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemSupportBurstingPlague": {
+  "name": "Bursting Plague",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemCorpseCloud": {
+  "name": "Decompose",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWallFortress": {
+  "name": "Fortress I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemWallFortressTwo": {
+  "name": "Fortress II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAhnsCitadelSupport": {
+  "name": "Ahn's Citadel",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFrostfireSupport": {
+  "name": "Frostfire",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemStormfireSupport": {
+  "name": "Stormfire",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemIncreaseLimitSupport": {
+  "name": "Overabundance I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemIncreaseLimitSupportTwo": {
+  "name": "Overabundance II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemElectrocuteSupport": {
+  "name": "Electrocute",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemEonyrsThunderSupport": {
+  "name": "Eonyr's Thunder",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRagingSpirits": {
+  "name": "Raging Spirits",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemKnockbackWaveSupport": {
+  "name": "Wind Wave",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBitingFrostSupport": {
+  "name": "Biting Frost I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBitingFrostSupportTwo": {
+  "name": "Biting Frost II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemElementalDischarge": {
+  "name": "Elemental Discharge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemHourglassSupport": {
+  "name": "Hourglass",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemFieryDeathSupport": {
+  "name": "Fiery Death",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemTwister": {
+  "name": "Twister",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemDetonateMinion": {
+  "name": "Detonate Minion",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveSpear": {
+  "name": "Explosive Spear",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemThunderousLeap": {
+  "name": "Thunderous Leap",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemWindDancer": {
+  "name": "Wind Dancer",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyHeraldsSupport": {
+  "name": "Deadly Herald",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemManaFlareSupport": {
+  "name": "Mana Flare",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemLockdownSupport": {
+  "name": "Lockdown",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStunSupport": {
+  "name": "Stun I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemStunSupportTwo": {
+  "name": "Stun II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemStunSupportThree": {
+  "name": "Stun III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMobilitySupport": {
+  "name": "Mobility",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPinSupport": {
+  "name": "Pin I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPinSupportTwo": {
+  "name": "Pin II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemPinSupportThree": {
+  "name": "Pin III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemAmbushSupport": {
+  "name": "Ambush",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProfaneRitual": {
+  "name": "Profane Ritual",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemSoulOffering": {
+  "name": "Soul Offering",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemDarkEffigy": {
+  "name": "Dark Effigy",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Totem",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemBountySupport": {
+  "name": "Bounty I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBountySupportTwo": {
+  "name": "Bounty II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemManaFlaskSupport": {
+  "name": "Mana Bounty",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLifeFlaskSupport": {
+  "name": "Life Bounty",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSkeletalWarrior": {
+  "name": "Skeletal Warrior",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMinionInstabilitySupport": {
+  "name": "Minion Instability",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemCurseEffectSupport": {
+  "name": "Heightened Curse",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCorpseConservationSupport": {
+  "name": "Corpse Conservation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDecayingHexSupport": {
+  "name": "Decaying Hex",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFocusedCurseSupport": {
+  "name": "Focused Curse",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRitualisticCurseSupport": {
+  "name": "Ritualistic Curse",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemMinionPactSupport": {
+  "name": "Minion Pact I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMinionPactSupportTwo": {
+  "name": "Minion Pact II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemLastGaspSupport": {
+  "name": "Last Gasp",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemTecrodsRevengeSupport": {
+  "name": "Tecrod's Revenge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLifeOnCullSupport": {
+  "name": "Life Drain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemManaOnCullSupport": {
+  "name": "Soul Drain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemGrimFeast": {
+  "name": "Grim Feast",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemInnervateSupport": {
+  "name": "Innervate",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCastOnMinionDeath": {
+  "name": "Cast on Minion Death",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemEscalatingPoisonSupport": {
+  "name": "Escalating Poison",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemChargeProfusionSupport": {
+  "name": "Charge Profusion I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo": {
+  "name": "Charge Profusion II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemEmpoweredCullSupport": {
+  "name": "Murderous Intent",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemScavengedPlating": {
+  "name": "Scavenged Plating",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemManaDrain": {
+  "name": "Mana Drain",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBoneBlast": {
+  "name": "Bone Blast",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBlinkReservation": {
+  "name": "Blink",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemBlackPowderBlitzReservation": {
+  "name": "Black Powder Blitz",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMoltenBlast": {
+  "name": "Molten Blast",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMalice": {
+  "name": "Malice",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHammerOfTheGods": {
+  "name": "Hammer of the Gods",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemLivingBombPlayer": {
+  "name": "Living Bomb",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemStampede": {
+  "name": "Stampede",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemShieldWall": {
+  "name": "Shield Wall",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemFortifyingCry": {
+  "name": "Fortifying Cry",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemEmberFusillade": {
+  "name": "Ember Fusillade",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemScatteringCalamity": {
+  "name": "His Scattering Calamity",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHighVelocityRounds": {
+  "name": "High Velocity Rounds",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFragmentationRounds": {
+  "name": "Fragmentation Rounds",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSiegeCascade": {
+  "name": "Siege Cascade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemArmourPiercingRounds": {
+  "name": "Armour Piercing Rounds",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveShot": {
+  "name": "Explosive Shot",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemIncendiaryShot": {
+  "name": "Incendiary Shot",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRapidShot": {
+  "name": "Rapid Shot",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemGlacialBolt": {
+  "name": "Glacial Bolt",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemPermafrostBolts": {
+  "name": "Permafrost Bolts",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHailstormRounds": {
+  "name": "Hailstorm Rounds",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemIceShards": {
+  "name": "Ice Shards",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPlasmaBlast": {
+  "name": "Plasma Blast",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemGalvanicShards": {
+  "name": "Galvanic Shards",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemStormblastBolts": {
+  "name": "Stormblast Bolts",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemShockburstRounds": {
+  "name": "Shockburst Rounds",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemRagingCrySupport": {
+  "name": "Raging Cry",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemArmourDemolisherSupport": {
+  "name": "Armour Demolisher I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemArmourDemolisherSupportTwo": {
+  "name": "Armour Demolisher II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemUruksSmeltingSupport": {
+  "name": "Uruk's Smelting",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRageforgedSupport": {
+  "name": "Rageforged I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRageforgedSupportTwo": {
+  "name": "Rageforged II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff": {
+  "name": "Quarterstaff Strike",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefault1HMace": {
+  "name": "Mace Strike",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace": {
+  "name": "Mace Strike",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefault2HMace": {
+  "name": "Mace Strike",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultSpear": {
+  "name": "Spear Stab",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand": {
+  "name": "Spear Stab",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow": {
+  "name": "Spear Throw",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultBow": {
+  "name": "Bow Shot",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultCrossbow": {
+  "name": "Crossbow Shot",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher": {
+  "name": "Grenade",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyLifeRemnants": {
+  "name": "Life Remnants",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyExplosiveConcoction": {
+  "name": "Explosive Concoction",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyFulminatingConcoction": {
+  "name": "Fulminating Concoction",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction": {
+  "name": "Shattering Concoction",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction": {
+  "name": "Acidic Concoction",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyBleedingConcoction": {
+  "name": "Bleeding Concoction",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyMeditate": {
+  "name": "Meditate",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyElementalStorm": {
+  "name": "Elemental Storm",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyUnboundAvatar": {
+  "name": "Unbound Avatar",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancySummonInfernalHound": {
+  "name": "Summon Infernal Hound",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancySummonWaterDjinn": {
+  "name": "Navira, the Last Mirage",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn": {
+  "name": "Ruzhan, the Blazing Sword",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn": {
+  "name": "Kelari, the Tainted Sands",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles": {
+  "name": "Kelari's Malediction",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyAlignFate": {
+  "name": "Align Fate",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyMomentOfVulnerability": {
+  "name": "Moment of Vulnerability",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTemporalRift": {
+  "name": "Temporal Rift",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTimeFreeze": {
+  "name": "Time Freeze",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTimeSnap": {
+  "name": "Time Snap",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyEncasedInJade": {
+  "name": "Encase in Jade",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDemonForm": {
+  "name": "Demon Form",
+  "attribute": "none",
+  "support": false,
+  "type": "Shapeshift",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSorceryWard": {
+  "name": "Sorcery Ward",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemIntoTheBreach": {
+  "name": "Into the Breach",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAncestralSpriits": {
+  "name": "Ancestral Spirits",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRitualSacrifice": {
+  "name": "Ritual Sacrifice",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBloodBoil": {
+  "name": "Blood Boil",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVividStampede": {
+  "name": "Vivid Stampede",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWildProtector": {
+  "name": "Wild Protector",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHollowForm": {
+  "name": "Hollow Form",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHollowFocus": {
+  "name": "Hollow Focus",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHollowResonance": {
+  "name": "Hollow Resonance",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMirageDeadeye": {
+  "name": "Mirage Deadeye",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemInevitableAgony": {
+  "name": "Inevitable Agony",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMetaDeadeyeMarks": {
+  "name": "Called Shots",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCastFireSpellOnHit": {
+  "name": "Fire Spell on Hit",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemManifestWeapon": {
+  "name": "Manifest Weapon",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTemperWeapon": {
+  "name": "Temper Weapon",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSupportingFire": {
+  "name": "Supporting Fire",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVoidIllusion": {
+  "name": "Void Illusion",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArmourExplosionSupport": {
+  "name": "Armour Explosion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemStompingGroundSupport": {
+  "name": "Stomping Ground",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCrescendoSupport": {
+  "name": "Crescendo I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemCrescendoSupportTwo": {
+  "name": "Crescendo II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCrescendoSupportThree": {
+  "name": "Crescendo III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemFireExposureSupport": {
+  "name": "Fire Exposure",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemLightningExposureSupport": {
+  "name": "Lightning Exposure",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemColdExposureSupport": {
+  "name": "Cold Exposure",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyPoisonSupport": {
+  "name": "Deadly Poison I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyPoisonSupportTwo": {
+  "name": "Deadly Poison II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeepCutsSupport": {
+  "name": "Deep Cuts I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDeepCutsSupportTwo": {
+  "name": "Deep Cuts II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCorruptingCrySupport": {
+  "name": "Corrupting Cry I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCorruptingCrySupportTwo": {
+  "name": "Corrupting Cry II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCorruptingCrySupportThree": {
+  "name": "Paquate's Pact",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWindowOfOpportunitySupport": {
+  "name": "Window of Opportunity I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemWindowOfOpportunitySupportTwo": {
+  "name": "Window of Opportunity II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemFireMasterySupport": {
+  "name": "Fire Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemColdMasterySupport": {
+  "name": "Cold Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemLightningMasterySupport": {
+  "name": "Lightning Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemChaosMasterySupport": {
+  "name": "Chaos Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPhysicalMasterySupport": {
+  "name": "Physical Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMinionMasterySupport": {
+  "name": "Minion Mastery",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemShockchainArrow": {
+  "name": "Shockchain Arrow",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemVaultingImpact": {
+  "name": "Vaulting Impact",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemStormWave": {
+  "name": "Storm Wave",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemMantraOfDestruction": {
+  "name": "Mantra of Destruction",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemSwiftAfflictionSupport": {
+  "name": "Swift Affliction I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo": {
+  "name": "Swift Affliction II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree": {
+  "name": "Swift Affliction III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemIntenseAgonySupport": {
+  "name": "Intense Agony",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDrainedAilmentSupport": {
+  "name": "Drain Ailments",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemChaoticFreezeSupport": {
+  "name": "Chaotic Freeze",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemComboFinisherSupport": {
+  "name": "Combo Finisher I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemComboFinisherSupportTwo": {
+  "name": "Combo Finisher II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAilithLineageSupport": {
+  "name": "Ailith's Chimes",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSlowPotencySupport": {
+  "name": "Slow Potency",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPrecisionSupport": {
+  "name": "Precision I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPrecisionSupportTwo": {
+  "name": "Precision II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemClaritySupport": {
+  "name": "Clarity I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemClaritySupportTwo": {
+  "name": "Clarity II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemVitalitySupport": {
+  "name": "Vitality I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemVitalitySupportTwo": {
+  "name": "Vitality II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemHerbalismSupport": {
+  "name": "Herbalism I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemHerbalismSupportTwo": {
+  "name": "Herbalism II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCannibalismSupport": {
+  "name": "Cannibalism I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCannibalismSupportTwo": {
+  "name": "Cannibalism II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRuptureSupport": {
+  "name": "Rupture",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCullingStrikeSupport": {
+  "name": "Culling Strike I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCullingStrikeSupportTwo": {
+  "name": "Culling Strike II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSpellCascadeSupport": {
+  "name": "Spell Cascade",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemArmourBreakSupport": {
+  "name": "Armour Break I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemArmourBreakSupportTwo": {
+  "name": "Armour Break II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemArmourBreakSupportThree": {
+  "name": "Armour Break III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFarCombatSupport": {
+  "name": "Longshot I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFarCombatSupportTwo": {
+  "name": "Longshot II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDazeSupport": {
+  "name": "Daze",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCursedGroundSupport": {
+  "name": "Cursed Ground",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDoedresUndoingSupport": {
+  "name": "Doedre's Undoing",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHayoxisFulminationSupport": {
+  "name": "Hayoxi's Fulmination",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemZerphisLegacySupport": {
+  "name": "Zerphi's Infamy",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHelbrymsHideSupport": {
+  "name": "Helbrym's Hide",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemElementalArmamentSupport": {
+  "name": "Elemental Armament I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo": {
+  "name": "Elemental Armament II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemElementalArmamentSupportThree": {
+  "name": "Elemental Armament III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCooldownRecoverySupport": {
+  "name": "Cooldown Recovery I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo": {
+  "name": "Cooldown Recovery II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyElementalExpression": {
+  "name": "Elemental Expression",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemIceShot": {
+  "name": "Ice Shot",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemWarBanner": {
+  "name": "War Banner",
+  "attribute": "strength",
+  "support": false,
+  "type": "Banner",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDefianceBanner": {
+  "name": "Defiance Banner",
+  "attribute": "strength",
+  "support": false,
+  "type": "Banner",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemDreadBanner": {
+  "name": "Dread Banner",
+  "attribute": "strength",
+  "support": false,
+  "type": "Banner",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemFreezingMark": {
+  "name": "Freezing Mark",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Mark",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemVoltaicMark": {
+  "name": "Voltaic Mark",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Mark",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemHandOfChayula": {
+  "name": "Hand of Chayula",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemTimeOfNeed": {
+  "name": "Time of Need",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemElementalInvocation": {
+  "name": "Elemental Invocation",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemAttrition": {
+  "name": "Attrition",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemElementalConflux": {
+  "name": "Elemental Conflux",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemEmergencyReload": {
+  "name": "Emergency Reload",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemBloodFountainSupport": {
+  "name": "Font of Blood",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemManaFountainSupport": {
+  "name": "Font of Mana",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAftershockChanceSupport": {
+  "name": "Aftershock I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAftershockChanceSupportTwo": {
+  "name": "Aftershock II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSlamAftershocksSupport": {
+  "name": "Tectonic Slams",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemClusterGrenade": {
+  "name": "Cluster Grenade",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemTornadoShot": {
+  "name": "Tornado Shot",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemChargeRegulation": {
+  "name": "Charge Regulation",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemHolyDescentSupport": {
+  "name": "Holy Descent",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBurningRunesSupport": {
+  "name": "Burning Inscription",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemShardScavenger": {
+  "name": "Shard Scavenger",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemDoubleBarrelSupport": {
+  "name": "Double Barrel I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemDoubleBarrelSupportTwo": {
+  "name": "Double Barrel II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDoubleBarrelSupportThree": {
+  "name": "Double Barrel III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCombatReloadSupport": {
+  "name": "Ratha's Assault",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAutoReloadSupport": {
+  "name": "Auto Reload",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAmmoConservationSupport": {
+  "name": "Ammo Conservation I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAmmoConservationSupportTwo": {
+  "name": "Ammo Conservation II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAmmoConservationSupportThree": {
+  "name": "Ammo Conservation III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemAmmoConservationSupportFour": {
+  "name": "Arjun's Medal",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemNimbleReloadSupport": {
+  "name": "Nimble Reload",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFreshClipSupport": {
+  "name": "Fresh Clip I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFreshClipSupportTwo": {
+  "name": "Fresh Clip II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSacrificialLambSupport": {
+  "name": "Sacrificial Lamb I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSacrificialLambSupportTwo": {
+  "name": "Sacrificial Lamb II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemOverwhelmingPresence": {
+  "name": "Overwhelming Presence",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemAlchemistsBoon": {
+  "name": "Alchemist's Boon",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemReapersInvocation": {
+  "name": "Reaper's Invocation",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemSacrifice": {
+  "name": "Sacrifice",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemArchmage": {
+  "name": "Archmage",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemMagneticSalvo": {
+  "name": "Magnetic Salvo",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemFreezingSalvo": {
+  "name": "Freezing Salvo",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBerserk": {
+  "name": "Berserk",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemHeraldOfPlague": {
+  "name": "Herald of Plague",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemHeraldOfBlood": {
+  "name": "Herald of Blood",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemWitheringPresence": {
+  "name": "Withering Presence",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemRavenousSwarm": {
+  "name": "Ravenous Swarm",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemMirageArcher": {
+  "name": "Mirage Archer",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemCombatFrenzy": {
+  "name": "Combat Frenzy",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemCastOnBlock": {
+  "name": "Cast on Block",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCastCurseOnBlock": {
+  "name": "Curse on Block",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemGatheringStorm": {
+  "name": "Gathering Storm",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemBranchingFissuresSupport": {
+  "name": "Branching Fissures I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBranchingFissuresSupportTwo": {
+  "name": "Branching Fissures II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemUpheavalSupport": {
+  "name": "Upheaval I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemUpheavalSupportTwo": {
+  "name": "Upheaval II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemKaomsMadnessSupport": {
+  "name": "Kaom's Madness",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLastingGroundSupport": {
+  "name": "Lasting Ground",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTerrainChainSupport": {
+  "name": "Ricochet I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemTerrainChainSupportTwo": {
+  "name": "Ricochet II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemUrgentTotemsSupport": {
+  "name": "Urgent Totems I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemUrgentTotemsSupportTwo": {
+  "name": "Urgent Totems II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemUrgentTotemsSupportThree": {
+  "name": "Urgent Totems III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemLongFuseSupport": {
+  "name": "Long Fuse I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemLongFuseSupportTwo": {
+  "name": "Long Fuse II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPayloadSupport": {
+  "name": "Payload",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemPotentExposureSupport": {
+  "name": "Potent Exposure",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemReinforcedTotemsSupport": {
+  "name": "Reinforced Totems I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemReinforcedTotemsSupportTwo": {
+  "name": "Reinforced Totems II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemConsideredCastingSupport": {
+  "name": "Considered Casting",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemWildshardsSupport": {
+  "name": "Wildshards I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemWildshardsSupportTwo": {
+  "name": "Wildshards II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemWildshardsSupportThree": {
+  "name": "Sione's Temper",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemIcicleSupport": {
+  "name": "Icicle",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemGlacierSupport": {
+  "name": "Glacier",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemHeftSupport": {
+  "name": "Heft",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemTempestuousTempoSupport": {
+  "name": "Rising Tempest",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemExtractionSupport": {
+  "name": "Extraction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAstralProjectionSupport": {
+  "name": "Astral Projection",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPracticedComboSupport": {
+  "name": "Practiced Combo",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCulminationSupport": {
+  "name": "Culmination I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCulminationSupportTwo": {
+  "name": "Culmination II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemExpanseSupport": {
+  "name": "Expanse",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemExciseSupport": {
+  "name": "Excise",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemExecrateSupport": {
+  "name": "Execrate",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemEnergyRetentionSupport": {
+  "name": "Energy Retention",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFerocitySupport": {
+  "name": "Ferocity",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSacrificialOfferingSupport": {
+  "name": "Sacrificial Offering",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport": {
+  "name": "Guatelitzi's Ablation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDanseMacabreSupport": {
+  "name": "Danse Macabre",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemEnergyCapacitorSupport": {
+  "name": "Energy Capacitor",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBoundlessEnergySupport": {
+  "name": "Boundless Energy I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBoundlessEnergySupportTwo": {
+  "name": "Boundless Energy II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFleetingRemnantsSupport": {
+  "name": "Harmonic Remnants I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFleetingRemnantsSupportTwo": {
+  "name": "Harmonic Remnants II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFlukeSupport": {
+  "name": "Fluke",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFlukeSupportTwo": {
+  "name": "Ixchel's Torment",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemZenithSupport": {
+  "name": "Zenith I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemZenithSupportTwo": {
+  "name": "Zenith II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBiddingSupport": {
+  "name": "Bidding I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBiddingSupportTwo": {
+  "name": "Bidding II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemBiddingSupportThree": {
+  "name": "Bidding III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCommandmentSupport": {
+  "name": "Commandment",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport": {
+  "name": "Adhesive Grenades I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupportTwo": {
+  "name": "Adhesive Grenades II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRetaliateSupport": {
+  "name": "Retaliate I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRetaliateSupportTwo": {
+  "name": "Retaliate II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSalvoSupport": {
+  "name": "Salvo",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCadenceSupport": {
+  "name": "Cadence",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemVoltSupport": {
+  "name": "Volt",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBoneShrapnelSupport": {
+  "name": "Bone Shrapnel",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAlignmentSupport": {
+  "name": "Alignment I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAlignmentSupportTwo": {
+  "name": "Alignment II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAlignmentSupportThree": {
+  "name": "Alignment III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemDerangeSupport": {
+  "name": "Derange",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemChargedShotsSupport": {
+  "name": "Charged Shots I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemChargedShotsSupportTwo": {
+  "name": "Charged Shots II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemProfanitySupport": {
+  "name": "Profanity I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemProfanitySupportTwo": {
+  "name": "Profanity II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBurgeonSupport": {
+  "name": "Burgeon I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBurgeonSupportTwo": {
+  "name": "Burgeon II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSteadfastSupport": {
+  "name": "Steadfast I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSteadfastSupportTwo": {
+  "name": "Steadfast II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFlamepierceSupport": {
+  "name": "Flamepierce",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFreezeForkSupport": {
+  "name": "Freezefork",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStormchainSupport": {
+  "name": "Stormchain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVerglasSupport": {
+  "name": "Verglas",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemEmbitterSupport": {
+  "name": "Embitter",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBattershoutSupport": {
+  "name": "Battershout",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemAbidingHexSupport": {
+  "name": "Abiding Hex",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRustedSpikesSupport": {
+  "name": "Rusted Spikes",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCrazedMinionsSupport": {
+  "name": "Crazed Minions",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemSpectralVolleySupport": {
+  "name": "Spectral Volley",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeathmarchSupport": {
+  "name": "Deathmarch",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAcrimonySupport": {
+  "name": "Acrimony",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemConcoctSupport": {
+  "name": "Concoct I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemConcoctSupportTwo": {
+  "name": "Concoct II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAmbrosiaSupport": {
+  "name": "Ambrosia",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemAmbrosiaSupportTwo": {
+  "name": "Ambrosia II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPersistentGroundSupport": {
+  "name": "Persistent Ground I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemPersistentGroundSupportTwo": {
+  "name": "Persistent Ground II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPersistentGroundSupportThree": {
+  "name": "Persistent Ground III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemSelflessRemnantsSupport": {
+  "name": "Selfless Remnants",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRemnantPotencySupport": {
+  "name": "Remnant Potency I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo": {
+  "name": "Remnant Potency II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRemnantPotencySupportThree": {
+  "name": "Remnant Potency III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemReverberateSupport": {
+  "name": "Reverberate",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemClashSupport": {
+  "name": "Clash",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemMaladySupport": {
+  "name": "Malady",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSyzygySupport": {
+  "name": "Syzygy",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemOverextendSupport": {
+  "name": "Overextend",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRetreatSupport": {
+  "name": "Retreat I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemRetreatSupportTwo": {
+  "name": "Retreat II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRetreatSupportThree": {
+  "name": "Retreat III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPursuitSupport": {
+  "name": "Pursuit I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemPursuitSupportTwo": {
+  "name": "Pursuit II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPursuitSupportThree": {
+  "name": "Pursuit III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemOverreachSupport": {
+  "name": "Overreach",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemCommiserateSupport": {
+  "name": "Commiserate",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBlindsideSupport": {
+  "name": "Blindside",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHitAndRunSupport": {
+  "name": "Hit and Run",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCracklingBarrierSupport": {
+  "name": "Crackling Barrier",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDefySupport": {
+  "name": "Defy I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDefySupportTwo": {
+  "name": "Defy II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemVolatilitySupport": {
+  "name": "Volatility",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemMusterSupport": {
+  "name": "Muster",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemHulkingMinionsSupport": {
+  "name": "Hulking Minions",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCaltropsSupport": {
+  "name": "Caltrops",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemHaemocrystalsSupport": {
+  "name": "Haemocrystals",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSparSupport": {
+  "name": "Spar",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDauntlessSupport": {
+  "name": "Dauntless",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMagneticRemnantsSupport": {
+  "name": "Magnetic Remnants",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAncestralCallSupport": {
+  "name": "Ancestral Call I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAncestralCallSupportTwo": {
+  "name": "Ancestral Call II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemQuillburstSupport": {
+  "name": "Quill Burst",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAncestralAidSupport": {
+  "name": "Ancestral Aid",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemShockingLeapSupport": {
+  "name": "Shocking Leap",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemBarbsSupport": {
+  "name": "Barbs I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBarbsSupportTwo": {
+  "name": "Barbs II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBarbsSupportThree": {
+  "name": "Barbs III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemArmsLengthSupport": {
+  "name": "Arms Length",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCharmBountySupport": {
+  "name": "Charm Bounty",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemThornskinSupport": {
+  "name": "Thornskin I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemThornskinSupportTwo": {
+  "name": "Thornskin II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemMysticismSupport": {
+  "name": "Mysticism I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemMysticismSupportTwo": {
+  "name": "Mysticism II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDirestrikeSupport": {
+  "name": "Direstrike I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDirestrikeSupportTwo": {
+  "name": "Direstrike II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemUpwellingSupport": {
+  "name": "Upwelling I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemUpwellingSupportTwo": {
+  "name": "Upwelling II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemWarmBloodedSupport": {
+  "name": "Warm Blooded",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCoolHeadedSupport": {
+  "name": "Cool Headed",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemStrongHeartedSupport": {
+  "name": "Strong Hearted",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemUntouchableSupport": {
+  "name": "Untouchable",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRefractionSupport": {
+  "name": "Refraction I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRefractionSupportTwo": {
+  "name": "Refraction II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRefractionSupportThree": {
+  "name": "Refraction III",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCirelsCultivationSupport": {
+  "name": "Cirel's Cultivation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSplinteringTotemSupport": {
+  "name": "Splinter Totem I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemSplinteringTotemSupportTwo": {
+  "name": "Splinter Totem II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemPunchThroughSupport": {
+  "name": "Punch Through",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRipSupport": {
+  "name": "Rip",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemTearSupport": {
+  "name": "Tear",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBrinkSupport": {
+  "name": "Brink I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBrinkSupportTwo": {
+  "name": "Brink II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemTirelessSupport": {
+  "name": "Tireless",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemVolcanicEruptionSupport": {
+  "name": "Volcanic Eruption",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFrenziedRiposteSupport": {
+  "name": "Frenzied Riposte",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemHeightenedChargesSupport": {
+  "name": "Heightened Charges",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemIncisionSupport": {
+  "name": "Incision",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCatharsisSupport": {
+  "name": "Catharsis",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemDelayedGratificationSupport": {
+  "name": "Delayed Gratification",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemLoyaltySupport": {
+  "name": "Loyalty",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemRomirasRequitalSupport": {
+  "name": "Romira's Requital",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRearmSupport": {
+  "name": "Rearm I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRearmSupportTwo": {
+  "name": "Rearm II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemDelayedReactionSupport": {
+  "name": "Delayed Reaction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemGambleshotSupport": {
+  "name": "Gambleshot",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemUnerringPowerSupport": {
+  "name": "Unerring Power",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemImpaleSupport": {
+  "name": "Impale",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemPerfectionSupport": {
+  "name": "Perfection",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeliberationSupport": {
+  "name": "Deliberation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemShortFuseSupport": {
+  "name": "Short Fuse I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemShortFuseSupportTwo": {
+  "name": "Short Fuse II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemUndermineSupport": {
+  "name": "Undermine",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMarkForDeathSupport": {
+  "name": "Mark for Death",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemMarkForDeathSupportTwo": {
+  "name": "Mark for Death II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemAdmixtureSupport": {
+  "name": "Admixture",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemStoicismSupport": {
+  "name": "Stoicism I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemStoicismSupportTwo": {
+  "name": "Stoicism II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemRelentlessRageSupport": {
+  "name": "Relentless Rage",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBrambleslamSupport": {
+  "name": "Brambleslam",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemChargeInhibitionSupport": {
+  "name": "Inhibitor",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemStaticShocksSupport": {
+  "name": "Static Shocks",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemHardyTotemsSupport": {
+  "name": "Hardy Totems I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemHardyTotemsSupportTwo": {
+  "name": "Hardy Totems II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemHardyTotemsSupportThree": {
+  "name": "Tawhoa's Tending",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEncroachingGroundSupport": {
+  "name": "Encroaching Ground",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemUniqueBreachLightningBolt": {
+  "name": "Lightning Bolt",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWhirlwindLance": {
+  "name": "Whirlwind Lance",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemPrimalStrikes": {
+  "name": "Primal Strikes",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemCullTheWeak": {
+  "name": "Cull The Weak",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemFangsOfFrost": {
+  "name": "Fangs of Frost",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemWindSerpentsFury": {
+  "name": "Wind Serpent's Fury",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemRake": {
+  "name": "Rake",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemBloodhoundsMark": {
+  "name": "Bloodhound's Mark",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Mark",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemTameBeast": {
+  "name": "Tame Beast",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Minion",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemSpearOfSolaris": {
+  "name": "Spear of Solaris",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemStormLance": {
+  "name": "Storm Lance",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemParry": {
+  "name": "Parry",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemElementalSundering": {
+  "name": "Elemental Sundering",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemSummonBeast": {
+  "name": "Companion: {0}",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCastOnCharmUse": {
+  "name": "Cast on Charm Use",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTrinity": {
+  "name": "Trinity",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemTrailOfCaltrops": {
+  "name": "Trail of Caltrops",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Attack",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyTriggerElementalSurge": {
+  "name": "Elemental Surge",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemChaosSpearTriggerChaosSurge": {
+  "name": "Chaotic Surge",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCastLightningSpellOnHit": {
+  "name": "Thundergod's Wrath",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemConvalescence": {
+  "name": "Convalescence",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemGeminiSurge": {
+  "name": "Gemini Surge",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWingBlast": {
+  "name": "Wing Blast",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemExplodingPoisonToad": {
+  "name": "Bursting Fen Toad",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemOilBarrage": {
+  "name": "Oil Barrage",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemIronWard": {
+  "name": "Iron Ward",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemWyvernFlameBreath": {
+  "name": "Flame Breath",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemEntangle": {
+  "name": "Entangle",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemIceFragments": {
+  "name": "Ice Fragments",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWolfShred": {
+  "name": "Shred",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBearFuryOfTheMountain": {
+  "name": "Fury of the Mountain",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemWolfCrossSlash": {
+  "name": "Cross Slash",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 7
+ },
+ "Metadata/Items/Gems/SkillGemIcestorm": {
+  "name": "Icestorm",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPinnacleOfPower": {
+  "name": "Pinnacle of Power",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCrossbowRequiem": {
+  "name": "Requiem",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLunarAssault": {
+  "name": "Lunar Assault",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHeartOfIce": {
+  "name": "Heart of Ice",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWyvernDevour": {
+  "name": "Devour",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemThrashingVines": {
+  "name": "Thrashing Vines",
+  "attribute": "strength",
+  "support": false,
+  "type": "Spell",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemWolfLunarBlessing": {
+  "name": "Lunar Blessing",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemWolfArcticHowl": {
+  "name": "Arctic Howl",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemLivingLightningSupport": {
+  "name": "Living Lightning",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemLivingLightningSupportTwo": {
+  "name": "Living Lightning II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemFrozenSpiteSupport": {
+  "name": "Frozen Spite",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemShockingRiftSupport": {
+  "name": "Electromagnetism",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPietysMercySupport": {
+  "name": "Dominus' Grasp",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFlamePillarSupport": {
+  "name": "Flame Pillar",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport": {
+  "name": "Streamlined Rounds",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPerfectEnduranceSupport": {
+  "name": "Perfected Endurance",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportOne": {
+  "name": "Enduring Impact I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemHeavyStunEnduranceSupportTwo": {
+  "name": "Enduring Impact II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemCraterSupport": {
+  "name": "Crater",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemVanguardSupport": {
+  "name": "Vanguard I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemVanguardSupportTwo": {
+  "name": "Vanguard II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemCrystallineShardsSupport": {
+  "name": "Crystalline Shards",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemSkitteringStoneSupport": {
+  "name": "Skittering Stone I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemSkitteringStoneSupportTwo": {
+  "name": "Skittering Stone II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDiallasDesireSupport": {
+  "name": "Dialla's Desire",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemKalisasCrescendoSupport": {
+  "name": "Kalisa's Crescendo",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDurabilitySupport": {
+  "name": "Durability",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemXophsPyreSupport": {
+  "name": "Xoph's Pyre",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEshsRadianceSupport": {
+  "name": "Esh's Radiance",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTulsStillnessSupport": {
+  "name": "Tul's Stillness",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUulNetolsEmbraceSupport": {
+  "name": "Uul-Netol's Embrace",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRakiatasFlowSupport": {
+  "name": "Rakiata's Flow",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRigwaldsFerocitySupport": {
+  "name": "Rigwald's Ferocity",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUhtredExodusSupport": {
+  "name": "Uhtred's Exodus",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUhtredOmenSupport": {
+  "name": "Uhtred's Omen",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUhtredAugurySupport": {
+  "name": "Uhtred's Augury",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDaressosPassionSupport": {
+  "name": "Daresso's Passion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAtzirisAllureSupport": {
+  "name": "Atziri's Allure",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAtzirisCommunionSupport": {
+  "name": "Atziri's Communion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAtzirisImpatienceSupport": {
+  "name": "Atziri's Impatience",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTacatisIreSupport": {
+  "name": "Tacati's Ire",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemZarokhsRefrainSupport": {
+  "name": "Zarokh's Refrain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemGarukhansResolveSupport": {
+  "name": "Garukhan's Resolve",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemKurgalsLeashSupport": {
+  "name": "Kurgal's Leash",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemKulemaksDominionSupport": {
+  "name": "Kulemak's Dominion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAmanamusTitheSupport": {
+  "name": "Amanamu's Tithe",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVarashtasBlessingSupport": {
+  "name": "Varashta's Blessing",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArbitersIngitionSupport": {
+  "name": "Arbiter's Ignition",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArakaalisLustSupport": {
+  "name": "Arakaali's Lust",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTasaliosRhythmSupport": {
+  "name": "Tasalio's Rhythm",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemXibaquasRendingSupport": {
+  "name": "Xibaqua's Rending",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemKhatalsRejuvenationSupport": {
+  "name": "Khatal's Rejuvenation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMorganasTempestSupport": {
+  "name": "Morgana's Tempest",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemForgeHammer": {
+  "name": "Forge Hammer",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 9
+ },
+ "Metadata/Items/Gems/SkillGemFulmination": {
+  "name": "Fulmination",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMortarCannon": {
+  "name": "Mortar Cannon",
+  "attribute": "strength",
+  "support": false,
+  "type": "Totem",
+  "tier": 11
+ },
+ "Metadata/Items/Gems/SkillGemAncestralCry": {
+  "name": "Ancestral Cry",
+  "attribute": "strength",
+  "support": false,
+  "type": "Warcry",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemPrimalBounty": {
+  "name": "Primal Bounty",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFeastOfFlesh": {
+  "name": "Feast of Flesh",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemToxicDomain": {
+  "name": "Toxic Domain",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Buff",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemSpellslinger": {
+  "name": "Spellslinger",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemIceTippedArrows": {
+  "name": "Ice-Tipped Arrows",
+  "attribute": "dexterity",
+  "support": false,
+  "type": "Spell",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemCracklingPalm": {
+  "name": "Crackling Palm",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFuturePast": {
+  "name": "Future-Past",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRunicTempering": {
+  "name": "Runic Tempering",
+  "attribute": "none",
+  "support": false,
+  "type": "Channelling",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHisWinnowingFlame": {
+  "name": "His Winnowing Flame",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHisFoulEmergence": {
+  "name": "His Foul Emergence",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSiphonElements": {
+  "name": "Siphon Elements",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemFrostDarts": {
+  "name": "Frost Darts",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Spell",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition": {
+  "name": "Abyssal Apparition",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCreepingChillSupport": {
+  "name": "Creeping Chill",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemBriarpatch": {
+  "name": "Briarpatch",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemEternalRage": {
+  "name": "Eternal Rage",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemSavageFury": {
+  "name": "Savage Fury",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemWalkingCalamity": {
+  "name": "Walking Calamity",
+  "attribute": "strength",
+  "support": false,
+  "type": "Attack",
+  "tier": 13
+ },
+ "Metadata/Items/Gems/SkillGemTheStarsAnswer": {
+  "name": "The Stars Answer",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemApocalypse": {
+  "name": "Apocalypse",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport": {
+  "name": "Mark of Siphoning",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo": {
+  "name": "Mark of Siphoning II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemThrillOfTheKillSupport": {
+  "name": "Thrill of the Kill",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo": {
+  "name": "Thrill of the Kill II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemExposingCrySupport": {
+  "name": "Exposing Cry",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemOpeningMoveSupport": {
+  "name": "Opening Move",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveGrowthSupport": {
+  "name": "Accelerated Growth",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo": {
+  "name": "Accelerated Growth II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemFanTheFlamesSupport": {
+  "name": "Fan The Flames",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo": {
+  "name": "Fan The Flames II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemDeadlyCurrentSupport": {
+  "name": "Coursing Current",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 1
+ },
+ "Metadata/Items/Gems/SkillGemMirrorOfRefraction": {
+  "name": "Mirror of Refraction",
+  "attribute": "intelligence",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBarkskin": {
+  "name": "Barkskin",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 8
+ },
+ "Metadata/Items/Gems/SkillGemFeralInvocation": {
+  "name": "Feral Invocation",
+  "attribute": "strength",
+  "support": false,
+  "type": "Buff",
+  "tier": 14
+ },
+ "Metadata/Items/Gems/SkillGemPoisonSporesSupport": {
+  "name": "Poison Spores",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemDangerousResolveSupport": {
+  "name": "Deadly Resolve",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemAdvancingStormSupport": {
+  "name": "Advancing Storm",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemEchoingCrySupport": {
+  "name": "Echoing Cry",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemGorgeSupport": {
+  "name": "Gorge",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemEmpoweredSparksSupport": {
+  "name": "Empowered Sparks I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemControlledHazardSupport": {
+  "name": "Controlled Hazard",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemBrittleArmourSupport": {
+  "name": "Brittle Armour",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemRendingApexSupport": {
+  "name": "Rending Apex",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPracticalMagicSupport": {
+  "name": "Practical Magic I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo": {
+  "name": "Practical Magic II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemBlazingCriticalSupport": {
+  "name": "Blazing Critical",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemConcussiveSpellsSupport": {
+  "name": "Concussive Spells",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemEternalMarkSupport": {
+  "name": "Eternal Mark",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 3
+ },
+ "Metadata/Items/Gems/SkillGemCatalysingElementsSupport": {
+  "name": "Catalysing Elements",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport": {
+  "name": "Nova Projectiles II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 4
+ },
+ "Metadata/Items/Gems/SkillGemChargedMarkSupport": {
+  "name": "Charged Mark",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemMinionMeleeSplashSupport": {
+  "name": "Minion Splash I",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 2
+ },
+ "Metadata/Items/Gems/SkillGemMinionMeleeSplashSupportTwo": {
+  "name": "Minion Splash II",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 5
+ },
+ "Metadata/Items/Gems/SkillGemArchonOfChayula": {
+  "name": "Archon of Chayula",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAncientGifts": {
+  "name": "Wildwood's Gifts",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStarbornOnslaught": {
+  "name": "Starborn Onslaught",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAzmerianSwarm": {
+  "name": "Azmerian Swarms",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHarbingerOfMadness": {
+  "name": "Harbinger of Madness",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemNightfallShieldThrow": {
+  "name": "Soaring Midnight",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSpiritVessel": {
+  "name": "Spirit Vessel",
+  "attribute": "none",
+  "support": false,
+  "type": "Minion",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHerDeclarationSupport": {
+  "name": "Her Declaration",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport": {
+  "name": "Prototype Seventeen",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSeraphsHeartSupport": {
+  "name": "Seraph's Heart",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUhtredsRiteSupport": {
+  "name": "Uhtred's Rite",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTrickstersShardSupport": {
+  "name": "Trickster's Shard",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemArbitersReachSupport": {
+  "name": "Arbiter's Reach",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTangmazusThuribleSupport": {
+  "name": "Tangmazu's Thurible",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMidnightStar": {
+  "name": "Midnight Zenith",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEshsProwessSupport": {
+  "name": "Esh's Prowess",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBreachlordsRiftSupport": {
+  "name": "Breachlord's Rift",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBreachlordsAmalgamSupport": {
+  "name": "Breachlord's Amalgam",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVruunsAftermathSupport": {
+  "name": "Vruun's Aftermath",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVruunsInevitabilitySupport": {
+  "name": "Vruun's Inevitability",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUhtredsConstellationSupport": {
+  "name": "Uhtred's Constellation",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMedvedsFellingSupport": {
+  "name": "Medved's Felling",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVoranasSiegeSupport": {
+  "name": "Vorana's Siege",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStyrnsMountainSupport": {
+  "name": "Styrn's Mountain",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemStyrnsFerocitySupport": {
+  "name": "Styrn's Ferocity",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemCathasBrillianceSupport": {
+  "name": "Catha's Brilliance",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMorrigansInsightSupport": {
+  "name": "Morrigan's Insight",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTulsAvalancheSupport": {
+  "name": "Tul's Avalanche",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAscendancyGemlingVirtuousBarrier": {
+  "name": "Virtuous Barrier",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemConcussiveRunesSupport": {
+  "name": "Concussive Runes",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemLeylines": {
+  "name": "Leylines",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFrostflameNova": {
+  "name": "Frostflame Nova",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHollowShell": {
+  "name": "Hollow Shell",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemMoltenShower": {
+  "name": "Molten Shower",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRunicInfusionSupport": {
+  "name": "Runic Infusion",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRuneforgedBladesSupport": {
+  "name": "Runeforged Blades",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemPoweredByVerisium": {
+  "name": "Powered by Verisium",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRefutation": {
+  "name": "Refutation",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRepulsion": {
+  "name": "Repulsion",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemTriskelionCascade": {
+  "name": "Triskelion Cascade",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemGelidPalm": {
+  "name": "Gelid Palm",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSkyfall": {
+  "name": "Skyfall",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemDetonateLiving": {
+  "name": "Detonate Living",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAnimusExchange": {
+  "name": "Animus Exchange",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemBitterDead": {
+  "name": "Bitter Dead",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemEternalMarch": {
+  "name": "Eternal March",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemGrimPillars": {
+  "name": "Grim Pillars",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVerisiumManifestation": {
+  "name": "Verisium Manifestations",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRemnantsOfKalguur": {
+  "name": "Remnants of Kalguur",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemWardboundMinions": {
+  "name": "Wardbound Minions",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRunicExtractionSupport": {
+  "name": "Runic Extraction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFragmentsOfThePast": {
+  "name": "Fragments Of The Past",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemConductiveRunes": {
+  "name": "Conductive Runes",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemUniqueAtziriHerald": {
+  "name": "Herald of the Royal Queen",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemAnimusSplinters": {
+  "name": "Animus Splinters",
+  "attribute": "none",
+  "support": false,
+  "type": "Meta",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemScouringFlame": {
+  "name": "Scouring Flame",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRunicReprieve": {
+  "name": "Runic Reprieve",
+  "attribute": "none",
+  "support": false,
+  "type": "Spell",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemFistOfKalguurSupport": {
+  "name": "Fist Of Kalguur",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemVoltaicBarrier": {
+  "name": "Voltaic Barrier",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemHealingRunesSupport": {
+  "name": "Healing Runes",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemOlrothsConvictionSupport": {
+  "name": "Olroth's Conviction",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemExplosiveTransmutation": {
+  "name": "Explosive Transmutation",
+  "attribute": "none",
+  "support": false,
+  "type": "Buff",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemRainOfBlades": {
+  "name": "Rain of Blades",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemOlrothsHubrisSupport": {
+  "name": "Olroth's Hubris",
+  "attribute": "none",
+  "support": true,
+  "type": "Support",
+  "tier": 0
+ },
+ "Metadata/Items/Gems/SkillGemSmashToSmithereens": {
+  "name": "Smash to Smithereens",
+  "attribute": "none",
+  "support": false,
+  "type": "Attack",
+  "tier": 0
+ }
+}

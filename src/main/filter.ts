@@ -1,7 +1,9 @@
 import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { generateFilter, type FilterInput } from '@core/filter/generate'
-import type { FilterView } from '@shared/filter'
+import { generatePoe2Filter, POE2_DEFENCES, POE2_WEAPON_CLASSES } from '@core/poe2/filter'
+import type { FilterOptionsPatch, FilterView } from '@shared/filter'
+import type { Poe2Build } from '@shared/poe2'
 
 export const FILTER_NAME = 'PoE Progression'
 
@@ -11,6 +13,9 @@ interface StoredOptions {
   useBuildNames: boolean
   /** A folder the player chose; null means the game's usual one. */
   dir: string | null
+  /** Path of Exile 2: the weapon classes and defence types picked by hand; empty leaves it to the build. */
+  weapons: string[]
+  defences: string[]
 }
 
 export interface FilterWriterOptions {
@@ -18,8 +23,10 @@ export interface FilterWriterOptions {
   file: string | null
   /** The folder the game reads filters from by default. */
   defaultDir: string
-  /** What the filter is built from, read afresh on every refresh. */
-  input: () => FilterInput
+  /** What the Path of Exile filter is built from, read afresh on every refresh. */
+  input?: () => FilterInput
+  /** The build the Path of Exile 2 filter is made for; giving this makes the writer one for that game. */
+  poe2?: () => Poe2Build | null
   onChange?: (view: FilterView) => void
 }
 
@@ -37,7 +44,7 @@ export class FilterWriter {
   }
 
   view(): FilterView {
-    const generated = generateFilter(this.input())
+    const generated = this.generate()
     const path = this.path
     let writtenAt: number | null = null
     try {
@@ -46,6 +53,16 @@ export class FilterWriter {
       writtenAt = null
     }
     return {
+      game: this.options.poe2 ? 'poe2' : 'poe1',
+      facts: generated.facts,
+      choice: this.options.poe2
+        ? {
+            weapons: this.stored.weapons,
+            defences: this.stored.defences,
+            weaponOptions: POE2_WEAPON_CLASSES,
+            defenceOptions: POE2_DEFENCES
+          }
+        : null,
       enabled: this.stored.enabled,
       usePrices: this.stored.usePrices,
       useBuildNames: this.stored.useBuildNames,
@@ -56,16 +73,19 @@ export class FilterWriter {
       error: this.error,
       stages: generated.stages,
       summary: generated.summary,
-      command: `/itemfilter ${FILTER_NAME}`
+      // Path of Exile 2 has no chat command for it: the filter is reloaded from the options.
+      command: this.options.poe2 ? '' : `/itemfilter ${FILTER_NAME}`
     }
   }
 
-  setOptions(patch: Partial<StoredOptions>): void {
+  setOptions(patch: FilterOptionsPatch): void {
     this.stored = {
       enabled: typeof patch.enabled === 'boolean' ? patch.enabled : this.stored.enabled,
       usePrices: typeof patch.usePrices === 'boolean' ? patch.usePrices : this.stored.usePrices,
       useBuildNames: typeof patch.useBuildNames === 'boolean' ? patch.useBuildNames : this.stored.useBuildNames,
-      dir: patch.dir === undefined ? this.stored.dir : typeof patch.dir === 'string' && patch.dir.trim() ? patch.dir.trim() : null
+      dir: patch.dir === undefined ? this.stored.dir : typeof patch.dir === 'string' && patch.dir.trim() ? patch.dir.trim() : null,
+      weapons: Array.isArray(patch.weapons) ? known(patch.weapons, POE2_WEAPON_CLASSES) : this.stored.weapons,
+      defences: Array.isArray(patch.defences) ? known(patch.defences, POE2_DEFENCES) : this.stored.defences
     }
     if (this.options.file) {
       try {
@@ -82,7 +102,7 @@ export class FilterWriter {
   refresh(): void {
     this.error = null
     if (this.stored.enabled) {
-      const { text } = generateFilter(this.input())
+      const { text } = this.generate()
       const path = this.path
       try {
         if (!existsSync(this.dir)) {
@@ -105,10 +125,29 @@ export class FilterWriter {
     return join(this.dir, `${FILTER_NAME}.filter`)
   }
 
-  private input(): FilterInput {
-    const input = this.options.input()
-    return { ...input, buildNames: this.stored.useBuildNames, prices: this.stored.usePrices ? input.prices : null }
+  private generate(): Pick<FilterView, 'stages' | 'summary' | 'facts'> & { text: string } {
+    if (this.options.poe2) {
+      const generated = generatePoe2Filter({
+        build: this.options.poe2(),
+        weapons: this.stored.weapons,
+        defences: this.stored.defences,
+        buildNames: this.stored.useBuildNames
+      })
+      return { text: generated.text, stages: generated.stages, facts: generated.facts, summary: NO_SUMMARY }
+    }
+    const input = this.options.input?.() ?? { characterClass: null, pob: null, setIndexes: [], prices: null }
+    return {
+      ...generateFilter({ ...input, buildNames: this.stored.useBuildNames, prices: this.stored.usePrices ? input.prices : null }),
+      facts: null
+    }
   }
+}
+
+const NO_SUMMARY: FilterView['summary'] = { weaponClasses: [], defences: [], links: [], gems: 0, uniqueBases: 0, priced: 0 }
+
+/** Keeps the names the filter knows, in the order it lists them. */
+function known(values: unknown[], options: string[]): string[] {
+  return options.filter((option) => values.includes(option))
 }
 
 function read(path: string): string | null {
@@ -120,7 +159,7 @@ function read(path: string): string | null {
 }
 
 function readOptions(file: string | null): StoredOptions {
-  const fallback: StoredOptions = { enabled: false, usePrices: true, useBuildNames: true, dir: null }
+  const fallback: StoredOptions = { enabled: false, usePrices: true, useBuildNames: true, dir: null, weapons: [], defences: [] }
   if (!file) return fallback
   try {
     const stored = JSON.parse(readFileSync(file, 'utf8')) as Partial<StoredOptions>
@@ -128,7 +167,9 @@ function readOptions(file: string | null): StoredOptions {
       enabled: stored.enabled === true,
       usePrices: stored.usePrices !== false,
       useBuildNames: stored.useBuildNames !== false,
-      dir: typeof stored.dir === 'string' && stored.dir ? stored.dir : null
+      dir: typeof stored.dir === 'string' && stored.dir ? stored.dir : null,
+      weapons: Array.isArray(stored.weapons) ? known(stored.weapons, POE2_WEAPON_CLASSES) : [],
+      defences: Array.isArray(stored.defences) ? known(stored.defences, POE2_DEFENCES) : []
     }
   } catch {
     return fallback

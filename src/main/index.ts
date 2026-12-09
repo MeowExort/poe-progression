@@ -3,8 +3,9 @@ import { appendFile, mkdir } from 'node:fs/promises'
 import { join } from 'node:path'
 import { app, BrowserWindow, clipboard, dialog, ipcMain, safeStorage, session as electronSession, shell } from 'electron'
 import { IPC, type AppConfig, type Bounds, type OverlayLayout, type SessionState } from '@shared/api'
-import { FILTER_IPC } from '@shared/filter'
+import { FILTER_IPC, type FilterOptionsPatch } from '@shared/filter'
 import { PLAN_IPC, type Answers, type PlanView, type RouteOptions } from '@shared/plan'
+import { POE2_IPC, type Poe2RouteOptions } from '@shared/poe2'
 import type { LogEvent } from '@shared/events'
 import { SANCTUM_IPC, type SanctumAccess } from '@shared/sanctum'
 import { UPDATE_IPC } from '@shared/update'
@@ -18,6 +19,7 @@ import { parseLine } from './log/parser'
 import { LogTailer } from './log/tailer'
 import { Overlay } from './overlay'
 import { PlanStore } from './plan'
+import { Poe2PlanStore } from './poe2-plan'
 import { PoeSite } from './poe-site'
 import { PriceBook } from './prices'
 import { RelicPricer } from './relic-pricer'
@@ -41,6 +43,7 @@ let mainWindow: BrowserWindow | null = null
 let overlay: Overlay | null = null
 let tailer: LogTailer | null = null
 let plan: PlanStore | null = null
+let poe2Plan: Poe2PlanStore | null = null
 let sanctum: SanctumService | null = null
 let boundsSaveTimer: NodeJS.Timeout | null = null
 let updater: Updater | null = null
@@ -74,8 +77,8 @@ function broadcastPlan(view: PlanView): void {
 }
 
 /**
- * The plan, the loot filter, the Sanctum tracker and the reading of the character from the
- * site are all made for Path of Exile: while the other game is played they are left alone.
+ * The plan with its build, the Sanctum tracker and the reading of the character from the site
+ * are made for Path of Exile: while the other game is played they are left alone.
  */
 function followsPoe1(): boolean {
   return config.game === 'poe1'
@@ -85,17 +88,24 @@ function followsPoe1(): boolean {
 function applyGame(): void {
   session.patch({ game: config.game })
   if (!followsPoe1()) overlay?.setInRun(false)
+  // The windows show the filter of the game being followed.
+  activeFilter()?.refresh()
 }
 
+/** Each game has its own filter file, in its own folder and with its own options. */
 let filter: FilterWriter | null = null
+let poe2Filter: FilterWriter | null = null
 let filterTimer: NodeJS.Timeout | null = null
+
+/** The filter of the game being followed: the one the windows show and the one kept up to date. */
+function activeFilter(): FilterWriter | null {
+  return followsPoe1() ? filter : poe2Filter
+}
 
 /** The plan reports every step taken; the filter only depends on the build, so it can wait a moment. */
 function scheduleFilterRefresh(): void {
   if (filterTimer) clearTimeout(filterTimer)
-  filterTimer = setTimeout(() => {
-    if (followsPoe1()) filter?.refresh()
-  }, 1500)
+  filterTimer = setTimeout(() => activeFilter()?.refresh(), 1500)
 }
 
 /** Loads the renderer in the given view: the dev server while developing, the built files otherwise. */
@@ -184,6 +194,7 @@ function followLog(path: string): void {
     // catch up on it, so a restart mid-run loses nothing.
     const events = lines ? parseLines(lines) : null
     if (!followsPoe1()) {
+      for (const event of events ?? []) trackPoe2(event)
       saveLogPosition()
       return
     }
@@ -199,6 +210,9 @@ function followLog(path: string): void {
     const events = parseLines(lines)
     session.apply(events, true)
     let tracked = false
+    if (!followsPoe1()) {
+      for (const event of events) tracked = trackPoe2(event) || tracked
+    }
     for (const event of followsPoe1() ? events : []) {
       if (event.type === 'area_generated') {
         plan?.enterArea(event.areaId)
@@ -221,6 +235,14 @@ function followLog(path: string): void {
   })
   tailer = current
   current.start()
+}
+
+/** Hands a log event to the Path of Exile 2 route; true when it was one the route goes by. */
+function trackPoe2(event: LogEvent): boolean {
+  if (event.type === 'area_generated') poe2Plan?.enterArea(event.areaId)
+  else if (event.type === 'area_entered') poe2Plan?.enterNamed(event.name)
+  else return false
+  return true
 }
 
 /** The character's passive tree is read again at most this often, unless the player asks. */
@@ -297,7 +319,6 @@ function registerIpc(): void {
     saveConfig(configFile, config)
     if (gameChanged) applyGame()
     if (logChanged) followLog(config.logPath)
-    if (gameChanged && followsPoe1()) filter?.refresh()
     if (hotkeyChanged) applyHotkey()
     overlay?.refresh()
     return config
@@ -312,7 +333,6 @@ function registerIpc(): void {
     saveConfig(configFile, config)
     if (gameChanged) applyGame()
     if (logChanged) followLog(config.logPath)
-    if (gameChanged && followsPoe1()) filter?.refresh()
     return config
   })
   ipcMain.handle(IPC.pickLogFile, async () => {
@@ -359,12 +379,20 @@ function registerIpc(): void {
   ipcMain.handle(PLAN_IPC.refreshTree, () => readTree())
   ipcMain.handle(PLAN_IPC.setTreeTarget, (_event, index: number | null) => plan?.setTreeTarget(index))
 
-  ipcMain.handle(FILTER_IPC.get, () => filter?.view())
-  ipcMain.handle(FILTER_IPC.setOptions, (_event, patch: { enabled?: boolean; usePrices?: boolean; useBuildNames?: boolean; dir?: string | null }) =>
-    filter?.setOptions(patch ?? {})
+  ipcMain.handle(POE2_IPC.get, () => poe2Plan?.view())
+  ipcMain.handle(POE2_IPC.setOptions, (_event, patch: Partial<Poe2RouteOptions>) => poe2Plan?.setOptions(patch ?? {}))
+  ipcMain.handle(POE2_IPC.setPosition, (_event, position: number) => poe2Plan?.setPosition(position))
+  ipcMain.handle(POE2_IPC.moveGroup, (_event, delta: number) => poe2Plan?.moveGroup(delta))
+  ipcMain.handle(POE2_IPC.importPob, (_event, code: string) =>
+    typeof code === 'string' ? (poe2Plan?.importPob(code) ?? null) : 'Пустой код.'
   )
+  ipcMain.handle(POE2_IPC.clearPob, () => poe2Plan?.clearPob())
+
+  ipcMain.handle(FILTER_IPC.get, () => activeFilter()?.view())
+  ipcMain.handle(FILTER_IPC.setOptions, (_event, patch: FilterOptionsPatch) => activeFilter()?.setOptions(patch ?? {}))
   ipcMain.handle(FILTER_IPC.openFolder, () => {
-    if (filter) void shell.openPath(filter.dir)
+    const writer = activeFilter()
+    if (writer) void shell.openPath(writer.dir)
   })
 
   ipcMain.handle(UPDATE_IPC.get, () => updater?.view())
@@ -421,6 +449,10 @@ if (!app.requestSingleInstanceLock()) {
     }
 
     plan = new PlanStore(join(userData, 'plan.json'), broadcastPlan)
+    poe2Plan = new Poe2PlanStore(join(userData, 'plan-poe2.json'), (view) => {
+      send(POE2_IPC.state, view)
+      scheduleFilterRefresh()
+    })
     const secrets = new SecretStore(join(userData, 'secrets.json'), safeStorage)
     const prices = new PriceBook(join(userData, 'prices.json'))
     // The trade site only answers a browser. Its requests go through Chromium's own network
@@ -466,9 +498,16 @@ if (!app.requestSingleInstanceLock()) {
           prices: book ? { chaosByName: book.chaosByName, divineChaos: book.divineChaos } : null
         }
       },
-      onChange: (view) => send(FILTER_IPC.state, view)
+      // Only the filter of the game being followed is shown.
+      onChange: (view) => (followsPoe1() ? send(FILTER_IPC.state, view) : undefined)
     })
-    if (followsPoe1()) filter.refresh()
+    poe2Filter = new FilterWriter({
+      file: join(userData, 'filter-poe2.json'),
+      defaultDir: join(app.getPath('documents'), 'My Games', 'Path of Exile 2'),
+      poe2: () => poe2Plan?.build ?? null,
+      onChange: (view) => (followsPoe1() ? undefined : send(FILTER_IPC.state, view))
+    })
+    activeFilter()?.refresh()
     // Prices older than the cache allows are fetched again; the filter follows once they arrive.
     const league = sanctum.currentLeague
     if (league) void prices.get(league).then(() => (followsPoe1() ? filter?.refresh() : undefined), () => {})

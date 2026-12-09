@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import type { SessionState } from '@shared/api'
 import type { PlanView } from '@shared/plan'
 import type { FilterView } from '@shared/filter'
+import type { Poe2PlanView } from '@shared/poe2'
 import type { SanctumView } from '@shared/sanctum'
 import type { UpdateState } from '@shared/update'
 
@@ -98,4 +99,21 @@ export function useFilter(): FilterView | null {
     }
   }, [])
   return view
+}
+
+/** The Path of Exile 2 route and build pushed from the main process; null until the first snapshot arrives. */
+export function usePoe2Plan(): Poe2PlanView | null {
+  const [plan, setPlan] = useState<Poe2PlanView | null>(null)
+  useEffect(() => {
+    let active = true
+    void window.poe.poe2.get().then((view) => {
+      if (active) setPlan((current) => current ?? view)
+    })
+    const unsubscribe = window.poe.poe2.onChange(setPlan)
+    return () => {
+      active = false
+      unsubscribe()
+    }
+  }, [])
+  return plan
 }

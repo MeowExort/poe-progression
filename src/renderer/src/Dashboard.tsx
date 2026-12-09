@@ -3,33 +3,25 @@ import { GAME_LABELS } from '@shared/api'
 import { Feed } from './Feed'
 import { FilterTab } from './FilterTab'
 import { formatDuration } from './format'
-import { useFilter, useNow, usePlan, useSanctum, useSession, useUpdate } from './hooks'
+import { useFilter, useNow, usePlan, usePoe2Plan, useSanctum, useSession, useUpdate } from './hooks'
 import { PlanTab } from './PlanTab'
+import { Poe2PlanTab } from './Poe2PlanTab'
 import { SanctumTab } from './SanctumTab'
 import { Settings } from './Settings'
 import { UpdateBanner } from './UpdateBanner'
 
 type Tab = 'plan' | 'filter' | 'sanctum' | 'feed' | 'unknown' | 'settings'
 
-/** Stands in for a tab whose Path of Exile 2 version is not written yet. */
-function Poe2Soon({ what }: { what: string }) {
-  return (
-    <p className="hint">
-      {what} для Path of Exile 2 появится в одной из следующих версий. Персонаж, зона, лента событий и оверлей
-      уже работают. План и фильтр Path of Exile сохранены и вернутся, когда приложение снова увидит её лог.
-    </p>
-  )
-}
-
 export function Dashboard() {
   const session = useSession()
   const now = useNow()
   const plan = usePlan()
+  const poe2Plan = usePoe2Plan()
   const sanctum = useSanctum()
   const update = useUpdate()
   const filter = useFilter()
   const [picked, setTab] = useState<Tab>('plan')
-  if (!session || !plan || !sanctum || !update || !filter) return null
+  if (!session || !plan || !poe2Plan || !sanctum || !update || !filter) return null
 
   const { area, character, log } = session
   const poe2 = session.game === 'poe2'
@@ -119,8 +111,8 @@ export function Dashboard() {
       </nav>
 
       <main className="panel">
-        {tab === 'plan' && (poe2 ? <Poe2Soon what="Маршрут по актам" /> : <PlanTab plan={plan} />)}
-        {tab === 'filter' && (poe2 ? <Poe2Soon what="Лут-фильтр" /> : <FilterTab view={filter} />)}
+        {tab === 'plan' && (poe2 ? <Poe2PlanTab plan={poe2Plan} /> : <PlanTab plan={plan} />)}
+        {tab === 'filter' && <FilterTab view={filter} />}
         {tab === 'sanctum' && !poe2 && <SanctumTab view={sanctum} session={session} />}
         {tab === 'feed' && (
           <Feed entries={session.feed} empty="Событий пока нет. Зайди в игру и перейди в любую зону." />

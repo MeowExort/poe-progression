@@ -37,6 +37,10 @@ function Part({ part }: { part: Fragment }) {
     case 'quest_text':
     case 'generic':
       return <span className="f-item">{part.text}</span>
+    case 'npc':
+      return <span className="f-quest">{part.name}</span>
+    case 'reward':
+      return <span className={`f-reward r-${part.kind}`}>{part.text}</span>
     case 'trial':
       return <span className="f-trial">Trial of Ascendancy</span>
     case 'ascend':
@@ -75,6 +79,7 @@ export function StepLine({ step }: { step: RouteStep }) {
   return (
     <>
       <div className="step-main">
+        {step.optional && <span className="f-optional">по желанию</span>}
         <Parts parts={step.parts} />
       </div>
       {step.subSteps.length > 0 && (

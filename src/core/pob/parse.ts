@@ -36,7 +36,7 @@ const BANDITS: Record<string, Bandit> = { None: 'kill', Alira: 'alira', Oak: 'oa
 
 export class PobError extends Error {}
 
-type Node = Record<string, unknown>
+export type Node = Record<string, unknown>
 
 const ARRAY_TAGS = new Set(['SkillSet', 'Skill', 'Gem', 'Spec', 'Item', 'ItemSet', 'Slot'])
 
@@ -70,14 +70,24 @@ export function parsePobCode(code: string): PobBuild {
   return parsePobXml(decodePobCode(code))
 }
 
-export function parsePobXml(xml: string): PobBuild {
-  let root: Node | undefined
+/** The element a build is kept under: "PathOfBuilding", or "PathOfBuilding2" for the other game. */
+export function parsePobRoot(xml: string, element: string): Node | undefined {
   try {
-    root = (parser.parse(xml) as Node).PathOfBuilding as Node | undefined
+    return (parser.parse(xml) as Node)[element] as Node | undefined
   } catch {
-    root = undefined
+    return undefined
   }
-  if (!root) throw new PobError('Внутри кода нет билда Path of Building.')
+}
+
+export function parsePobXml(xml: string): PobBuild {
+  const root = parsePobRoot(xml, 'PathOfBuilding')
+  if (!root) {
+    throw new PobError(
+      parsePobRoot(xml, 'PathOfBuilding2')
+        ? 'Это билд для Path of Exile 2, а приложение сейчас следит за первой частью. Переключи игру в настройках.'
+        : 'Внутри кода нет билда Path of Building.'
+    )
+  }
 
   const build = (root.Build ?? {}) as Node
   const className = str(build.className)
@@ -88,14 +98,14 @@ export function parsePobXml(xml: string): PobBuild {
     ascendancy: nonEmpty(str(build.ascendClassName), 'None'),
     level: Number.isFinite(level) ? level : null,
     bandit: BANDITS[str(build.bandit) ?? 'None'] ?? 'kill',
-    skillSets: parseSkills((root.Skills ?? {}) as Node),
+    skillSets: parseSkills((root.Skills ?? {}) as Node, parseGem),
     treeSpecs: list((root.Tree as Node | undefined)?.Spec).map(parseSpec),
     itemSets: parseItems((root.Items ?? {}) as Node),
     notes: cleanText(text(root.Notes)).trim()
   }
 }
 
-function parseSkills(skills: Node): PobSkillSet[] {
+export function parseSkills(skills: Node, parseGem: (gem: Node) => PobGem): PobSkillSet[] {
   const sets = list(skills.SkillSet)
   // Old exports have no skill sets: the groups sit directly under <Skills>.
   const sources = sets.length ? sets : [skills]
@@ -111,7 +121,7 @@ function parseSkills(skills: Node): PobSkillSet[] {
         const label = cleanText(str(skill.label) ?? '').trim()
         const gems = list(skill.Gem)
           .filter((gem) => str(gem.enabled) !== 'false')
-          .map(parseGem)
+          .map((gem) => parseGem(gem))
         if (!gems.length) {
           if (label) heading = label
           continue
@@ -183,7 +193,7 @@ const ITEM_STATE_LINE = /^(Corrupted|Mirrored|Split|Unidentified|Synthesised Ite
 
 const INFLUENCE_LINE = /^(Shaper|Elder|Crusader|Redeemer|Hunter|Warlord|Searing Exarch|Eater of Worlds) Item$/
 
-function parseItems(items: Node): PobItemSet[] {
+export function parseItems(items: Node): PobItemSet[] {
   const byId = new Map<string, Omit<PobItem, 'slot'>>()
   for (const item of list(items.Item)) {
     const id = str(item.id)
@@ -270,24 +280,24 @@ function parseItemText(raw: string): Omit<PobItem, 'slot'> | null {
 }
 
 /** Removes Path of Building colour codes such as ^7 and ^xFFAA00. */
-function cleanText(value: string): string {
+export function cleanText(value: string): string {
   return value.replace(/\^(x[0-9a-fA-F]{6}|[0-9])/g, '')
 }
 
-function str(value: unknown): string | null {
+export function str(value: unknown): string | null {
   return typeof value === 'string' ? value : null
 }
 
-function nonEmpty(value: string | null, placeholder?: string): string | null {
+export function nonEmpty(value: string | null, placeholder?: string): string | null {
   return value && value !== placeholder ? value : null
 }
 
-function list(value: unknown): Node[] {
+export function list(value: unknown): Node[] {
   return Array.isArray(value) ? (value.filter((item) => item && typeof item === 'object') as Node[]) : []
 }
 
 /** Text content of an element, whether the parser kept it as a string or under `text`. */
-function text(value: unknown): string {
+export function text(value: unknown): string {
   if (typeof value === 'string') return value
   if (value && typeof value === 'object') return str((value as Node).text) ?? ''
   return ''
